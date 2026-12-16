@@ -29,7 +29,7 @@ Read the installation guide before downloading. Port tools require the matching 
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.4](https://github.com/robin994/battleship-vita/releases/tag/1.4) Stable | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.4/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.4/battleship.vpk) |
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
 | <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
-| <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v0.1.0-rc.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v0.1.0-rc.1) Pre-release | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v0.1.0-rc.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-psarc-tool-v0.1.0-rc.1.zip) | [tekken-tag-native-v0.1.0-rc.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) |
+| <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v0.1.0-rc.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v0.1.0-rc.1) Pre-release | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v0.1.0-rc.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-psarc-tool-v0.1.0-rc.1.zip) · [tekken-tag-native-v0.1.0-rc.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1-relink.zip) | [tekken-tag-native-v0.1.0-rc.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) |
 
 ## NeoVitaDB catalogs
 
@@ -1215,14 +1215,19 @@ Three final boss tests on a physical PS Vita with the fourth core available ran 
 
 Team Battle character selection reached 59.94 FPS in the packaged build. Stage 3 averaged 59.65 FPS with four missed refreshes in 809 intervals. Some stages still show visual glitches, audio may briefly break up and results can stall while loading replays. A full eight-match Arcade run with all replays remains unverified.
 
+## LGPL libraries and relink kit
+
+This release statically links vitaGL (modified, LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1) and pthread-embedded (LGPL-2.1). [Download the relink kit](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1-relink.zip) to relink the program with your own versions. It includes the modified vitaGL sources and the licence texts; its README gives the source of the other libraries. You do not need it to play.
+
 ## Credits and checksums
 
-Based on [TekkenTagDecomp by adanft](https://github.com/adanft/TekkenTagDecomp). The converter ZIP includes license notices for the port and its dependencies. Use the three files linked above. GitHub's automatic source archives contain the download catalog.
+Based on [TekkenTagDecomp by adanft](https://github.com/adanft/TekkenTagDecomp). The converter ZIP includes license notices for the port and its dependencies. Use the files linked above. GitHub's automatic source archives contain the download catalog.
 
 ```text
 2d6e5c82d55ca6f32d07bc530f143be718742a0429ba85fb3a9f7da5cd35cd14  tekken-tag-native-v0.1.0-rc.1.vpk
 3a9c54090f5bde5ad1f3867239d53613de42a5d72545b02abbb9017947642af1  tekken-psarc-tool-v0.1.0-rc.1.zip
 ddb684e273afa3f5842b2fdf594ab19f02f24faf58200f59b099c39f49d99289  SETUP.md
+180eb699bafb4518127642db28d4cde6ee4cc81d6707bdd4c9d80f69af0f6b8f  tekken-tag-native-v0.1.0-rc.1-relink.zip
 ```
 
 </details>

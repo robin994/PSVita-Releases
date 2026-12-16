@@ -7,7 +7,7 @@ on:
     types: [published, edited, unpublished, deleted, released]
   push:
     branches: [main]
-    paths: [projects.json, update.py, test_update.py, .github/workflows/index.yml]
+    paths: [icons/**, projects.json, update.py, test_update.py, .github/workflows/index.yml]
 
 permissions:
   contents: write

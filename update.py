@@ -1,4 +1,5 @@
 """Generate the download index from published GitHub releases."""
+from html import escape
 import json
 import re
 import subprocess
@@ -27,8 +28,7 @@ def releases(repo):
             if item["draft"] or not item["published_at"]:
                 continue
             assets = [a for a in item["assets"] if a["state"] == "uploaded" and a["size"]]
-            if assets:
-                yield item, assets
+            yield item, assets
         if len(batch) < 100:
             return
         page += 1
@@ -54,6 +54,39 @@ GUIDES = {
 }
 
 
+DOTS = {"Ongoing": "🟡", "Completed": "🟢", "Discontinued": "🔴"}
+
+
+def status_label(key):
+    status = STATUS.get(key)
+    return f"{DOTS[status]} {status}" if status else "—"
+
+
+def icon(key):
+    for extension in ("png", "svg"):
+        path = Path("icons") / f"{key}.{extension}"
+        if path.is_file():
+            return f'<img src="{path}" width="28" height="28" alt=""> '
+    return ""
+
+
+def changelog(name, entries):
+    lines = ["<details>", f"<summary><strong>{escape(name)}</strong> ({len(entries)})</summary>", ""]
+    for item in sorted(entries, key=lambda x: x["published_at"], reverse=True):
+        version = item.get("version", item["tag_name"])
+        title = item.get("name") or version
+        if version not in title:
+            title = f"{version} — {title}"
+        channel = "Pre-release" if item["prerelease"] else "Stable"
+        date = item["published_at"][:10]
+        body = (item.get("body") or "").strip() or "No release notes provided."
+        body = re.sub(r"</?details\b[^>]*>", "", body, flags=re.I)
+        lines.extend(["<details>", f"<summary>{escape(title)} · {date} · {channel}</summary>", "",
+                      f"[Original release]({item['html_url']})", "",
+                      *[line.rstrip() for line in body.splitlines()], "", "</details>", ""])
+    return [*lines, "</details>", ""]
+
+
 def installation(key, repo, item, assets):
     guide = GUIDES.get(key)
     install = f"[Guide](docs/{guide})" if guide else f"[Notes]({item['html_url']})"
@@ -72,6 +105,7 @@ def installation(key, repo, item, assets):
 
 
 def render(projects, fetch=releases):
+    history = []
     rows = {group: [] for group in GROUPS}
     sources = [(group, repo, repo, name, desc, suffix, fetch(repo))
                for group, repo, name, desc, suffix in projects]
@@ -87,7 +121,11 @@ def render(projects, fetch=releases):
         sources.append((group, HUB, slug, name, "Hosted here", ".vpk" if group == "ports" else PACKAGES, items))
 
     for group, repo, key, name, desc, suffix, items in sources:
-        status = STATUS.get(key, "—")
+        status = status_label(key)
+        items = list(items)
+        if items:
+            history.extend(changelog(name, [item for item, _ in items]))
+        name = icon(key) + name
         if key == "LiveAreaDesigner":
             name += f" · [Web editor](https://{OWNER}.github.io/{key}/)"
         channels = {}
@@ -115,6 +153,7 @@ def render(projects, fetch=releases):
 
     lines = ["# PS Vita releases", "",
              "Plugins, tools and game ports by [robin994](https://github.com/robin994).", "",
+             "[Changelogs](#changelogs) · [Release archive](#release-archive)", "",
              "**Open** links to public source code. **Closed** means the Vita source is private. "
              "These labels describe availability, not licensing.", "",
              "Read the installation guide before downloading. Port tools require the matching project files. "
@@ -130,8 +169,12 @@ def render(projects, fetch=releases):
                   "| Project | Source code | Status | GitHub Pages |",
                   "| --- | --- | --- | --- |"])
     for repo, environment in CATALOGS.items():
-        lines.append(f"| NeoVitaDB Catalog ({environment}) | [Open](https://github.com/{OWNER}/{repo}) "
-                     f"| {STATUS[repo]} | [Open {environment.lower()} catalog](https://{OWNER}.github.io/{repo}/) |")
+        lines.append(f"| {icon(repo)}NeoVitaDB Catalog ({environment}) | [Open](https://github.com/{OWNER}/{repo}) "
+                     f"| {status_label(repo)} | [Open {environment.lower()} catalog](https://{OWNER}.github.io/{repo}/) |")
+    if history:
+        lines.extend(["", "## Changelogs", "",
+                      "Expand a project and select a version to read its release notes, newest first.", "",
+                      *history])
     lines.extend(["", "## Release archive", "",
                   "Public projects keep their release history in the linked repositories. "
                   "Binary-only packages appear in [this archive](https://github.com/robin994/PSVita-Releases/releases).", "",

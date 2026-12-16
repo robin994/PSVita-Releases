@@ -37,16 +37,16 @@ class IndexTests(unittest.TestCase):
     @patch("update.api", return_value=[dict(draft=True), dict(draft=False, published_at="1",
            assets=[dict(state="uploaded", size=0), dict(state="new", size=4)])])
     def test_no_download(self, api):
-        self.assertEqual(list(releases(HUB)), [])
+        self.assertEqual([assets for _, assets in releases(HUB)], [[]])
 
     def test_tekken_first_release(self):
         tag = "ports/tekken-tag-native/v0.1"
         item, assets = release(tag, "1", filename="converter.zip")
         page = render([], lambda repo: [(item, assets)])
-        self.assertIn("Tekken Tag Native | Closed | Ongoing | Awaiting first release", page)
+        self.assertIn("Tekken Tag Native | Closed | 🟡 Ongoing | Awaiting first release", page)
         assets.append(dict(name="game.vpk", browser_download_url="package"))
         page = render([], lambda repo: [(item, assets)])
-        self.assertEqual(page.count("Tekken Tag Native"), 1)
+        self.assertEqual(page.count("Tekken Tag Native | Closed"), 1)
         self.assertNotIn("Awaiting first release", page)
         self.assertIn("[converter.zip](download) | [game.vpk](package)", page)
         self.assertIn("[Guide](docs/tekken-tag-native.md)", page)
@@ -65,9 +65,9 @@ class IndexTests(unittest.TestCase):
         projects.append(("ports", "battleship-vita", "BattleShip", "", ".vpk"))
         page = render(projects, lambda repo: [] if repo == HUB else [
             release("v1", "1"), release("v2", "2", True)])
-        self.assertEqual(page.count("| Completed |"), 2)
-        self.assertIn("FlashVita) | Discontinued |", page)
-        self.assertIn("LiveAreaDesigner) | Ongoing |", page)
+        self.assertEqual(page.count("| 🟢 Completed |"), 2)
+        self.assertIn("FlashVita) | 🔴 Discontinued |", page)
+        self.assertIn("LiveAreaDesigner) | 🟡 Ongoing |", page)
         for repo in ("NeoVitaDB-Catalog", "NeoVitaDB-Catalog-Test", "LiveAreaDesigner"):
             self.assertIn(f"https://robin994.github.io/{repo}/", page)
             self.assertIn(f"https://github.com/robin994/{repo})", page)
@@ -76,3 +76,15 @@ class IndexTests(unittest.TestCase):
                 columns = line.count("|")
             elif line.startswith("|"):
                 self.assertEqual(line.count("|"), columns)
+
+    def test_changelog_includes_superseded_and_assetless_versions(self):
+        old, _ = release("v1", "2026-01-01")
+        old["body"] = "First build"
+        new, assets = release("v2", "2026-02-01")
+        new["body"] = "Second build"
+        page = render([("tools", "FlashVita", "FlashVita", "", ".vpk")],
+                      lambda repo: [] if repo == HUB else [(old, []), (new, assets)])
+        self.assertIn('src="icons/FlashVita.svg"', page)
+        history = page.split("## Changelogs")[1]
+        self.assertLess(history.index("Second build"), history.index("First build"))
+        self.assertEqual(history.count("<details>"), history.count("</details>"))

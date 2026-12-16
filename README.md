@@ -2,6 +2,8 @@
 
 Plugins, tools and game ports by [robin994](https://github.com/robin994).
 
+[Changelogs](#changelogs) · [Release archive](#release-archive)
+
 **Open** links to public source code. **Closed** means the Vita source is private. These labels describe availability, not licensing.
 
 Read the installation guide before downloading. Port tools require the matching project files. Pre-releases are experimental.
@@ -10,24 +12,24 @@ Read the installation guide before downloading. Port tools require the matching 
 
 | Project | Source code | Status | Release | Install | Description | Download |
 | --- | --- | --- | --- | --- | --- | --- |
-| Vita Display Calibration | [Open](https://github.com/robin994/VitaDisplayCalibration) | Ongoing | [v0.2.1](https://github.com/robin994/VitaDisplayCalibration/releases/tag/v0.2.1) Pre-release | [Notes](https://github.com/robin994/VitaDisplayCalibration/releases/tag/v0.2.1) | Display colour profiles for taiHEN | [VitaDisplayCalibration-v0.2.1.zip](https://github.com/robin994/VitaDisplayCalibration/releases/download/v0.2.1/VitaDisplayCalibration-v0.2.1.zip) |
+| <img src="icons/VitaDisplayCalibration.svg" width="28" height="28" alt=""> Vita Display Calibration | [Open](https://github.com/robin994/VitaDisplayCalibration) | 🟡 Ongoing | [v0.2.1](https://github.com/robin994/VitaDisplayCalibration/releases/tag/v0.2.1) Pre-release | [Notes](https://github.com/robin994/VitaDisplayCalibration/releases/tag/v0.2.1) | Display colour profiles for taiHEN | [VitaDisplayCalibration-v0.2.1.zip](https://github.com/robin994/VitaDisplayCalibration/releases/download/v0.2.1/VitaDisplayCalibration-v0.2.1.zip) |
 
 ## Tools & apps
 
 | Project | Source code | Status | Release | Install | Description | Download |
 | --- | --- | --- | --- | --- | --- | --- |
-| FlashVita | [Open](https://github.com/robin994/FlashVita) | Discontinued | [v0.15.31-alpha.1](https://github.com/robin994/FlashVita/releases/tag/v0.15.31-alpha.1) Pre-release | [Notes](https://github.com/robin994/FlashVita/releases/tag/v0.15.31-alpha.1) | Flash and SWF player powered by Ruffle | [FlashVita-v0.15.31-alpha.1.vpk](https://github.com/robin994/FlashVita/releases/download/v0.15.31-alpha.1/FlashVita-v0.15.31-alpha.1.vpk) |
-| LiveArea Designer · [Web editor](https://robin994.github.io/LiveAreaDesigner/) | [Open](https://github.com/robin994/LiveAreaDesigner) | Ongoing | [v1.31](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.31) Stable | [Notes](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.31) | Edit LiveArea cards and buttons on Vita | [LIVAREA01.vpk](https://github.com/robin994/LiveAreaDesigner/releases/download/v1.31/LIVAREA01.vpk) |
-| NeoVitaDB Downloader | [Open](https://github.com/robin994/NeoVitaDB-Downloader) | Ongoing | [v2.9.1](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.9.1) Stable | [Notes](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.9.1) | Browse and install homebrew on Vita and PSTV | [NeoVitaDB.vpk](https://github.com/robin994/NeoVitaDB-Downloader/releases/download/v2.9.1/NeoVitaDB.vpk) |
+| <img src="icons/FlashVita.svg" width="28" height="28" alt=""> FlashVita | [Open](https://github.com/robin994/FlashVita) | 🔴 Discontinued | [v0.15.31-alpha.1](https://github.com/robin994/FlashVita/releases/tag/v0.15.31-alpha.1) Pre-release | [Notes](https://github.com/robin994/FlashVita/releases/tag/v0.15.31-alpha.1) | Flash and SWF player powered by Ruffle | [FlashVita-v0.15.31-alpha.1.vpk](https://github.com/robin994/FlashVita/releases/download/v0.15.31-alpha.1/FlashVita-v0.15.31-alpha.1.vpk) |
+| <img src="icons/LiveAreaDesigner.png" width="28" height="28" alt=""> LiveArea Designer · [Web editor](https://robin994.github.io/LiveAreaDesigner/) | [Open](https://github.com/robin994/LiveAreaDesigner) | 🟡 Ongoing | [v1.31](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.31) Stable | [Notes](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.31) | Edit LiveArea cards and buttons on Vita | [LIVAREA01.vpk](https://github.com/robin994/LiveAreaDesigner/releases/download/v1.31/LIVAREA01.vpk) |
+| <img src="icons/NeoVitaDB-Downloader.png" width="28" height="28" alt=""> NeoVitaDB Downloader | [Open](https://github.com/robin994/NeoVitaDB-Downloader) | 🟡 Ongoing | [v2.9.1](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.9.1) Stable | [Notes](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.9.1) | Browse and install homebrew on Vita and PSTV | [NeoVitaDB.vpk](https://github.com/robin994/NeoVitaDB-Downloader/releases/download/v2.9.1/NeoVitaDB.vpk) |
 
 ## Game ports
 
 | Project | Source code | Status | Release | Install | Setup tools | VPK |
 | --- | --- | --- | --- | --- | --- | --- |
-| BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | Completed | [1.4](https://github.com/robin994/battleship-vita/releases/tag/1.4) Stable | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.4/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.4/battleship.vpk) |
-| BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
-| Strikers Vita | [Open](https://github.com/robin994/strikersVita) | Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
-| Tekken Tag Native | Closed | Ongoing | Awaiting first release | [Guide](docs/tekken-tag-native.md) | — | — |
+| <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.4](https://github.com/robin994/battleship-vita/releases/tag/1.4) Stable | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.4/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.4/battleship.vpk) |
+| <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
+| <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
+| <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | Awaiting first release | [Guide](docs/tekken-tag-native.md) | — | — |
 
 ## NeoVitaDB catalogs
 
@@ -35,8 +37,1153 @@ Use Production to browse published entries. Test previews changes before publica
 
 | Project | Source code | Status | GitHub Pages |
 | --- | --- | --- | --- |
-| NeoVitaDB Catalog (Production) | [Open](https://github.com/robin994/NeoVitaDB-Catalog) | Ongoing | [Open production catalog](https://robin994.github.io/NeoVitaDB-Catalog/) |
-| NeoVitaDB Catalog (Test) | [Open](https://github.com/robin994/NeoVitaDB-Catalog-Test) | Ongoing | [Open test catalog](https://robin994.github.io/NeoVitaDB-Catalog-Test/) |
+| <img src="icons/NeoVitaDB-Catalog.svg" width="28" height="28" alt=""> NeoVitaDB Catalog (Production) | [Open](https://github.com/robin994/NeoVitaDB-Catalog) | 🟡 Ongoing | [Open production catalog](https://robin994.github.io/NeoVitaDB-Catalog/) |
+| <img src="icons/NeoVitaDB-Catalog-Test.svg" width="28" height="28" alt=""> NeoVitaDB Catalog (Test) | [Open](https://github.com/robin994/NeoVitaDB-Catalog-Test) | 🟡 Ongoing | [Open test catalog](https://robin994.github.io/NeoVitaDB-Catalog-Test/) |
+
+## Changelogs
+
+Expand a project and select a version to read its release notes, newest first.
+
+<details>
+<summary><strong>Vita Display Calibration</strong> (3)</summary>
+
+<details>
+<summary>VitaDisplayCalibration v0.2.1 (Alpha) · 2026-12-03 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/VitaDisplayCalibration/releases/tag/v0.2.1)
+
+## Changes
+
+This alpha patch addresses #1, where color calibration was lost after waking from sleep and the console sometimes shut down when entering standby.
+
+- Suspend/resume-aware color calibration: defer direct CSC access during native power transitions.
+- Restore the active profile after the display has stabilized on wake, without reopening Settings.
+- Preserve interrupted color requests and existing CSC ownership checks.
+- Add power-lifecycle diagnostics and regression tests.
+
+## Upgrade
+
+Replace both matching core modules while unloaded, then reboot. Existing saved profiles are retained. The Quick Menu frontend is unchanged from v0.2.0; there is no need to reinstall QuickMenuReborn. Follow the included README and back up your taiHEN configuration first.
+
+## Validation
+
+All host regression tests, including simulated suspend/resume and interrupted updates, pass. VitaSDK compilation and package checksums have been verified. This is an alpha patch: physical suspend/resume confirmation and the reported intermittent shutdown remain pending. Start with stock brightness and a spare console, and stop if a shutdown or display failure occurs. Automatic brightness restoration on wake is not included.
+
+Thanks to the reporter for helping improve the plugin!
+
+</details>
+
+<details>
+<summary>VitaDisplayCalibration v0.2.0 (Alpha) · 2026-12-02 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/VitaDisplayCalibration/releases/tag/v0.2.0)
+
+## What's new
+
+- Automatic color profile restoration after startup, with a persistent recovery guard. No repeated consent or Settings visit needed.
+- Optional Quick Menu integration: live **− / +** profile selector, native separator, saved selection, and a persistent visibility toggle in Settings.
+- Preserves the last Custom profile when switching presets.
+- Experimental manual brightness extensions for supported OLED/LCD panels, with saved brightness preferences.
+- Six translations, configuration migration, improved diagnostics, and expanded tests.
+
+## Installation
+
+Download the ZIP and follow the included README. Back up your taiHEN configuration, remove old VDC entries, and install the two matching core modules first. The optional folder includes QuickMenuReborn V2.5 and the VDC frontend. No VPK required. Do not load conflicting display plugins or duplicate QuickMenuReborn entries.
+
+## Alpha notice
+
+Automatic color restoration and Quick Menu profile switching have been tested on a handheld Vita. The final separator has passed host UI tests and VitaSDK compilation; physical layout verification and wider hardware/firmware coverage are still pending. The kernel is byte-identical to the device-tested build. Automatic brightness restoration, scheduled Night Shift, and continuous resume reapplication are not included. PS TV/HDMI is not supported. Know how to boot with taiHEN plugins disabled before installing.
+
+Thanks to Muhammad Ibrahim for QuickMenuReborn (MIT).
+
+</details>
+
+<details>
+<summary>VitaDisplayCalibration v0.1.0 (Alpha) · 2026-12-01 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/VitaDisplayCalibration/releases/tag/v0.1.0)
+
+First public alpha for testing on spare PS Vita consoles. Includes native Settings integration, automatic language selection (English, Italian, French, Spanish, German, Portuguese), live RGB calibration, experimental black/white levels and shadow lift, profiles and persistent settings. Download the ZIP and follow the English README. Install both plugins together. Calibration is disabled after reboot; disable before sleep. The earlier RGB backend was tested on a physical Vita; the full advanced-level and multilingual release has passed build and host tests but still requires wider device testing. System-wide gamma, automatic boot/resume application and the visual VPK are not included. Report issues with model, real firmware, relevant plugins and reproduction steps.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>FlashVita</strong> (1)</summary>
+
+<details>
+<summary>v0.15.31-alpha.1 — FlashVita v0.15.31 Alpha 1 · 2026-09-28 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/FlashVita/releases/tag/v0.15.31-alpha.1)
+
+# FlashVita v0.15.31 Alpha 1
+
+This is the first public **Alpha** release of FlashVita, an experimental native Flash/SWF player for PlayStation Vita powered by Ruffle.
+
+## Highlights
+
+- AVM1 and AVM2 execution through the embedded Ruffle runtime.
+- Vita-native SceGxm hot rendering path with asynchronous render submission and vitaGL fallback/integration paths.
+- Native Vita audio, input, IME, storage and HTTP backends.
+- Per-game control profiles, analog mouse and touch input.
+- External game asset support under `ux0:data/FlashVita/gamefiles/<game>/`.
+- Local overrides and HTTP caching for SWFs that load additional data at runtime.
+- Extended-memory application attribute included in the VPK.
+
+## Installation
+
+1. Copy `FlashVita-v0.15.31-alpha.1.vpk` to the Vita using VitaShell USB or FTP.
+2. Install the VPK with VitaShell.
+3. Copy your legally obtained `.swf` files to `ux0:data/FlashVita/games/`.
+4. Launch FlashVita and use **Refresh** if needed.
+
+Games that need external files can use `ux0:data/FlashVita/gamefiles/<game>/`. See the README for directory examples, `data/` overrides and `origin.override.txt`.
+
+FlashVita does not include any Flash games or copyrighted game assets.
+
+## Alpha warning
+
+Compatibility is incomplete. Some SWFs may crash, render incorrectly, run slowly, require unavailable online services, or depend on unsupported browser/AIR APIs. Rendering, masks, filters, text, video, offscreen caching and performance are still under active development.
+
+Please report reproducible issues with the FlashVita version, SWF/game name, steps to reproduce, and `runtime.log` when available.
+
+## SHA-256
+
+`FlashVita-v0.15.31-alpha.1.vpk`
+
+`44bb9cf5f9983494b6e7e8e187c072fb56b45b6fce8864dfc754cfe708c098c0`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>LiveArea Designer</strong> (13)</summary>
+
+<details>
+<summary>LiveArea Designer v1.31 (Lossless Frame1 PNG) · 2026-10-18 · Stable</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.31)
+
+## LiveArea Designer v1.31 - No lossy compression on frame1
+
+Community-requested image quality improvement, implemented in **both the Web Editor and native PS Vita application**.
+
+### Frame1 artwork no longer loses colors
+
+- **frame1.png bypasses PNG8 palette quantization entirely.** It is now emitted as 8-bit-per-channel truecolor PNG (RGB 24-bit, or RGBA 32-bit with the Transparent button option).
+- **Already compatible, exactly sized PNG files are copied byte for byte.** This preserves your uploaded colors, palette, dithering and alpha rather than re-encoding the file.
+- Images that need resizing, JPG decoding or compositing are exported as lossless truecolor RGB/RGBA PNG, never reduced to 256 colors.
+- **Only frame1 is affected.** Frame2 onward, the gate, background, icon and bootscreen keep their optimized indexed PNG8 behavior.
+- The web editor labels the selected frame1's lossless behavior and warns when the generated frame1 PNG exceeds 384 KiB.
+- The XML layout, frame1 default `psla:eboot` target, ad0 gate handling, and VPK editing remain unchanged.
+
+### Important format details
+
+PNG files always use lossless zlib/DEFLATE compression internally. This release removes **lossy palette conversion**, not PNG's mandatory, pixel-perfect compression.
+
+**Experimental hardware compatibility:** inspection of stock Sony firmware found 8-bit RGBA LiveArea artwork, but full-color PNG support and size limits for every homebrew LiveArea frame are not yet verified. Very large RGB/RGBA files may fail to render or be rejected when installed. Validate on a real Vita before distributing VPKs with large frame1 images. No automatic fallback to PNG8 is applied to frame1 because that would defeat the purpose of this request.
+
+### Quality checks
+
+- The previously supplied 840x500 source artwork with **190,449 unique colors** exports as a **516,083-byte RGB PNG** with **zero changed pixels** (lossless).
+- 33 Node.js tests passed, including truecolor RGB/RGBA and alpha preservation.
+- Native C PNG encoder and byte-for-byte PNG pass-through smoke tests passed.
+- Chrome desktop/mobile browser tests passed, including a frame1 unchanged-PNG ZIP export, RGB resize and unchanged indexed frame2 output, plus VPK patching tests.
+- VitaSDK release VPK compiled from **clean commit abfa361**, ZIP integrity and SHA-256 validated. Unrelated local VPK editor changes were not included.
+
+Title ID: `LIVAREA01`.
+[Web editor](https://robin994.github.io/LiveAreaDesigner/) | [Source repository](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.30 (Preserve TinyPNG Quality) · 2026-10-18 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.30)
+
+## LiveArea Designer v1.30 — Exact PNG8 quality preservation
+
+This update fixes another reported LiveArea background quality issue in **both the web editor and PS Vita homebrew**.
+
+### What changed
+
+- **Removed the artificial 128 KiB limit for `bg0.png`.** Read-only inspection of a real retail PS Vita's stock `vs0:` firmware assets found valid Sony 840×500 PNG8 backgrounds up to **369,340 bytes**, far above the old 128 KiB cap. The new editor allows **384 KiB** for the indexed LiveArea card background — a conservative envelope based on observed Sony data, not a universal documented maximum.
+- **Existing optimized PNG8 backgrounds are preserved byte-for-byte**, without unnecessary palette rebuilding, when they are opaque, noninterlaced, 840×500 pixels and fit the observed size envelope. This is supported on both the web and native Vita editors.
+- **RGB sources with 256 or fewer unique colors are preserved without any RGB color loss** when converted to PNG8. A user-provided TinyPNG comparison image (840×500, 256 colors) passed through the new real web encoder with **0 changed RGB pixels**, resulting in a 157,447-byte PNG8 — below the updated background limit.
+- For photographic/high-color input, PNG8 still requires quantization. The default now prioritizes visual quality (dithering 0.50), with lower dithering and fewer colors only when needed to meet the correct *per-asset* limit. The original comparison sample yields a 152,536-byte PNG8.
+- `startup.png`, `icon0.png` and `pic0.png` retain their conservative size limits until their larger variants are tested on actual Vita hardware.
+- No network upload to TinyPNG and no external API key. The user-supplied copyrighted artwork used to validate pixel identity is not packaged in this repo or release.
+
+**Limitations:** This is **not** a claim that our quantizer produces the same palette as TinyPNG for an arbitrary 24-bit photographic source. PNG8 still has at most 256 colors, and further visual differences can occur for high-color originals. If you already have an optimized PNG8, import it directly to get identical output. The larger bg0 tolerance is supported by actual stock firmware samples, but exporting a new third-party package with large artwork should still be tested on the physical console.
+
+### QA
+
+- **30 Node.js unit tests** passed, including a >128 KiB PNG8 that retains all 256 colors.
+- Native C tests passed, including byte-for-byte PNG8 copy, binary identity when source is the destination, and template XML/settings smoke tests.
+- Chrome desktop/mobile integration passed, including source PNG8 exact reuse, VPK patch/import/export and ZIP assets.
+- VitaSDK VPK compiled successfully from **clean commit `9d31dfb`**, ZIP integrity checked. No unrelated local code changes were bundled.
+- Console's installed LiveArea Designer was not changed automatically by this release.
+
+**Title ID:** LIVAREA01
+[Web editor](https://robin994.github.io/LiveAreaDesigner/) | [Source](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.29 (Sharper PNG8 Export) · 2026-10-18 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.29)
+
+## LiveArea Designer v1.29 — improved PNG8 visual fidelity
+
+This release addresses visible image-quality loss in complex artwork containing soft shadows, lighting effects and gradients. It updates **both the browser editor and PS Vita native application**; VPK patching and LiveArea layout handling remain unchanged.
+
+### What changed
+
+- Replaced the coarse color lookup in v1.28 with **full-precision pixel matching against the four closest colors** from a finer RGB6 palette neighborhood.
+- Palette colors now undergo **eight refinement passes** using the actual image distribution instead of rounding away useful shades in the initial RGB5 histogram.
+- Uses **subtler dithering (0.15)** by default, gradually reducing to 0.10, 0.05 and 0.00 only when the image is too large. The palette remains at **256 colors** until the quality-preserving size adjustments are exhausted.
+- The web editor caches the refined palette across dithering attempts, avoiding expensive repeated palette searches.
+- All output remains **non-interlaced 8-bit indexed PNG + lossless DEFLATE**, respecting conservative Vita resource size limits.
+
+### Real-artwork test
+
+Using user-supplied 840x500 source artwork containing approximately **190,449 distinct RGB colors**, our older v1.28 exporter produced a 127,169-byte PNG with mean squared RGB error **28.37** (33.60 dB PSNR). The new exporter produced a **128,401-byte PNG** with error **21.99** (34.71 dB PSNR), a measured **22.5% reduction in error** while remaining under the 128 KiB bg0 limit.
+
+**Important limitations:** PNG8 offers at most **256 distinct RGB colors**, so the source with 190,000+ colors **cannot be preserved losslessly**. More detailed artwork will still have some gradients/banding, and different artwork can produce different results. We are improving visual fidelity within confirmed Vita-oriented PNG8 restrictions, not switching to an unverified 24/32-bit format. The submitted copyrighted artwork used to benchmark this release is **not** part of this repository or VPK.
+
+### Quality assurance
+
+- **30 Node.js unit tests passed**, including palette reuse, image fidelity, size fallback, alpha/PNG8 validity and ad0 gate-less XML.
+- Native C exporter, template-preview, settings, and quantization tests passed.
+- Chrome desktop/mobile integration suite passed, including per-frame assets, VPK patching and ZIP export.
+- VitaSDK VPK built from clean commit `ff12e9c`, checked for ZIP integrity and verified against its SHA-256 checksum. Unrelated local changes were not included.
+- Final visual inspection on real PS Vita LiveArea is still needed. The console's installed app was not updated automatically.
+
+Title ID: `LIVAREA01`.
+[Web editor](https://robin994.github.io/LiveAreaDesigner/) | [Source](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.28 (ad0 Fix + High-Fidelity PNG8) · 2026-10-17 · Stable</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.28)
+
+## LiveArea Designer v1.28 — ad0 startup-gate fix + much better image quality
+
+This update implements two requests from PS Vita LiveArea designers. It applies to **both the web editor and PS Vita homebrew**.
+
+### 1. `ad0` has no startup gate
+
+- Exporting `ad0` now produces **no `<gate>` element and no `<startup-image>` reference** in `template.xml`.
+- `startup.png` is no longer included in a freshly exported `ad0` ZIP or native asset bundle.
+- This follows the extracted firmware RCO metadata, so other genuinely gate-less styles (`ad1`–`ad4`, `music`) also skip the gate.
+- The web editor hides the gate-upload widget when the selected style has no gate; switching back to a gate-capable style restores it without deleting any image.
+
+### 2. High-fidelity PNG8 instead of the harsh fixed palette
+
+- The old **7×8×4 fixed RGB palette** was the cause of the severe color shift, not zlib compression itself.
+- **New image-adaptive 256-color palette** on both web and Vita: weighted median-cut selection, palette refinement and mild error diffusion. Logos with 256 or fewer colors retain their original RGB colors exactly (255 with a reserved transparency entry).
+- On a synthetic 3-channel gradient, the native quantizer produced about **9% of the old weighted squared color error**. Real-artwork results vary; this is not a claim of parity with TinyPNG.
+- The PNGs remain **non-interlaced, 8-bit palette-indexed and zlib compressed**, consistent with PS Vita shell expectations. `pic0.png` has a full 256-entry palette.
+- Vita size constraints are now checked for common restricted files: `bg0.png` and `icon0.png` (128 KiB), `startup.png` (64 KiB), `pic0.png` (256 KiB). If a file is too large, export first disables dithering while keeping 256 colors; only if necessary does it reduce the palette. The web export reports size-based adjustments. Files that cannot fit fail with a clear message rather than silently producing oversized assets.
+- Web PNG filtering now compares adaptive filters vs. filter-0 and uses the smaller lossless result.
+- Everything runs locally — **no upload to tinypng.com or other service**, no API keys and no binary/third-party quantizer dependency.
+
+**Known trade-off:** PNG8 can represent only 256 palette entries. RGB precision is exact for low-color images, but images with more than 256 colors remain quantized; partial alpha is still thresholded to transparent or opaque.
+
+### QA
+
+- **29 Node.js tests** passed, including exact-color PNG output, gradient-quality comparison, transparency, file-size fallback, full-palette pic0 and gate-less ad0 XML.
+- Native C PNG quantization and XML smoke tests passed (strict warnings); Chrome desktop/mobile E2E passed including full ZIP and VPK import/edit/export checks.
+- VitaSDK v1.28 VPK compiled and passed ZIP integrity checks from a **clean snapshot of commit `a25c810`**. Unrelated local VPK-import work was not included.
+- Final hardware testing of the new exported images and ad0 layout on a real PS Vita is still recommended. **The console's currently installed app was not modified by this release process.**
+
+Title ID: `LIVAREA01`.
+[Web editor](https://robin994.github.io/LiveAreaDesigner/) · [Source repository](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.27 (frame1 psla:eboot default) · 2026-10-16 · Stable</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.27)
+
+## LiveArea Designer v1.27 — frame1 launches the homebrew by default
+
+Community-requested improvement: **new frame1 liveitems now have `psla:eboot` as their default target**, so selecting frame1 or exporting a newly created LiveArea uses the correct native executable-launch link.
+
+- Supported by both the **web editor** and the **native PS Vita homebrew**.
+- Works across all supported LiveArea layout styles. Every other frame retains its existing default target behavior.
+- **Existing custom targets are preserved**, including deliberately empty targets and values read from imported homebrew VPKs. This is a default for a new, unconfigured frame1 only.
+- The generated `template.xml` includes `<target>psla:eboot</target>` for the default frame1 liveitem.
+- Other settings, image optimization, VPK import/export and X/Y coordinate sign options are unchanged.
+
+### QA
+
+- 22 Node.js tests passed, including default frame1 links and explicit custom/empty target preservation.
+- Native XML and frame geometry smoke tests passed.
+- Chrome desktop and mobile integration tests passed, including frame switching, changing frame1 target and VPK import/export.
+- VPK compiled from the **clean commit `e03042e`** using VitaSDK; ZIP integrity verified. No unrelated local changes were bundled.
+
+**Note:** the new native option still requires a final on-device hardware test; the original VPK modification process remains experimental.
+
+**Title ID:** LIVAREA01
+[Web editor](https://robin994.github.io/LiveAreaDesigner/) | [Source repository](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.26 (Invert X/Y Editor Coordinates) · 2026-10-16 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.26)
+
+## LiveArea Designer v1.26 - Invert X and Y in the editor
+
+You can now choose the coordinate sign conventions that make sense for your layout, without moving any artwork or changing how LiveArea XML is generated.
+
+### New editor options
+
+- **Invert X** - swap positive/negative X values (left vs. right).
+- **Invert Y** - swap positive/negative Y values (up vs. down).
+- The switches work **independently** and are **OFF by default** so existing projects continue to show the same values as v1.25.
+- The visible **CENTER X/Y**, editable X/Y numeric inputs, copied coordinates and input min/max automatically follow your chosen signs.
+- Preferences survive reload, style changes and frame selection; existing saved pixel positions are retained.
+- PS Vita homebrew has the same controls in **Settings > Template + VPK**, above the mini-preview, and saves them as `invert_x` / `invert_y` in `ux0:data/LiveAreaDesigner/settings.ini`.
+
+**Important:** These switches affect **the editor's presentation and input only**. The exported `template.xml` continues to use native PS Vita/RCO frame coordinates, and your LiveArea artwork never moves merely because an option was toggled. The Template Preview labels the XML frame offsets separately.
+
+### Testing
+
+- **21 Node.js unit tests** pass, including reversible coordinate transformations and XML independence.
+- Native Vita C geometry, XML and settings save/reload tests pass.
+- Chrome desktop/mobile integration tests pass, including both toggles, numeric editing, copied signs, refresh persistence and VPK import/export.
+- VitaSDK **v1.26 VPK** compiled and passed ZIP integrity checks. Release compiled from a **clean Git archive of commit `1dfd291`**; no unrelated local modifications were bundled.
+
+No physical console run was performed for this release. A hardware smoke test of the new Vita settings toggles is still recommended.
+
+**Title ID:** LIVAREA01
+[Web editor](https://robin994.github.io/LiveAreaDesigner/) | [Source repository](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.25 (Y coordinate correction) · 2026-10-16 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.25)
+
+## LiveArea Designer v1.25 - Y coordinate direction fix
+
+Fixed the direction of the Y axis in the PS Vita homebrew and web editor after community feedback:
+
+- **Center origin (0,0); X positive right/negative left; Y positive UP/negative DOWN.** Dragging a liveitem lower now decreases its displayed Y value. The numeric geometry controls, copied coordinates and exported XML match this convention.
+- `template.xml` offsets are correctly relative to the selected firmware frame center, following the RCO +Y-up convention.
+- Opening an existing homebrew VPK imports signed Y offsets consistently on web and Vita. Odd image dimensions now round-trip without a one-pixel drift.
+- Existing editor projects keep their saved screen pixel positions (no migration needed).
+- Updated web module cache versions so browsers fetch the corrected geometry immediately.
+
+### QA
+
+- 20 Node.js unit tests passed and PS Vita native XML/geometry smoke tests passed on the exact release commit.
+- Chrome desktop/mobile integration tests passed, including signed numeric Y controls, signed imported VPK XML and multi-frame ZIP/VPK integrity.
+- VitaSDK release build succeeded; VPK ZIP integrity passed. Built from a **clean exported snapshot of commit d855ba7** with no additional local uncommitted changes.
+
+**Hardware validation:** A fresh on-device test of the corrected native XML positioning is still recommended. Retain the original VPK when using the VPK patcher.
+
+Title ID: `LIVAREA01`.
+[Web editor](https://robin994.github.io/LiveAreaDesigner/) | [Source repository](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.24 (VPK Editing + PNG8 Optimization) · 2026-10-16 · Stable</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.24)
+
+## LiveArea Designer 1.24 - VPK Editing + Smaller PNG8 Exports (experimental)
+
+This release implements community suggestions to simplify the UI, hide rarely-used palette controls, allow editing existing homebrew VPKs, and explain/improve the image compression pipeline.
+
+### New: Open and modify a homebrew VPK
+
+- **Web:** click **Open VPK…**, select a VPK locally, inspect its LiveArea background, startup gate, supported frame images and template.xml fields, then edit frame images, text, targets and geometry. Choose **Export modified VPK** to download a new `<original>-livearea.vpk` file. The source VPK remains unchanged; processing is local in the browser.
+- **PS Vita:** in **Template + VPK** Settings, choose **Open VPK** and browse for a local VPK; after editing, use **Patch VPK** to export to `ux0:data/LiveAreaDesigner/export/modified_livearea.vpk` without overwriting the source archive.
+- Untouched VPK entries including `eboot.bin`, `sce_sys/param.sfo` and unrelated game data are preserved. The web repacker preserves their *compressed* original data, checksum and ZIP method.
+- When only XML text/target/position has changed, the web exporter can reuse the originally imported image bytes instead of recompressing them.
+
+### Cleaner UI
+
+- The **fallback palette** is inside collapsible **Advanced appearance** controls.
+- Advanced language restrictions and seldom-used XML options are collapsed by default.
+- Unnecessary technical copy and secondary metrics no longer crowd the preview. The primary action is **Export LiveArea Assets**; supporting tools are under **More tools**.
+
+### PNG8 compression, explained and improved
+
+- Older versions already produced indexed **PNG8 images with zlib/DEFLATE**, suitable for LiveArea assets. Version 1.24 additionally removes unused palette entries and chooses adaptive PNG filters before zlib compression; use **Optimize PNG8 images** (on by default) in the web UI.
+- Native PS Vita export uses stronger zlib compression and adaptive libpng filters.
+- On a simple 200 x 160 test illustration the PNG8 was reduced from **945 to 126 bytes**. Results vary significantly by source image.
+- **Important:** compression is lossless *after* PNG8 quantization; quantization itself is lossy in color detail and reduces alpha to transparent/opaque. Some imported PNGs retain their exact original bytes when unchanged.
+
+### Validation
+
+- 19 Node.js unit tests pass (ZIP parsing/integrity, CRC, compressed streams, paths, PNG8 geometry and frame XML).
+- Chrome desktop and mobile integration tests pass, including local import/edit/export of a complete VPK with unchanged executable/SFO/game assets.
+- An actual VPK compiled by VitaSDK was read and patched successfully and passed unzip integrity testing with identical executable and SFO hashes.
+- VitaSDK VPK build and native host smoke tests pass.
+
+### Known limitations
+
+- The **web VPK importer accepts only non-encrypted, single-volume ZIP32 VPKs up to 512 MiB**. No ZIP64, split or encrypted archives.
+- The VPK importer targets ordinary homebrew LiveArea XML with a single editable liveitem per native frame. Complex existing multi-liveitem, animated, signed/protected and vendor-specific XML structures are not fully preserved.
+- The native patcher may require enough free space for a complete additional VPK. It keeps the source VPK untouched and modifies a separate output.
+- **No end-to-end on-device test of the new native VPK editing flow has yet been performed.** This is an experimental pre-release: retain your original archive and test patched VPKs on hardware before distributing.
+
+Title ID: `LIVAREA01`. [Web editor](https://robin994.github.io/LiveAreaDesigner/) · [Source and documentation](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.23 (Multi-Frame Liveitems) · 2026-10-16 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.23)
+
+## LiveArea Designer 1.23 - Independent Liveitems for Every Frame (experimental)
+
+### Main change
+
+Preview Template now displays the **actual liveitem content in each native RCO frame slot**, instead of drawing one extra floating button rectangle over the template. Choose any frame and edit its own content; all configured frames remain visible together.
+
+- Every native frame has an independent PNG/JPG image, color, transparency, aspect ratio, X/Y, width/height, optional text and target URI.
+- **Web:** click a frame, choose **FrameN image > Upload frame image**, and edit its content. Drag within the selected frame, use the yellow resize handle, edit the numeric geometry or press **Fit image to selected frame**. Selecting another frame restores that frame's own saved artwork and settings.
+- **PS Vita:** select the native frame in Preview Template, use the **Colors / Images** Settings tab to browse for its image, and drag/resize the selected frame's liveitem. SELECT toggles preview, Square cycles style, L cycles frame, Cross fits its liveitem. Rear touch is ignored.
+- Native state is saved per-frame in `ux0:data/LiveAreaDesigner/settings.ini`; images are cached at reduced preview resolution to limit memory use.
+- **Multi-frame export:** `template.xml` contains the liveitem for **every frame in the selected layout**. Assets are named `frame1.png`, `frame2.png`, etc. The web ZIP includes the complete `sce_sys/livearea/contents/` tree; the Vita app exports to `ux0:data/LiveAreaDesigner/export/`.
+- Existing settings/legacy single-button images are preserved and associated with the previously selected frame on the website.
+
+### Fixed system layout vs editable content
+
+System frame slots are defined by the PS Vita firmware's RCO metadata and **cannot be repositioned** by template.xml. In this editor, move/resize applies to the liveitem *inside* a selected native slot, with clipping/bounds guidance. System chrome/animations remain illustrative.
+
+### Quality assurance
+
+- VitaSDK v1.23 VPK compiled; VPK archive integrity checked.
+- Native host tests verify independent per-frame INI save/reload and multiple frame entries in XML.
+- 14 Node geometry/XML tests pass.
+- Chrome desktop/mobile E2E tests pass, including **two distinct uploaded frame images**, different geometry/text per frame, IndexedDB persistence after reload, valid 5-frame XML, distinct exported PNG8 assets, and ZIP integrity.
+- **New native multi-frame rendering and export have not yet been validated in an on-device run**, so this is an experimental pre-release.
+
+**Title ID:** LIVAREA01. [Online editor](https://robin994.github.io/LiveAreaDesigner/) · [Documentation](https://github.com/robin994/LiveAreaDesigner#readme)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.22 (Native Template Layouts) · 2026-10-16 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.22)
+
+## LiveArea Designer v1.22 - Native RCO Template Layout Preview
+
+This update fixes a significant issue in v1.21: toggling **Preview Template** and switching between layout styles barely changed the appearance of the preview.
+
+### What changed
+
+- **19 LiveArea styles with actual frame-slot geometry**, reconstructed from the `layout_hint` records in a PS Vita's `vs0:/vsh/shell/livearea/*.rco` resources. Only numerical geometry is distributed; proprietary firmware files are not included.
+- Every frame is displayed in Preview Template with a selectable outline. Frame counts and positions really change by style (e.g. `a1`/`a2`: 3 frames, `a3`/`a4`: 5 frames, `a5`: 7 frames).
+- The selected frame is highlighted in gold; a liveitem that does not fit is outlined in red.
+- **Web:** click an available frame directly or choose one from the dynamically updated frame dropdown. **Fit image to selected frame** centers it and scales it down to fit. Live frame-relative X/Y offsets are shown below the preview.
+- **Native PS Vita:** the editor and settings mini-preview now draw the same firmware slot geometry. Select a frame by tapping it, press Square to cycle styles, L to cycle the available frames, Cross to center/fit the liveitem, or SELECT to toggle the preview.
+- **XML:** both editors calculate exported image X/Y relative to the **selected frame center** using firmware metadata, rather than the overall card center.
+- Web stylesheet and module scripts carry the 1.22 version parameter to prevent stale browser caches from loading the old preview.
+- Includes documented extraction/regeneration tools for obtaining slot metadata from your **own** PS Vita.
+
+### QA
+
+- VitaSDK v1.22 build succeeded and VPK ZIP integrity verified.
+- Host C native geometry, XML and asset browser tests passed.
+- 12 Node.js unit tests passed.
+- Chrome desktop and mobile smoke tests passed, including 5 visually distinct `a1`-`a5` renders, native frame selection, interactive drag, XML synchronization, persistence, and downloadable PNG8/ZIP checks.
+
+### Important limitations
+
+The slot positions, sizes and gate centers come from Vita firmware metadata; **system artwork, clipping rules and dynamic slots are still approximated**. The new native renderer and final exported LiveArea package **have not yet undergone an end-to-end PS Vita on-device validation**. The release is intentionally marked as experimental.
+
+Title ID: `LIVAREA01`. Existing installation/settings remain compatible.
+
+[Open Web Editor](https://robin994.github.io/LiveAreaDesigner/) · [Source & instructions](https://github.com/robin994/LiveAreaDesigner)
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.21 (Template Preview) · 2026-10-16 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.21)
+
+## LiveArea Designer v1.21 - Preview Template (experimental)
+
+Both the [GitHub Pages editor](https://robin994.github.io/LiveAreaDesigner/) and the native Vita homebrew now support **Preview Template** mode.
+
+### Features
+
+- Toggle between the simple editing canvas and an **illustrative LiveArea template preview** showing the system update/manual strip, a fixed startup gate, the selected frame, and optional frame text/target.
+- Move or resize the liveitem inside the preview; the coordinates and exported `template.xml` update from the same values.
+- The gate moves with the selected template style (`a1`: centered; `psmobile`: right). Other styles are shown schematically.
+- Preview mode is persisted across restarts and never changes the exported XML by itself.
+- **Web:** click **Preview Template** above the canvas or press P; changing Style, Frame, Images, Link and Frame Text in Settings updates the preview instantly. **Export PNG Preview** captures whichever mode is active.
+- **Vita:** tap **Preview Template** in **XML + Assets**, press SELECT in the editor, or tap the footer toggle. While enabled, press Square to cycle styles or L to cycle frame IDs; front touchscreen/D-pad movement and aspect-preserving resize remain available.
+
+### Important limitations
+
+System frame slots and exact gate offsets are fixed by the PS Vita shell. The positions drawn here are *illustrative*, not a pixel-perfect rendering of Sony's internal LiveArea layouts. Frame `x/y` values in the exported XML are frame-relative estimates and must be validated on hardware. The physical Vita version's preview and XML exporter are compiled and statically tested but **have not been verified in a fresh on-device run** of this release.
+
+### Validation
+
+- VitaSDK build and VPK archive integrity passed.
+- Native template XML, gate geometry and asset browser smoke tests passed.
+- 10 web unit tests and Chrome desktop/mobile interaction tests passed, including template toggling, dynamic style/frame updates, drag-to-edit, XML synchronization and state persistence.
+
+**Title ID:** `LIVAREA01`; this VPK updates the existing homebrew without changing its title ID.
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.20 (Experimental) · 2026-10-16 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.20)
+
+## LiveArea Designer v1.20 — LiveArea asset/template export (experimental)
+
+This update brings the archived Hackinformer LiveArea asset guide into both the PS Vita homebrew and the [web editor](https://robin994.github.io/LiveAreaDesigner/).
+
+### What's new
+
+- Corrected card preview to 840 × 500 px at 960 × 544 with a 44 px protected top system-control band.
+- Signed coordinates relative to the card's center: negative left/up, positive right/down.
+- Aspect-ratio lock for resizing; selectable transparent button background.
+- Export **template.xml** with basic standard gate, editable frame image, target URI, style, and optional language/text/age/model fields.
+- Convert background, startup and button art into Vita-oriented 8-bit indexed PNGs (including binary transparency for supported assets).
+- Optional icon0.png (128 × 128), pic0.png (960 × 544), and manual pages (001.png, etc.).
+- Web app exports individual template.xml and a ready-to-integrate ZIP of the sce_sys asset tree.
+- PS Vita app exports XML and images to ux0:data/LiveAreaDesigner/export/ with a new Settings tab and optional image/folder pickers.
+
+### IMPORTANT: layout fidelity
+
+The native LiveArea gate and frame slots are **fixed by the selected template style**. The preview is a design aid, and whole-card centered coordinates cannot necessarily position a real frame element in the exact same spot. Frame x/y in the generated XML are frame-relative **estimates**: validate the chosen frame and offsets on physical hardware. Some system-only styles do not have working functionality in a homebrew.
+
+The default link target is https://example.com; customize it before publication. The native version currently accepts target/text/language through its settings.ini; the web edition has direct inputs.
+
+### QA / status
+
+- VitaSDK 1.20 build succeeded; VPK archive integrity verified.
+- Host C template writer and filesystem tests passed.
+- Node.js geometry/XML/ZIP tests passed.
+- Headless Chrome desktop/mobile interaction and downloaded ZIP/PNG8 integrity tests passed.
+- **New exporter and layout fidelity have not been hardware-tested on a PS Vita.** Therefore this is a pre-release.
+
+**Title ID:** LIVAREA01. Install or update with VitaShell. Existing settings are preserved.
+
+Full instructions: [README](https://github.com/robin994/LiveAreaDesigner#readme).
+
+</details>
+
+<details>
+<summary>LiveArea Designer v1.11 (Preview) · 2026-10-15 · Stable</summary>
+
+[Original release](https://github.com/robin994/LiveAreaDesigner/releases/tag/v1.11)
+
+## LiveArea Designer v1.11 — first public preview
+
+Native PS Vita homebrew for prototyping the position and size of a LiveArea button relative to a card, with measurements in screen pixels.
+
+### Features
+
+- Visual editor at the PS Vita's native 960 × 544 resolution with card-relative X, Y, width, height, right and bottom offsets.
+- Move and resize the button using the **front touchscreen** or D-pad (1 px; hold R for 10 px).
+- Import PNG/JPG images independently for the card and button.
+- Navigate the Vita filesystem using a built-in image browser.
+- Ten built-in solid colors for card and button, live preview and persistent settings.
+- **v1.11 fix:** rear touchpad ignored; drags remain associated with the initiating front finger.
+
+### Installation
+
+1. Download **LIVAREA01.vpk** from the Assets section below.
+2. Copy it to the PS Vita using VitaShell FTP/USB.
+3. Open the VPK in VitaShell and confirm installation or update.
+4. Start **LiveArea Designer** from the LiveArea.
+
+**Title ID:** `LIVAREA01`
+
+### Current limitations
+
+This is a pre-release proof of concept: card geometry is provisional (840 × 480), only one button is supported and LiveArea XML export is not implemented. Images may be up to 2048 × 2048 px and 12 MiB each.
+
+Verified with a clean VitaSDK build, host browser smoke test, and VPK archive integrity test. The newest front-touch-only correction has **not yet been confirmed on physical hardware** following the fix.
+
+Source code and build instructions are available in the repository [README](https://github.com/robin994/LiveAreaDesigner#readme). Licensed under MIT.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>NeoVitaDB Downloader</strong> (11)</summary>
+
+<details>
+<summary>v2.9.1 · 2026-08-16 · Stable</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.9.1)
+
+- fix self-update, it will start working from next releases
+- VitaDB basecode upgrade to v2.7 (for more info about what it does, check vitadb-downloader changelog)
+- fix vitadb as source
+
+</details>
+
+<details>
+<summary>v2.9.0 · 2026-08-08 · Stable</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.9.0)
+
+- On first launch (and every launch until accepted), the app now shows a disclaimer explaining
+  that catalog homebrew comes from community sources not individually vetted by the developer,
+  and that installing it is done at your own risk. Declining closes the app without saving
+  acceptance, so it's shown again next time; nothing else runs until it's accepted.
+- Downloads and Likes now show "Unavailable" instead of "0" when there's no real count for an
+  entry, instead of displaying a number that could be mistaken for an actual zero.
+
+</details>
+
+<details>
+<summary>v2.8.6 · 2026-08-08 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.8.6)
+
+- No longer sends a spoofed Chrome user agent on every request
+- Fixed PSP icons fetched by the new bulk download (see v.2.8.5) landing in a local folder nothing
+  else ever looks in, so they never actually showed up despite downloading successfully.
+- Fixed the bulk icon download re-fetching the same icons on every single launch instead of only
+  when actually needed
+
+</details>
+
+<details>
+<summary>v2.8.5 · 2026-08-08 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.8.5)
+
+- Fixed a crash that could happen while downloading the app list or missing icons
+- Fixed a crash that could happen when most or all icons needed downloading at once
+- Missing icons are now fetched in a single bundled download instead of one request per icon
+  when there are many of them, which is both faster and avoids the two issues above in the
+  first place. Falls back to downloading them individually if the catalog doesn't support this
+  yet or the bundle can't be fetched.
+
+</details>
+
+<details>
+<summary>v2.8.4 · 2026-08-07 · Stable</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.8.4)
+
+- Fixed switching to a different catalog (from the dropdown next to the Search bar) always
+  reverting back to the official catalog - the fallback that's meant to apply only when
+  `catalog.cfg` is missing or empty ran unconditionally instead, silently discarding whatever
+  catalog had just been read from the file.
+- Fixed a crash that could happen after switching catalogs twice in a row
+- Fixed a heap buffer overflow while parsing a catalog's app list
+
+WARNING THERE IS NEED of tweaking entries into the catalog , someone may not be working actually, the project is still young need some time to settle and get stable
+
+</details>
+
+<details>
+<summary>v2.8.3 — v.2.8.3 · 2026-08-07 · Stable</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.8.3)
+
+- Fixed some Vita homebrews (e.g. Freegemas, OceanPop) failing to install
+
+</details>
+
+<details>
+<summary>v2.8.2 · 2026-08-07 · Stable</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v2.8.2)
+
+- Fixed animated theme backgrounds (and homebrew trailers)
+- Fixed a black screen that could still occur even when the fix above didn't apply
+- Fixed a memory leak in video playback cleanup
+- Fixed the previous theme's background lingering on screen ("ghosting")
+
+</details>
+
+<details>
+<summary>v.2.8.1 hotfix self-update · 2026-08-04 · Stable</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v.2.8.1)
+
+- Fixed the in-app self-update looping forever on a fresh update: a stray extra slash in the
+  extraction path meant a `.vpk`-packaged update (as opposed to the old PSARC format) got written
+  somewhere other than where the app actually loads from, so it kept detecting itself as outdated
+  and re-downloading the same update every time it relaunched. If you're stuck in this loop on
+  v.2.8.0, install this version's `.vpk` manually once to break out of it.
+
+</details>
+
+<details>
+<summary>v.2.8.0 - BROKEN RELEASE · 2026-08-04 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v.2.8.0)
+
+- Fixed themes potentially corrupting `theme.ini` into a multi-gigabyte file and crashing the app
+  on every subsequent launch, if a theme download failed partway (e.g. hitting GitHub's rate
+  limit). Theme downloads and installs now fail cleanly with an error message instead.
+- Fixed a stack buffer overflow when parsing a malformed or corrupted `theme.ini`.
+- Self-update version checks now compare major.minor.**patch** instead of just major.minor, so a
+  future patch release (e.g. v.2.8.1) is correctly detected as newer and can be installed in-app.
+- Fixed the first-boot SharkF00D bootstrap (needed to set up `libshacccg.suprx`) freezing forever
+  on an interrupted or corrupted download, which could look like the app crashing. A failed
+  download now shows a clear error asking you to check your connection and relaunch, instead of
+  hanging or silently continuing with a broken install.
+- Fixed the apps list not actually being sorted after switching catalogs — it stayed in raw parse
+  order until you manually reselected a sorting mode, even though the active sort was still shown
+  as selected.
+- Added a new default sort mode, "Recently Added", showing what's newest in the catalog itself
+  rather than the underlying homebrew's own release date. The old "Most Recent" (which sorts by
+  that release date) is still there, renamed to "Recently Updated" to make the difference clear.
+
+WARNING AUTO UPDATE STILL BROKEN , UPDATE MANUALLY
+
+</details>
+
+<details>
+<summary>v.2.7 · 2026-08-03 · Stable</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v.2.7)
+
+## What's Changed
+* docs: match filename with release namee by @Producdevity in https://github.com/robin994/NeoVitaDB-Downloader/pull/3
+
+## New Contributors
+* @Producdevity made their first contribution in https://github.com/robin994/NeoVitaDB-Downloader/pull/3
+
+**Full Changelog**: https://github.com/robin994/NeoVitaDB-Downloader/compare/v.2.6...v.2.7
+
+</details>
+
+<details>
+<summary>v.2.6 · 2026-08-02 · Stable</summary>
+
+[Original release](https://github.com/robin994/NeoVitaDB-Downloader/releases/tag/v.2.6)
+
+**Full Changelog**: https://github.com/robin994/NeoVitaDB-Downloader/commits/v.2.6
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>BattleShip Vita</strong> (10)</summary>
+
+<details>
+<summary>1.5.2 Test Build (PS Vita) - Entry Sync · 2026-10-09 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/1.5.2)
+
+## BattleShip Vita 1.5.2 — AdHoc Entry Synchronization Test
+
+**Experimental pre-release, based on 1.5.1.** Previous builds (`1.5.1` and `1.5-test`) remain available unchanged. Both PS Vitas must install **this same 1.5.2 VPK** before joining one AdHoc lobby.
+
+### Changes vs 1.5.1
+
+- **Deterministic fighter entry sequence in netplay.** The game previously selected one of three fighter entry timelines with a presentation-only random stream that is not synchronized across peers. This choice actually controls when fighter statuses change; in logs it correlates with the first fighter divergence at frames 120/144. AdHoc/modern netplay now selects sequence 0 on both consoles, while offline retains random presentation.
+- **Guard null GObj in `gcMoveGObjDL`.** Prevents a CSS/display-list null-pointer crash and logs the unexpected call (rate-limited).
+- **Guard missing animation keyframes in `syInterpGetFracFrame`.** Avoids a null-keyframe dereference observed during Vita coredump analysis; invalid animation data returns a safe fallback.
+- Uses a distinct **netplay build ID `1.5.2`** to prevent connecting to incompatible previous test VPKs.
+
+No experimental UDP-input-frontier or redundancy changes have been reintroduced. Rollback window and network packet scheduling are unchanged relative to 1.5.1.
+
+### Test priority
+
+1. **AdHoc 1v1**, on both Vitas, for several consecutive games. Confirm both logs show `[NETPLAY][DET] deterministic fighter entry focus=0` and no initial `FIRST PARTITION MISMATCH category=fighter0/fighter1`.
+2. **Two humans + one CPU**; confirm character, actions and status stay synchronized.
+3. **Two humans + two CPUs**; test again for early state divergence.
+
+If a desync remains, please attach both `ssb64.log` files from the same session; if a Vita crashes, include the matching `psp2core*.psp2dmp` file. These guards are defensive, and real-hardware stability still requires testing.
+
+### Assets
+
+- `battleship.vpk` — Vita executable, built with ID `1.5.2`.
+- `texture_pack_1x.zip` — lowest resource use.
+- `texture_pack_1.5x.zip` — balanced quality/performance.
+- `texture_pack_2x.zip` — highest texture quality, higher resource use.
+
+Texture packs are unchanged from release 1.5.1. Install only one texture pack at a time.
+
+### Source provenance
+
+- BattleShip release branch: `release/1.5.2` (commit `bcdb83e8fc36e7c16a96d81113d70f3fbfbd32f6`).
+- `decomp` submodule: `37dacfe57eb28dc9f7628a10dc3ceb6d603642ff` (same-named release branch).
+- `libultraship` and `torch` pinned to their 1.5.1 commits. No in-progress Smash Remix modifications included.
+
+</details>
+
+<details>
+<summary>1.5.1 Test Build (PS Vita) · 2026-09-30 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/1.5.1)
+
+## BattleShip 1.5.1 - Test Build
+
+This is a test release focused on ad-hoc/netplay stability and determinism. It does not replace the previous `1.5-test` release.
+
+### Main changes
+- Improved deterministic CPU selection across both Vitas.
+- Added rollback-state hardening for fighter topology and attachment restoration.
+- Fixed an item-manager state leak between scenes that could cause a state mismatch from frame 0.
+- Fixed a rollback crash caused by pause/interface cleanup being replayed during resimulation.
+- Added per-partition determinism diagnostics to identify the first real RNG/fighter/stage/map/item/weapon divergence.
+
+### Test focus
+Please test, in this order:
+1. 2 humans + 2 CPUs
+2. 2 humans + 1 CPU
+3. 1 vs 1
+
+If a desync or crash occurs, please attach `ssb64.log` and the latest `psp2core` dump if one is generated.
+
+Both Vitas must use the same VPK for netplay testing.
+
+</details>
+
+<details>
+<summary>1.5-test — 1.5 Test Build (PS Vita) - 2026-09-24 · 2026-09-24 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/1.5-test)
+
+> **Rollback notice (2026-09-25):** the experimental follow-up VPK published on 2026-09-25 caused early AdHoc 1v1 desyncs and inconsistent CPU character selection between peers. The release asset has been restored byte-for-byte to the original first test VPK from 2026-09-24 (SHA-256 `f8cf9b0eded17b18930411a828d1bf26affbaecc31f5cd0e673399bca4dbaaf1`).
+
+Test prerelease for the PS Vita port. This is the build testers reported as substantially more stable in AdHoc 1v1, with multiple matches completed without disconnects or desyncs.
+
+## Fixes included
+- Fixed a reproducible VS Results crash caused by an out-of-bounds rank/spot calculation when 3P/4P matches end with tied placements.
+- Hardened VS Results fighter placement, distance IDs and fighter-object handling against invalid indices/pointers.
+- Added bounded `VS_RESULTS_*` diagnostic markers for hardware reports without re-enabling the heavy runtime/slow-frame diagnostics.
+- Reduced Vita CPU/render pressure in scenes with many fighters, including 1P Yoshi/Kirby/Fighting Polygon Team-style encounters and 4-player scenes.
+- Reduced team-intro work and other avoidable per-frame/event overhead.
+- Kept Vita save I/O changes intended to reduce stalls/crashes around save-heavy transitions and credits.
+- Heavy runtime, scene and slow-frame diagnostics are disabled in this test build.
+
+## What to test
+1. AdHoc 1v1 stability across several consecutive matches.
+2. CPU-player matches are still considered experimental: if character selection differs between the two Vitas or the match disconnects, attach logs from both peers if possible.
+3. 3-player and 4-player Time/Stock matches, especially tied results.
+4. 1P mode through Yoshi, Kirby and Fighting Polygon Team encounters.
+5. Credits/end of 1P mode and save transitions that previously crashed.
+
+If the game crashes, please attach both `ssb64.log` and the matching `.psp2dmp` generated by this exact build.
+
+## Texture packs
+The same three Vita-compatible texture packs from 1.4 are attached. Use only one at a time in `ux0:data/battleship/mods/`:
+- `texture_pack_1x.zip` — lowest memory/performance cost.
+- `texture_pack_1.5x.zip` — recommended balance.
+- `texture_pack_2x.zip` — highest quality, higher performance cost.
+
+## Build
+Source commit: `4412bfa` (`Vita: prepare performance and crash-fix test prerelease`).
+
+</details>
+
+<details>
+<summary>1.4 (PS Vita port) · 2026-08-31 · Stable</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/1.4)
+
+1.4 build of the PS Vita port (SSB64VITA).
+
+## Changelog since 1.3
+
+### Hi-res texture packs (new on Vita)
+- Texture-pack support now works on the Vita, same model as desktop/Android: extract a pack `.zip` into `ux0:data/battleship/mods/` and it's read in place.
+- Vita decode path uses **libpng** straight into the texture cache (much faster than stb_image on the Vita CPU).
+- Vita-tuned memory limits: 32 MB decoded-texture LRU cache (`gHiResTextures.CacheBudgetMB` overrides), and a 1024×1024 per-texture cap — anything bigger transparently falls back to the native texture so one oversized upscale can't blow the budget.
+- Directory scan uses `sceIoDread` directly instead of `std::filesystem` (which returned `EINVAL` on some valid `ux0:` pack paths and aborted the whole scan).
+
+### Bundled texture packs
+Three memory-tuned downscales of GhostlyDark's **SSB Reloaded** pack are attached to this release (and kept in-repo under `mods/texture_pack/`). Pick **one** and copy it, still zipped, to `ux0:data/battleship/mods/`:
+
+| Pack | Scale | Notes |
+|------|-------|-------|
+| `texture_pack_1x.zip` | 1× | lightest; only a marginal step up from native — not really worth it |
+| `texture_pack_1.5x.zip` | 1.5× | **recommended** — sharper textures, no performance hit |
+| `texture_pack_2x.zip` | 2× | sharpest, but visibly slows the system; only if you accept the frame-rate cost |
+
+Don't drop more than one in at once — every pack in `mods/` is indexed and the last one scanned wins each texture, wasting memory.
+
+### Modding
+- Mod ABI **v9**: new `fighter_special_hi_map(fighter_gobj, landing_lag)` entry point — a generalized Mario-style special-up collision/cliff path so native fighter mods can supply their own landing lag while the host keeps collision and engine-transition ownership.
+
+### Netplay
+- Build id → **1.4**. 1.4 clients only match other 1.4 clients; if you self-host the lobby board (`server/matchmaker/`), redeploy it — its default `-build` is now `1.4`.
+
+Full details: [CHANGELOG.md](https://github.com/robin994/battleship-vita/blob/main/CHANGELOG.md)
+
+## Requires
+- Your own copy of Super Smash Bros. (N64) US NTSC v1.0.
+- `BattleShip.o2r` extracted from your ROM, copied to `ux0:data/battleship/BattleShip.o2r` (see `scripts/extract-vita-data.sh`).
+
+## Install
+Copy `battleship.vpk` to the Vita and install with VitaShell (or similar). First launch needs a few minutes to compile the shader cache — don't interrupt it.
+
+## Known gaps
+- 3–4 player netplay is not fully tested.
+- A console behind CGNAT (some fibre / mobile) can only **join**, not host — no relay yet.
+
+</details>
+
+<details>
+<summary>1.3 (PS Vita port) · 2026-08-30 · Stable</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/1.3)
+
+1.3 build of the PS Vita port (SSB64VITA).
+
+## Changelog since 1.2
+
+### Netplay (new)
+- **Local ad-hoc** — two Vitas / PS TVs on the same Wi-Fi, no setup. VS MODE → NETPLAY → LOCAL ADHOC → Host / Find Game.
+- **Online** — direct-IP with predictive rollback (6-frame window). The host lobby tries **UPnP automatic port forwarding** and shows your public IP; if UPnP is off it tells you which ports to forward (`26041/tcp` + `26042/udp`).
+- Optional **self-hosted lobby board** (`server/matchmaker/`) so joiners can browse open games instead of trading IPs — gameplay stays direct P2P, no game data stored.
+- Graceful desync recovery: both consoles return to the lobby instead of a dead disconnect screen.
+- **Host match rules** page (press **R** in the lobby): items + per-item on/off list, team battle, friendly fire, damage ratio, handicap, stage/stock/time, RANDOM on most.
+
+### Controls
+- Layout reworked toward the SSB64 3DS port.
+- **D-pad** = N64 D-pad: navigates menus, and in-match emulates the left stick (tap = walk, double-tap = dash).
+- **Taunt** moved to a **right-stick flick**.
+- Forced from `sceCtrl` directly, so it applies even over an old saved binding config. Still fully remappable in the controller menu.
+
+### Classic (1P) mode
+- 2-player co-op (second human or CPU) through the VS character-select; 2-player challenger duels; bonus stages; co-op death / continue rules.
+- Scene-id fix so input enhancements gate correctly during Classic play.
+- In-game reset support.
+
+### Menus
+- **MULTIPLAYER** moved under **VS MODE** as a **NETPLAY** entry; whole netplay UI restyled to match VS OPTIONS.
+- Text entry (name, IP, lobby server) uses the **PS Vita system keyboard**.
+
+### Rendering & stability
+- More Fast3D / vitaGL performance work toward a stable 60 FPS.
+- Boot-crash fixes (shader-compiler heap, frame presentation, texture-cache, stack/heap sizing, logger, `.o2r` read path).
+
+Full details: [CHANGELOG.md](https://github.com/robin994/battleship-vita/blob/main/CHANGELOG.md) · online walkthrough: [README → Playing online](https://github.com/robin994/battleship-vita#playing-online-ps-vita)
+
+## Requires
+- Your own copy of Super Smash Bros. (N64) US NTSC v1.0.
+- `BattleShip.o2r` extracted from your ROM, copied to `ux0:data/battleship/BattleShip.o2r` (see `scripts/extract-vita-data.sh`).
+
+## Install
+Copy `battleship.vpk` to the Vita and install with VitaShell (or similar). First launch needs a few minutes to compile the shader cache — don't interrupt it.
+
+## Known gaps
+- 3–4 player netplay is not fully tested.
+- A console behind CGNAT (some fibre / mobile) can only **join**, not host — no relay yet.
+
+</details>
+
+<details>
+<summary>1.2 (PS Vita port) · 2026-08-28 · Stable</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/1.2)
+
+1.2 build of the PS Vita port (SSB64VITA)
+
+**Changelog since 1.1:**
+- Performance optimization
+- Controller fix + improvements
+
+Requires:
+- Your own copy of Super Smash Bros. (N64) US NTSC v1.0.
+- BattleShip.o2r extracted from your ROM and copied to ux0:data/battleship/BattleShip.o2r (see scripts/extract-vita-data.sh).
+
+Install: copy battleship.vpk to the Vita and install with VitaShell (or similar). First launch needs extra time to compile the shader cache.
+
+</details>
+
+<details>
+<summary>1.1 (PS Vita port) · 2026-08-23 · Stable</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/1.1)
+
+1.1 build of the PS Vita port (SSB64VITA)
+
+**Changelog since 1.0:**
+- various fixes
+
+Requires:
+- Your own copy of Super Smash Bros. (N64) US NTSC v1.0.
+- BattleShip.o2r extracted from your ROM and copied to ux0:data/battleship/BattleShip.o2r (see scripts/extract-vita-data.sh).
+
+Install: copy battleship.vpk to the Vita and install with VitaShell (or similar). First launch needs extra time to compile the shader cache.
+
+</details>
+
+<details>
+<summary>1.0 (PS Vita port) · 2026-08-23 · Stable</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/1.0)
+
+1.0 build of the PS Vita port (SSB64VITA). This build compiles, links, and has been deployed and launched on real hardware (Vita, vitacompanion FTP deploy).
+
+Note: real-hardware bring-up work is still ongoing - see CLAUDE.md's PS Vita Port section, docs/vita_current_handoff_2026-08-21.md and the various ROOT_*/CSS_*/STRICT_MODEL_PREFLIGHT changelog files at the repo root for the current diagnostic/hardening status (fighter-model integrity, CSS asset pipeline, matrix-stack and display-list bounds hardening).
+
+Requires:
+- Your own copy of Super Smash Bros. (N64) US NTSC v1.0.
+- BattleShip.o2r extracted from your ROM and copied to ux0:data/battleship/BattleShip.o2r (see scripts/extract-vita-data.sh).
+
+Install: copy battleship.vpk to the Vita and install with VitaShell (or similar). First launch needs extra time to compile the shader cache.
+
+</details>
+
+<details>
+<summary>alpha — Alpha (PS Vita port) · 2026-08-23 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/alpha)
+
+Alpha checkpoint build of the PS Vita port (SSB64VITA), moving on from the pre-alpha tag with continued real-hardware bring-up work: compact fighter-model diagnostics, reloc token-namespace rework, display-list buffer redzone/high-water hardening, and a modelview matrix-stack empty-state compatibility fix. See CLAUDE.md's PS Vita Port section and docs/vita_current_handoff_2026-08-21.md for background.
+
+Requires:
+- Your own copy of Super Smash Bros. (N64) US NTSC v1.0.
+- BattleShip.o2r extracted from your ROM and copied to ux0:data/battleship/BattleShip.o2r (see scripts/extract-vita-data.sh).
+
+Install: copy battleship.vpk to the Vita and install with VitaShell (or similar). First launch needs extra time to compile the shader cache.
+
+</details>
+
+<details>
+<summary>pre-alpha — Pre-alpha (PS Vita port) · 2026-08-22 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/battleship-vita/releases/tag/pre-alpha)
+
+Pre-alpha checkpoint build of the PS Vita port (SSB64VITA). Real-hardware bring-up work in progress — see CLAUDE.md's PS Vita Port section and docs/vita_current_handoff_2026-08-21.md for current status.
+
+Requires:
+- Your own copy of Super Smash Bros. (N64) US NTSC v1.0.
+- BattleShip.o2r extracted from your ROM and copied to ux0:data/battleship/BattleShip.o2r (see scripts/extract-vita-data.sh).
+
+Install: copy battleship.vpk to the Vita and install with VitaShell (or similar).
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Strikers Vita</strong> (3)</summary>
+
+<details>
+<summary>v1.5.0 — Strikers Vita 1.5.0 · 2026-10-29 · Stable</summary>
+
+[Original release](https://github.com/robin994/strikersVita/releases/tag/v1.5.0)
+
+## Strikers Vita 1.5.0
+
+### Fixed
+- **Pipeline Central running at 3-5 FPS.** Players who updated the VPK but kept an older `strikers.ini` still had settings that switched off the 1.4 performance profile, and Pipeline Central was hit hardest. 1.5 comments those outdated lines out automatically the first time it starts (the original lines stay in the file, with a note). Measured in Pipeline Central with a 1.3 `strikers.ini`: 6.4 FPS on 1.4, 48.9 FPS on 1.5.
+
+### New
+- **Menu language selector.** Set `language` in `strikers.ini` to `english`, `german`, `french`, `spanish` or `italian` (European disc), or `japanese` (Japanese disc). Left empty, the game follows the Vita's system language when the disc has it. The American disc is English only.
+- **GameCube boot animation** while the game starts, rendered live with vitaGL and with its original music. Press X, O or Start to skip the rest once the game is ready; `vita_gc_intro = 0` turns it off.
+- **Local multiplayer on PS TV** (or a Vita running MiniVitaTV): paired DualShock 3/4 controllers are assigned to players 1-4. **Not tested on hardware yet** — please report how it goes.
+
+### Install
+1. Install `strikers_vita.vpk` with VitaShell.
+2. Back up `ux0:data/strikersVita/strikers.ini`, `cardA/` and `cardB/`, then copy this release's `strikers.ini` to `ux0:data/strikersVita/strikers.ini`. If you keep your own file, 1.5 still fixes the outdated performance settings in it.
+3. The game requires your own `ux0:data/strikersVita/sms.psarc`, prepared as described in [ASSET_SETUP.md](https://github.com/robin994/strikersVita/blob/main/ASSET_SETUP.md). No game assets from the disc are included.
+
+[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker) is recommended (see the README).
+
+### Credits
+The boot animation uses the [gcintro](https://github.com/vaexenc/gcintro) recreation (MIT) through Rinnegatamante's vitaGL custom splash screen sample. The GameCube logo and jingle belong to Nintendo.
+
+### Known limitations
+- Stable 60 FPS is not certified in every scene: The Palace measures about 59 FPS, Pipeline Central about 46-49 FPS.
+- Stadium intros and replays run at 30 FPS by design.
+
+### Checksums (SHA-256)
+- `strikers_vita.vpk`: `971af6b6514abcf7eeac5d385de8348e1f56cd970f5a154d69018714670616be`
+- `strikers.ini`: `efdd23540d891ee7f96e0bebcea92e7c6c95a7521e4f75ae5ee418f538291f78`
+
+</details>
+
+<details>
+<summary>v1.4.0 — Strikers Vita 1.4.0 · 2026-10-28 · Stable</summary>
+
+[Original release](https://github.com/robin994/strikersVita/releases/tag/v1.4.0)
+
+## Strikers Vita 1.4.0
+
+Live gameplay now runs at **about 59 FPS** on a retail PS Vita, up from about 16-20 FPS in 1.3.
+
+Measured on a retail Vita at 444 MHz CPU / 222 MHz GPU with this release's `strikers.ini` (test match, 300 live gameplay frames after 600 frames of warm-up, real-time simulation): **59.0 FPS**, mean frame 16.9 ms, p95 21.4 ms, no frame above 33 ms.
+
+### What changed
+Performance work contributed by @new-coke in #2:
+- 3D scene rendered at 72% of 960x544 and filtered up, dropping to 64% for two seconds after a late frame
+- Per-pixel range fog removed; vertex fog and affine UVs where exact; light loops bounded by the real light count; depth-only main target
+- Packet conversion and presentation overlapped with simulation; off-screen packets culled; texture and constant caches; asynchronous texture/model creation
+- Disc reads moved off the game thread (fixes the stutter between a goal and the celebration); crowd atlas and jumbotron loads no longer block
+- Intros and replays presented at an even 30 FPS; celebrations uncapped
+- Stability fixes for threads, condition variables and disc reads after standby
+
+The tester `strikers.ini` now enables this performance profile (the 1.3 profile disabled it).
+
+### Install
+1. Install `strikers_vita.vpk` with VitaShell.
+2. Back up `ux0:data/strikersVita/strikers.ini`, `cardA/` and `cardB/`, then copy this release's `strikers.ini` to `ux0:data/strikersVita/strikers.ini`.
+3. The game requires your own `ux0:data/strikersVita/sms.psarc`, prepared as described in [ASSET_SETUP.md](https://github.com/robin994/strikersVita/blob/main/ASSET_SETUP.md). No game assets are included.
+
+[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker) is recommended (see the README).
+`vitagl_render_scale = 100` in `strikers.ini` restores native-resolution rendering at a large performance cost.
+
+### Known limitations
+- Stable 60 FPS is not certified in every scene; please report scenes that stutter, with the scene and steps to reproduce.
+- Stadium intros and replays run at 30 FPS by design.
+
+### Checksums (SHA-256)
+- `strikers_vita.vpk`: `6016d33a718c39aee2f54fc7768cb0884db85cd503f30f5b061b7e2ce3eaacd2`
+- `strikers.ini`: `821036f72850dbe59c2cda5e8616921b7841b0f13b3f67ca3d337b3021946226`
+
+</details>
+
+<details>
+<summary>v1.3.0 — Strikers Vita 1.3.0  · 2026-10-24 · Stable</summary>
+
+[Original release](https://github.com/robin994/strikersVita/releases/tag/v1.3.0)
+
+### Included
+- PlayStation Vita VPK with native asset runtime, MP4 playback through SceAvPlayer, and PlayStation button glyphs.
+- Clean tester configuration (`strikers.ini`), with diagnostics, profiling, logging, frame captures, and FPS overlay disabled.
+
+### WARNING
+- it requires CapUnlocker installed
+
+### Installation
+1. Install `strikers_vita.vpk` using VitaShell.
+2. Prepare your own legally obtained game assets according to [ASSET_SETUP.md](https://github.com/robin994/strikersVita/blob/main/ASSET_SETUP.md).
+3. Place `sms.psarc` at `ux0:data/strikersVita/sms.psarc` and the attached `strikers.ini` at `ux0:data/strikersVita/strikers.ini`.
+4. Back up existing save data (`cardA/` and `cardB/`) before updating.
+
+
+The game ISO, PSARC, and copyrighted game assets are not included.
+
+**VPK SHA-256:** `dd103b6b75e239266ca092a620baf50056e3cd29750c26e1e0914503ecd5ac3b`
+
+</details>
+
+</details>
+
 
 ## Release archive
 

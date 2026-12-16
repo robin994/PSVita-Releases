@@ -2,7 +2,7 @@
 
 ## Public projects
 
-Add a row to `projects.json` with the category, public repository name under robin994 and its display name, description and lowercase package suffix. Use only public repository names. The index lists the most recently published stable package and any newer pre-release. Drafts, empty files and releases without a matching package are skipped.
+Add a row to `projects.json` with the category, public repository name under robin994 and its display name, description and lowercase package suffix. Use only public repository names. The index lists the most recently published stable package and any newer pre-release. The download tables skip drafts, empty files and releases without a matching package.
 
 Run `python3 -m unittest` and `python3 update.py` from the repository root with GitHub CLI authenticated. GitHub Actions refreshes the index daily, on catalog changes and on release events here. Use **Actions → Update PS Vita downloads → Run workflow** to refresh immediately.
 
@@ -40,3 +40,9 @@ Check the files against the upstream checksums, then follow the draft procedure 
 ## Development status and web catalogs
 
 Edit `STATUS` in `update.py` to set Ongoing, Completed or Discontinued independently of stable and pre-release channels. Unlisted projects show a dash. The two NeoVitaDB environments in `CATALOGS` link directly to GitHub Pages and do not require a downloadable release.
+
+## Icons and changelogs
+
+Add a square PNG or SVG under `icons/` using the public repository name or hosted slug as its filename. The README displays it at 28 × 28 pixels. The two catalogs use their shared site favicon. FlashVita and Vita Display Calibration use custom symbols.
+
+The generator includes all published GitHub release notes, including pre-releases and versions without packages. Drafts are excluded. Edit the original release to correct its notes. The download tables still require a matching package.

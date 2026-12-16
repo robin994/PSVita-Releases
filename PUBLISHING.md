@@ -36,3 +36,7 @@ gh release download "$SOURCE_TAG" --repo "$SOURCE_REPO" --pattern "$VPK_NAME" --
 ```
 
 Check the files against the upstream checksums, then follow the draft procedure above with both filenames. Use a tag such as `ports/tekken-tag-native/v0.1.0` for Tekken. A published release with a VPK replaces the pending row automatically. Package companion tools as ZIP files and verify the guide before publication. Update the preview wording when the first build ships.
+
+## Development status and web catalogs
+
+Edit `STATUS` in `update.py` to set Ongoing, Completed or Discontinued independently of stable and pre-release channels. Unlisted projects show a dash. The two NeoVitaDB environments in `CATALOGS` link directly to GitHub Pages and do not require a downloadable release.

@@ -43,7 +43,7 @@ class IndexTests(unittest.TestCase):
         tag = "ports/tekken-tag-native/v0.1"
         item, assets = release(tag, "1", filename="converter.zip")
         page = render([], lambda repo: [(item, assets)])
-        self.assertIn("Tekken Tag Native | Closed | Awaiting first release", page)
+        self.assertIn("Tekken Tag Native | Closed | Ongoing | Awaiting first release", page)
         assets.append(dict(name="game.vpk", browser_download_url="package"))
         page = render([], lambda repo: [(item, assets)])
         self.assertEqual(page.count("Tekken Tag Native"), 1)
@@ -59,3 +59,20 @@ class IndexTests(unittest.TestCase):
         self.assertIn("[Open](https://github.com/robin994/strikersVita)", page)
         self.assertIn("strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py", page)
         self.assertIn("[strikers.ini](config) | [app.vpk](download)", page)
+
+    def test_project_status_and_pages(self):
+        projects = [("tools", name, name, "", ".vpk") for name in ("FlashVita", "LiveAreaDesigner")]
+        projects.append(("ports", "battleship-vita", "BattleShip", "", ".vpk"))
+        page = render(projects, lambda repo: [] if repo == HUB else [
+            release("v1", "1"), release("v2", "2", True)])
+        self.assertEqual(page.count("| Completed |"), 2)
+        self.assertIn("FlashVita) | Discontinued |", page)
+        self.assertIn("LiveAreaDesigner) | Ongoing |", page)
+        for repo in ("NeoVitaDB-Catalog", "NeoVitaDB-Catalog-Test", "LiveAreaDesigner"):
+            self.assertIn(f"https://robin994.github.io/{repo}/", page)
+            self.assertIn(f"https://github.com/robin994/{repo})", page)
+        for line in page.splitlines():
+            if line.startswith("| Project"):
+                columns = line.count("|")
+            elif line.startswith("|"):
+                self.assertEqual(line.count("|"), columns)

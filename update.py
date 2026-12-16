@@ -35,6 +35,18 @@ def releases(repo):
 
 
 TEKKEN = ("ports", "tekken-tag-native")
+STATUS = {
+    "VitaDisplayCalibration": "Ongoing",
+    "FlashVita": "Discontinued",
+    "LiveAreaDesigner": "Ongoing",
+    "NeoVitaDB-Downloader": "Ongoing",
+    "NeoVitaDB-Catalog": "Ongoing",
+    "NeoVitaDB-Catalog-Test": "Ongoing",
+    "battleship-vita": "Completed",
+    "strikersVita": "Completed",
+    TEKKEN[1]: "Ongoing",
+}
+CATALOGS = {"NeoVitaDB-Catalog": "Production", "NeoVitaDB-Catalog-Test": "Test"}
 GUIDES = {
     "battleship-vita": "battleship.md",
     "strikersVita": "strikers.md",
@@ -75,6 +87,9 @@ def render(projects, fetch=releases):
         sources.append((group, HUB, slug, name, "Hosted here", ".vpk" if group == "ports" else PACKAGES, items))
 
     for group, repo, key, name, desc, suffix, items in sources:
+        status = STATUS.get(key, "—")
+        if key == "LiveAreaDesigner":
+            name += f" · [Web editor](https://{OWNER}.github.io/{key}/)"
         channels = {}
         for item, assets in items:
             packages = [a for a in assets if a["name"].lower().endswith(suffix)]
@@ -84,7 +99,7 @@ def render(projects, fetch=releases):
             if preview not in channels or item["published_at"] > channels[preview][0]["published_at"]:
                 channels[preview] = item, packages, assets
         if not channels and (group, key) == TEKKEN:
-            rows[group].append(f"| {name} | Closed | Awaiting first release | [Guide](docs/{GUIDES[key]}) | — | — |")
+            rows[group].append(f"| {name} | Closed | {status} | Awaiting first release | [Guide](docs/{GUIDES[key]}) | — | — |")
         for preview, (item, packages, assets) in sorted(channels.items()):
             if preview and False in channels and item["published_at"] <= channels[False][0]["published_at"]:
                 continue
@@ -96,7 +111,7 @@ def render(projects, fetch=releases):
             links = " · ".join(f"[{quote(a['name'], safe='.-_')}]({a['browser_download_url']})"
                                for a in sorted(packages, key=lambda a: a["name"]))
             extra = tools if group == "ports" else desc
-            rows[group].append(f"| {name} | {source} | {notes} {channel} | {install} | {extra} | {links} |")
+            rows[group].append(f"| {name} | {source} | {status} | {notes} {channel} | {install} | {extra} | {links} |")
 
     lines = ["# PS Vita releases", "",
              "Plugins, tools and game ports by [robin994](https://github.com/robin994).", "",
@@ -108,9 +123,16 @@ def render(projects, fetch=releases):
         if rows[group]:
             extra = "Setup tools" if group == "ports" else "Description"
             download = "VPK" if group == "ports" else "Download"
-            lines.extend([f"## {title}", "", f"| Project | Source code | Release | Install | {extra} | {download} |",
-                          "| --- | --- | --- | --- | --- | --- |", *rows[group], ""])
-    lines.extend(["## Release archive", "",
+            lines.extend([f"## {title}", "", f"| Project | Source code | Status | Release | Install | {extra} | {download} |",
+                          "| --- | --- | --- | --- | --- | --- | --- |", *rows[group], ""])
+    lines.extend(["## NeoVitaDB catalogs", "",
+                  "Use Production to browse published entries. Test previews changes before publication.", "",
+                  "| Project | Source code | Status | GitHub Pages |",
+                  "| --- | --- | --- | --- |"])
+    for repo, environment in CATALOGS.items():
+        lines.append(f"| NeoVitaDB Catalog ({environment}) | [Open](https://github.com/{OWNER}/{repo}) "
+                     f"| {STATUS[repo]} | [Open {environment.lower()} catalog](https://{OWNER}.github.io/{repo}/) |")
+    lines.extend(["", "## Release archive", "",
                   "Public projects keep their release history in the linked repositories. "
                   "Binary-only packages appear in [this archive](https://github.com/robin994/PSVita-Releases/releases).", "",
                   "The index refreshes daily. See the [maintainer guide](PUBLISHING.md).", ""])

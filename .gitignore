@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+*.vpk
+*.skprx
+*.suprx
+*.zip
+*.7z
+*.elf
+*.self
+*.bin

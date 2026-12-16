@@ -1,0 +1,8 @@
+[
+  ["plugins", "VitaDisplayCalibration", "Vita Display Calibration", "Display colour profiles for taiHEN", ".zip"],
+  ["tools", "FlashVita", "FlashVita", "Flash and SWF player powered by Ruffle", ".vpk"],
+  ["tools", "LiveAreaDesigner", "LiveArea Designer", "Edit LiveArea cards and buttons on Vita", ".vpk"],
+  ["tools", "NeoVitaDB-Downloader", "NeoVitaDB Downloader", "Browse and install homebrew on Vita and PSTV", ".vpk"],
+  ["ports", "battleship-vita", "BattleShip Vita", "Super Smash Bros. 64 port", ".vpk"],
+  ["ports", "strikersVita", "Strikers Vita", "Super Mario Strikers port", ".vpk"]
+]

@@ -1,17 +1,34 @@
-# Tekken Tag Native installation preview
+# Tekken Tag Native for PS Vita
 
-[Release status](../README.md#game-ports)
+[Release candidate 0.1.0-rc.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v0.1.0-rc.1) · [All ports](../README.md#game-ports)
 
-**Awaiting first release.** No VPK or PSARC tool is available here yet. These paths describe the development build and may change before release. Installation cannot be completed until the VPK is available.
+Use your own PlayStation 2 disc of **Tekken Tag Tournament, USA v2.00 (SLUS-20001)**. The expected `SLUS_200.01` is 2,873,728 bytes with SHA-1 `c7ad9a022bdc836827a0cc093f91b4281836f2bb`. The VPK contains no disc image, disc files or saves.
 
-## Prepare your disc
+Use a homebrew-enabled PS Vita with VitaShell, unsafe homebrew enabled, and `libshacccg.suprx` in `ur0:data/`. Allow space on `ux0:` for the VPK, your disc image or converted archive and saves. The optional CapUnlocker plugin lets the port use the fourth CPU core. Performance measurements used a Vita with this core available.
 
-Use your own **Tekken Tag Tournament for PlayStation 2, USA v2.00 (SLUS-20001)**. The expected `SLUS_200.01` executable is 2,873,728 bytes with SHA-1 `c7ad9a022bdc836827a0cc093f91b4281836f2bb`. Other revisions are unsupported.
+## Install
 
-## Once a package is available
+1. Install [tekken-tag-native-v0.1.0-rc.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) with VitaShell. It uses title ID `TTTNATV01` and keeps the existing data directory.
+2. Back up your saves if upgrading. If an earlier test build left a `runtime.env` under `ux0:data/tekken-tag-native/`, rename it to `runtime.env.bak` for normal play. The game reads any active profile at launch.
+3. Choose one data layout below. A leftover `tekken.psarc` takes priority over an image.
+4. Launch from LiveArea and allow the disc check to finish. It may take a few minutes on first launch or after you replace the data.
 
-1. Check the release notes for changes and install the game VPK with VitaShell. The development title ID is `TTTNATV01`.
-2. Choose one data layout under `ux0:data/tekken-tag-native/`.
-   - **With movies** — use the matching PC converter with FFmpeg and libx264 to create `tekken.psarc`. Copy the intact file to `ux0:data/tekken-tag-native/tekken.psarc`.
-   - **Without movies** — place a single ISO or BIN/CUE pair in the data directory, retaining the filenames referenced by the CUE. Alternatively, copy the extracted disc tree into `iso/`, preserving `SLUS_200.01`, `TEKKEN.BIN`, `SYSTEM.CNF` and `IRX/`.
-3. Launch from LiveArea and allow the initial disc check to finish. If an old archive is detected, check for a leftover `tekken.psarc` before trying another layout.
+### With movies
+
+Extract [tekken-psarc-tool-v0.1.0-rc.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-psarc-tool-v0.1.0-rc.1.zip) on your computer. Keep its folder structure intact. Use Python 3 and the FFmpeg tools (ffmpeg with libx264 and ffprobe) on your PATH. From the directory containing the extracted folder, run
+
+```sh
+python3 tekken-psarc-tool/port/tools/vita_psarc.py "game.iso" out
+```
+
+On Windows you can use `py` in place of `python3`. Replace `game.iso` with your own image or CUE file. Copy the resulting archive intact to `ux0:data/tekken-tag-native/tekken.psarc`.
+
+### Without movies
+
+Copy one ISO or a BIN/CUE pair into `ux0:data/tekken-tag-native/`. Preserve filenames referenced by the CUE. Alternatively, place the extracted disc tree under `ux0:data/tekken-tag-native/iso/`, including `SLUS_200.01`, `TEKKEN.BIN`, `SYSTEM.CNF` and `IRX/`.
+
+## Controls and reports
+
+L and R act as L1 and R1. The upper rear-touch corners act as L2 and R2, the lower corners as L3 and R3. Use START to pause and resume.
+
+For bug reports, include the mode, stage, both teams, and steps to reproduce. Before launching again, copy any relevant `runtime.log`, `runtime-stderr.log`, `error.log`, `gpu.log`, `progress.log` or `movie.log` files from the data directory. Review logs before sharing them.

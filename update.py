@@ -34,9 +34,34 @@ def releases(repo):
         page += 1
 
 
+TEKKEN = ("ports", "tekken-tag-native")
+GUIDES = {
+    "battleship-vita": "battleship.md",
+    "strikersVita": "strikers.md",
+    TEKKEN[1]: "tekken-tag-native.md",
+}
+
+
+def installation(key, repo, item, assets):
+    guide = GUIDES.get(key)
+    install = f"[Guide](docs/{guide})" if guide else f"[Notes]({item['html_url']})"
+    raw = f"https://raw.githubusercontent.com/{OWNER}/{repo}/{quote(item['tag_name'], safe='')}"
+    tools = []
+    if key == "battleship-vita":
+        tools.append(f"[Extractor]({raw}/scripts/extract-vita-data.sh)")
+    if key == "strikersVita":
+        tools.append(f"[PSARC]({raw}/smstrikers-port/tools/prepare_strikers_vita.py)")
+    for asset in assets:
+        name = asset["name"]
+        if name == "strikers.ini" or (repo == HUB and name.lower().endswith(PACKAGES)
+                                      and not name.lower().endswith(".vpk")):
+            tools.append(f"[{quote(name)}]({asset['browser_download_url']})")
+    return install, " · ".join(tools) or "—"
+
+
 def render(projects, fetch=releases):
     rows = {group: [] for group in GROUPS}
-    sources = [(group, repo, name, desc, suffix, fetch(repo))
+    sources = [(group, repo, repo, name, desc, suffix, fetch(repo))
                for group, repo, name, desc, suffix in projects]
     hosted = {}
     for item, assets in fetch(HUB):
@@ -44,10 +69,12 @@ def render(projects, fetch=releases):
         if match:
             group, slug, version = match.groups()
             hosted.setdefault((group, slug), []).append((dict(item, version=version), assets))
+    hosted.setdefault(TEKKEN, [])
     for (group, slug), items in hosted.items():
-        sources.append((group, HUB, slug, "Hosted here", PACKAGES, items))
+        name = "Tekken Tag Native" if (group, slug) == TEKKEN else slug
+        sources.append((group, HUB, slug, name, "Hosted here", ".vpk" if group == "ports" else PACKAGES, items))
 
-    for group, repo, name, desc, suffix, items in sources:
+    for group, repo, key, name, desc, suffix, items in sources:
         channels = {}
         for item, assets in items:
             packages = [a for a in assets if a["name"].lower().endswith(suffix)]
@@ -55,26 +82,34 @@ def render(projects, fetch=releases):
                 continue
             preview = item["prerelease"]
             if preview not in channels or item["published_at"] > channels[preview][0]["published_at"]:
-                channels[preview] = item, packages
-        for preview, (item, packages) in sorted(channels.items()):
+                channels[preview] = item, packages, assets
+        if not channels and (group, key) == TEKKEN:
+            rows[group].append(f"| {name} | Closed | Awaiting first release | [Guide](docs/{GUIDES[key]}) | — | — |")
+        for preview, (item, packages, assets) in sorted(channels.items()):
             if preview and False in channels and item["published_at"] <= channels[False][0]["published_at"]:
                 continue
-            project = name if repo == HUB else f"[{name}](https://github.com/{OWNER}/{repo})"
+            source = "Closed" if repo == HUB else f"[Open](https://github.com/{OWNER}/{repo})"
+            install, tools = installation(key, repo, item, assets) if group == "ports" else (f"[Notes]({item['html_url']})", "—")
             channel = "Pre-release" if preview else "Stable"
             version = item.get("version", item["tag_name"])
             notes = f"[{version}]({item['html_url']})"
             links = " · ".join(f"[{quote(a['name'], safe='.-_')}]({a['browser_download_url']})"
                                for a in sorted(packages, key=lambda a: a["name"]))
-            rows[group].append(f"| {project} | {desc} | {channel} | {notes} | {links} |")
+            extra = tools if group == "ports" else desc
+            rows[group].append(f"| {name} | {source} | {notes} {channel} | {install} | {extra} | {links} |")
 
     lines = ["# PS Vita releases", "",
              "Plugins, tools and game ports by [robin994](https://github.com/robin994).", "",
-             "Select a **version** for installation instructions, required game data and extra files. "
-             "Use **Download** for the main package. Pre-releases are experimental.", ""]
+             "**Open** links to public source code. **Closed** means the Vita source is private. "
+             "These labels describe availability, not licensing.", "",
+             "Read the installation guide before downloading. Port tools require the matching project files. "
+             "Pre-releases are experimental.", ""]
     for group, title in GROUPS.items():
         if rows[group]:
-            lines.extend([f"## {title}", "", "| Project | Description | Channel | Version | Download |",
-                          "| --- | --- | --- | --- | --- |", *rows[group], ""])
+            extra = "Setup tools" if group == "ports" else "Description"
+            download = "VPK" if group == "ports" else "Download"
+            lines.extend([f"## {title}", "", f"| Project | Source code | Release | Install | {extra} | {download} |",
+                          "| --- | --- | --- | --- | --- | --- |", *rows[group], ""])
     lines.extend(["## Release archive", "",
                   "Public projects keep their release history in the linked repositories. "
                   "Binary-only packages appear in [this archive](https://github.com/robin994/PSVita-Releases/releases).", "",

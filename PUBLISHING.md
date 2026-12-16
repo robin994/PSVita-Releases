@@ -24,3 +24,15 @@ gh release create tools/example/v1.0.0 \
 Check the draft on GitHub, mark experimental builds as pre-releases and publish when ready. The tag points to the catalog commit. GitHub-generated source archives contain only the catalog. No access token for a private source repository is needed.
 
 Supported main downloads include VPK, ZIP, SKPRX or SUPRX plugins, 7z, EXE, DMG and tar.gz files. Checksums and other attachments remain available through the version link.
+
+## Relinking private port releases
+
+A link to a private upstream asset requires access to that repository. Use a separate release here for the reviewed VPK and setup tools. Never save signed redirect URLs or credentials in the index. While this hub is private, its own downloads require access to this hub.
+
+If a private release already exists, use GitHub CLI from an empty staging directory outside the checkout. Set the variables locally to the exact upstream repository, tag and asset names.
+
+```sh
+gh release download "$SOURCE_TAG" --repo "$SOURCE_REPO" --pattern "$VPK_NAME" --pattern "$TOOL_NAME"
+```
+
+Check the files against the upstream checksums, then follow the draft procedure above with both filenames. Use a tag such as `ports/tekken-tag-native/v0.1.0` for Tekken. A published release with a VPK replaces the pending row automatically. Package companion tools as ZIP files and verify the guide before publication. Update the preview wording when the first build ships.

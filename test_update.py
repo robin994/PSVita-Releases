@@ -38,3 +38,24 @@ class IndexTests(unittest.TestCase):
            assets=[dict(state="uploaded", size=0), dict(state="new", size=4)])])
     def test_no_download(self, api):
         self.assertEqual(list(releases(HUB)), [])
+
+    def test_tekken_first_release(self):
+        tag = "ports/tekken-tag-native/v0.1"
+        item, assets = release(tag, "1", filename="converter.zip")
+        page = render([], lambda repo: [(item, assets)])
+        self.assertIn("Tekken Tag Native | Closed | Awaiting first release", page)
+        assets.append(dict(name="game.vpk", browser_download_url="package"))
+        page = render([], lambda repo: [(item, assets)])
+        self.assertEqual(page.count("Tekken Tag Native"), 1)
+        self.assertNotIn("Awaiting first release", page)
+        self.assertIn("[converter.zip](download) | [game.vpk](package)", page)
+        self.assertIn("[Guide](docs/tekken-tag-native.md)", page)
+
+    def test_public_tools(self):
+        item, assets = release("v1.5.0", "1")
+        assets.append(dict(name="strikers.ini", browser_download_url="config"))
+        page = render([("ports", "strikersVita", "Strikers", "", ".vpk")],
+                      lambda repo: [] if repo == HUB else [(item, assets)])
+        self.assertIn("[Open](https://github.com/robin994/strikersVita)", page)
+        self.assertIn("strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py", page)
+        self.assertIn("[strikers.ini](config) | [app.vpk](download)", page)

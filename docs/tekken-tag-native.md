@@ -1,21 +1,25 @@
 # Tekken Tag Native for PS Vita
 
-[Release candidate 0.1.0-rc.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v0.1.0-rc.1) · [All ports](../README.md#game-ports)
+[Release candidate 0.1.0-rc.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v0.1.0-rc.2) · [All ports](../README.md#game-ports)
 
 Use your own PlayStation 2 disc of **Tekken Tag Tournament, USA v2.00 (SLUS-20001)**. The expected `SLUS_200.01` is 2,873,728 bytes with SHA-1 `c7ad9a022bdc836827a0cc093f91b4281836f2bb`. The VPK contains no disc image, disc files or saves.
 
 Use a homebrew-enabled PS Vita with VitaShell, unsafe homebrew enabled, and `libshacccg.suprx` in `ur0:data/`. Allow space on `ux0:` for the VPK, your disc image or converted archive and saves. The optional CapUnlocker plugin lets the port use the fourth CPU core. Performance measurements used a Vita with this core available.
 
+## Upgrading from RC1
+
+Back up your saves before installing RC2 (version `00.03`) over RC1. You can keep your existing disc image or `tekken.psarc` without converting it again.
+
 ## Install
 
-1. Install [tekken-tag-native-v0.1.0-rc.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) with VitaShell. It uses title ID `TTTNATV01` and keeps the existing data directory.
-2. Back up your saves if upgrading. If an earlier test build left a `runtime.env` under `ux0:data/tekken-tag-native/`, rename it to `runtime.env.bak` for normal play. The game reads any active profile at launch.
+1. Install [tekken-tag-native-v0.1.0-rc.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.2/tekken-tag-native-v0.1.0-rc.2.vpk) with VitaShell. It uses title ID `TTTNATV01` and keeps the existing data directory.
+2. If an earlier test build left a `runtime.env` under `ux0:data/tekken-tag-native/`, rename it to `runtime.env.bak` for normal play. The game reads any active profile at launch.
 3. Choose one data layout below. A leftover `tekken.psarc` takes priority over an image.
 4. Launch from LiveArea and allow the disc check to finish. It may take a few minutes on first launch or after you replace the data.
 
 ### With movies
 
-Extract [tekken-psarc-tool-v0.1.0-rc.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-psarc-tool-v0.1.0-rc.1.zip) on your computer. Keep its folder structure intact. Use Python 3 and the FFmpeg tools (ffmpeg with libx264 and ffprobe) on your PATH. From the directory containing the extracted folder, run
+Extract [tekken-psarc-tool-v0.1.0-rc.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.2/tekken-psarc-tool-v0.1.0-rc.2.zip) on your computer. Keep its folder structure intact. Use Python 3 and the FFmpeg tools (ffmpeg with libx264 and ffprobe) on your PATH. From the directory containing the extracted folder, run
 
 ```sh
 python3 tekken-psarc-tool/port/tools/vita_psarc.py "game.iso" out

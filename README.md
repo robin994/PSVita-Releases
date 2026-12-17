@@ -1207,7 +1207,7 @@ The title ID is `TTTNATV01` and the system package version is `00.03`.
 - Reduced rendering overhead for crowds and stages that mix animated and static scenery.
 - Fixed a buffer reuse issue that could corrupt queued background geometry.
 - Added short, waveform-matched crossfades when the audio buffer runs low.
-- Updated the LiveArea icon.
+- Updated the LiveArea icon and added a 960 × 544 startup image.
 
 ## Performance and known issues
 
@@ -1227,8 +1227,8 @@ Based on [TekkenTagDecomp by adanft](https://github.com/adanft/TekkenTagDecomp).
 ```text
 07407b0e8a8b84bf7329501e29ea929ea851e630c805ed4029f890758e91271c  SETUP.md
 f825d693f69016f5bc6093a568f27969ed9fff53c6d499d68a834d3f49fbb7f0  tekken-psarc-tool-v0.1.0-rc.2.zip
-4e52f342157b3f455ca8b507a04a095646c9cb940d4a3b2d7c0caf42aad55027  tekken-tag-native-v0.1.0-rc.2-relink.zip
-140a8385b613bef0c0b16559f5a49b24b5b98e85e080053cf7458c94a9f2e8a7  tekken-tag-native-v0.1.0-rc.2.vpk
+53be7430842ba33cbc4580999f0d378fac77646988629634456fbe877c8abb3b  tekken-tag-native-v0.1.0-rc.2-relink.zip
+6117ab33e0894ecf4c3bca4423701670cc9d6c0253e9892a0be6301bd1620b18  tekken-tag-native-v0.1.0-rc.2.vpk
 ```
 
 </details>

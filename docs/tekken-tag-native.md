@@ -1,25 +1,25 @@
 # Tekken Tag Native for PS Vita
 
-[Release candidate 0.1.0-rc.4](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v0.1.0-rc.4) · [All ports](../README.md#game-ports)
+[Stable release 1.0.0](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.0) · [All ports](../README.md#game-ports)
 
 Use your own PlayStation 2 disc of **Tekken Tag Tournament, USA v2.00 (SLUS-20001)**. The expected `SLUS_200.01` is 2,873,728 bytes with SHA-1 `c7ad9a022bdc836827a0cc093f91b4281836f2bb`. The VPK contains no disc image, disc files or saves.
 
 Use a homebrew-enabled PS Vita with VitaShell, unsafe homebrew enabled, and `libshacccg.suprx` in `ur0:data/`. Allow space on `ux0:` for the VPK, your disc image or converted archive and saves. The optional CapUnlocker plugin lets the port use the fourth CPU core. Performance measurements used a Vita with this core available.
 
-## Upgrading from RC1, RC2 or RC3
+## Upgrading from RC1 through RC4
 
-Back up your saves before installing RC4 (version `00.05`) over RC1, RC2 or RC3. You can keep your existing disc image or `tekken.psarc` without converting it again.
+Back up your saves before installing v1.0.0 (version `01.00`) over an earlier release. You can keep your existing disc image or `tekken.psarc` without converting it again.
 
 ## Install
 
-1. Install [tekken-tag-native-v0.1.0-rc.4.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.4/tekken-tag-native-v0.1.0-rc.4.vpk) with VitaShell. It uses title ID `TTTNATV01` and keeps the existing data directory.
+1. Install [tekken-tag-native-v1.0.0.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.0/tekken-tag-native-v1.0.0.vpk) with VitaShell. It uses title ID `TTTNATV01` and keeps the existing data directory.
 2. If an earlier test build left a `runtime.env` under `ux0:data/tekken-tag-native/`, rename it to `runtime.env.bak` for normal play. The game reads any active profile at launch.
 3. Choose one data layout below. A leftover `tekken.psarc` takes priority over an image.
 4. Launch from LiveArea and allow the disc check to finish. It may take a few minutes on first launch or after you replace the data.
 
 ### With movies
 
-Extract [tekken-psarc-tool-v0.1.0-rc.4.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.4/tekken-psarc-tool-v0.1.0-rc.4.zip) on your computer. Keep its folder structure intact. Use Python 3 and the FFmpeg tools (ffmpeg with libx264 and ffprobe) on your PATH. From the directory containing the extracted folder, run
+Extract [tekken-psarc-tool-v1.0.0.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.0/tekken-psarc-tool-v1.0.0.zip) on your computer. Keep its folder structure intact. Use Python 3 and the FFmpeg tools (ffmpeg with libx264 and ffprobe) on your PATH. From the directory containing the extracted folder, run
 
 ```sh
 python3 tekken-psarc-tool/port/tools/vita_psarc.py "game.iso" out
@@ -31,8 +31,20 @@ On Windows you can use `py` in place of `python3`. Replace `game.iso` with your 
 
 Copy one ISO or a BIN/CUE pair into `ux0:data/tekken-tag-native/`. Preserve filenames referenced by the CUE. Alternatively, place the extracted disc tree under `ux0:data/tekken-tag-native/iso/`, including `SLUS_200.01`, `TEKKEN.BIN`, `SYSTEM.CNF` and `IRX/`.
 
+## Options → Extra
+
+The VPK includes the HD UI Pack and the animated PS2 boot screen with sound. Both are enabled by default. No separate pack installation is required.
+
+- **HD UI Pack** switches between the widescreen interface and the original menus. The HD pack includes the character selection art, portraits and pre-fight backgrounds.
+- **PS2 Boot Screen** toggles the animation and its audio on the next launch.
+- **Frame Rate** selects NTSC (59.94 Hz, default) or PAL (50 Hz). PAL slows US game logic and the match timer. Audio stays at 48 kHz. A 60 Hz screen repeats some frames at 50 Hz. Performance varies by scene.
+
+The port saves these options separately from the PS2 memory card. Use Left, Right or Confirm to change a setting. The game still requires your own PS2 disc data.
+
 ## Controls and reports
 
 L and R act as L1 and R1. The upper rear-touch corners act as L2 and R2, the lower corners as L3 and R3. Use START to pause and resume.
+
+For local VS Battle on PlayStation TV, pair two DualShock 3 or 4 controllers assigned to ports 1 and 2. Join with START on the second pad. The port checks for two connected pads before enabling VS Battle. Testing used simulated ports on a handheld Vita. Physical PS TV testing is still pending.
 
 For bug reports, include the mode, stage, both teams, and steps to reproduce. Before launching again, copy any relevant `runtime.log`, `runtime-stderr.log`, `error.log`, `gpu.log`, `progress.log` or `movie.log` files from the data directory. Review logs before sharing them.

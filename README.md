@@ -29,7 +29,7 @@ Read the installation guide before downloading. Port tools require the matching 
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.4](https://github.com/robin994/battleship-vita/releases/tag/1.4) Stable | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.4/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.4/battleship.vpk) |
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
 | <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
-| <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.1) Stable | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v1.0.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.1/tekken-psarc-tool-v1.0.1.zip) · [tekken-tag-native-v1.0.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.1/tekken-tag-native-v1.0.1-relink.zip) | [tekken-tag-native-v1.0.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.1/tekken-tag-native-v1.0.1.vpk) |
+| <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2) Stable | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v1.0.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-psarc-tool-v1.0.2.zip) · [tekken-tag-native-v1.0.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2-relink.zip) | [tekken-tag-native-v1.0.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2.vpk) |
 
 ## NeoVitaDB catalogs
 
@@ -1185,7 +1185,54 @@ The game ISO, PSARC, and copyrighted game assets are not included.
 </details>
 
 <details>
-<summary><strong>Tekken Tag Native</strong> (6)</summary>
+<summary><strong>Tekken Tag Native</strong> (7)</summary>
+
+<details>
+<summary>Tekken Tag Native for PS Vita v1.0.2 · 2026-12-22 · Stable</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2)
+
+**Performance fix for PS Vita.** It removes the slowdowns that 1.0.1 introduced on several stages, fixes older drops in the stage with boats and keeps its fixes for the forest and the two beaches. You still need your own PlayStation 2 disc of **Tekken Tag Tournament, USA v2.00 (SLUS-20001)**.
+
+## Changes since 1.0.1
+
+- The slowdowns that 1.0.1 introduced are fixed. The night temple and the inca temple had dropped to about 43 and 32 FPS in our test fights. Both are back at 60.
+- The new drawing order of 1.0.1 now applies only where it is needed: the forest, for its trees, and the two beaches, for their grass. They look the same as in 1.0.1.
+- The drops to 30 FPS in the stage with boats in the background are fixed. 1.0.0 had them too. The shadows of buildings and statues on the ground made the GPU copy the picture four times a frame. The same test fight went from 48 to 59 FPS on average, and the shadows look the same.
+- Apart from that, every other stage is drawn as in 1.0.0. The street stage with graffiti has its soft grass edges back, and a few stages lose small differences in floor reflections and lights that 1.0.1 had brought.
+
+## Getting started
+
+1. [Read the setup tutorial](https://github.com/robin994/PSVita-Releases/blob/main/docs/tekken-tag-native.md) or [download SETUP.md](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/SETUP.md). The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well to reach 60 FPS.
+2. [Install the VPK](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2.vpk) with VitaShell. Back up your saves before upgrading. Keep your existing disc image or PSARC and rename any old test profile (`runtime.env`) before playing.
+3. For movies, [download the PSARC tool](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-psarc-tool-v1.0.2.zip) and convert your disc with Python 3, FFmpeg with libx264 and ffprobe. To play without movies, copy your ISO or BIN/CUE pair into `ux0:data/tekken-tag-native/`.
+
+The title ID is `TTTNATV01` and the system package version is `01.02`.
+
+## Performance and known issues
+
+The default renderer runs at 960 × 544 with 2× MSAA and frame skipping off. NTSC targets 60 FPS. With CapUnlocker, our test fights averaged 60 FPS in both temples and the forest, about 59 on the street stage and the stage with boats, and about 57 on the two beaches.
+
+Short drops of a few frames can still occur in the heaviest stages. The brief marks reported after hits could not be reproduced and are not addressed. With crisp edges, thin grass on the beaches can shimmer slightly while the camera moves. For reports, please include the stage, both teams, the active fighter and a short clip if possible.
+
+## LGPL libraries and relink kit
+
+This release statically links vitaGL (modified, LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1) and pthread-embedded (LGPL-2.1). [Download the relink kit](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2-relink.zip) to relink the program with your own versions. It includes the modified vitaGL sources and the licence texts. Its README gives the source of the other libraries. You do not need it to play.
+
+## Credits and checksums
+
+Based on [TekkenTagDecomp by adanft](https://github.com/adanft/TekkenTagDecomp). The converter ZIP includes license notices for the port and its dependencies. Use the files linked above. GitHub's automatic source archives contain the download catalog.
+
+The boot renderer is adapted from [ReCVX Vita](https://github.com/Rinnegatamante/recvx_vita) and credits [aap/osdbits](https://github.com/aap/osdbits). The ReCVX MIT notice is included in both ZIP files. The HD artwork comes from the PS3 remaster and the boot graphics and audio from the PS2 BIOS.
+
+```text
+f5d3e95e4eaf73a52a8be735a66fa158028d7fc7f55e7ad42c30b648363b9882  SETUP.md
+d3d48a2f7ce6a8a3ef581ec7e4fbc5bd1fba7534ee55c7da57609759e862c8a0  tekken-psarc-tool-v1.0.2.zip
+9afaf93b5f804d127162a5e2f56e6a1a67df5294d42c8f781cce1ef4c62b4920  tekken-tag-native-v1.0.2-relink.zip
+f06e348e239820cfc8df7fbef5626c8c2e8f3789675bae040ca8944d08c59200  tekken-tag-native-v1.0.2.vpk
+```
+
+</details>
 
 <details>
 <summary>Tekken Tag Native for PS Vita v1.0.1 · 2026-12-21 · Stable</summary>

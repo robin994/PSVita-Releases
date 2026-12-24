@@ -47,9 +47,18 @@ class IndexTests(unittest.TestCase):
         assets.append(dict(name="game.vpk", browser_download_url="package"))
         page = render([], lambda repo: [(item, assets)])
         self.assertEqual(page.count("Tekken Tag Native | Closed"), 1)
-        self.assertNotIn("Awaiting first release", page)
+        self.assertNotIn("Tekken Tag Native | Closed | 🟡 Ongoing | Awaiting first release", page)
         self.assertIn("[converter.zip](download) | [game.vpk](package)", page)
         self.assertIn("[Guide](docs/tekken-tag-native.md)", page)
+
+    def test_nolf_entries(self):
+        page = render([], lambda repo: [])
+        self.assertIn("No One Lives Forever | Closed | 🟡 Ongoing | Awaiting first release", page)
+        self.assertIn("H.A.R.M.'s Way | Closed | 🟡 Ongoing | Coming soon | — | — | — |", page)
+        page = render([], lambda repo: [release("ports/no-one-lives-forever/v0.1.0-beta.1", "1", True)])
+        self.assertIn("[v0.1.0-beta.1](notes) Pre-release | [Guide](docs/no-one-lives-forever.md)", page)
+        self.assertEqual(page.count("The Operative: No One Lives Forever | Closed"), 1)
+        self.assertIn("| Coming soon |", page)
 
     def test_public_tools(self):
         item, assets = release("v1.5.0", "1")

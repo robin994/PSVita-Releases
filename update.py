@@ -35,6 +35,14 @@ def releases(repo):
 
 
 TEKKEN = ("ports", "tekken-tag-native")
+NOLF = ("ports", "no-one-lives-forever")
+NOLF2 = ("ports", "no-one-lives-forever-2")
+# Binary-only projects: display name, and the text shown until the first package.
+HOSTED = {
+    TEKKEN: ("Tekken Tag Native", "Awaiting first release"),
+    NOLF: ("The Operative: No One Lives Forever", "Awaiting first release"),
+    NOLF2: ("No One Lives Forever 2: A Spy in H.A.R.M.'s Way", "Coming soon"),
+}
 STATUS = {
     "VitaDisplayCalibration": "Ongoing",
     "FlashVita": "Discontinued",
@@ -45,12 +53,15 @@ STATUS = {
     "battleship-vita": "Completed",
     "strikersVita": "Completed",
     TEKKEN[1]: "Ongoing",
+    NOLF[1]: "Ongoing",
+    NOLF2[1]: "Ongoing",
 }
 CATALOGS = {"NeoVitaDB-Catalog": "Production", "NeoVitaDB-Catalog-Test": "Test"}
 GUIDES = {
     "battleship-vita": "battleship.md",
     "strikersVita": "strikers.md",
     TEKKEN[1]: "tekken-tag-native.md",
+    NOLF[1]: "no-one-lives-forever.md",
 }
 
 
@@ -115,9 +126,10 @@ def render(projects, fetch=releases):
         if match:
             group, slug, version = match.groups()
             hosted.setdefault((group, slug), []).append((dict(item, version=version), assets))
-    hosted.setdefault(TEKKEN, [])
+    for project in HOSTED:
+        hosted.setdefault(project, [])
     for (group, slug), items in hosted.items():
-        name = "Tekken Tag Native" if (group, slug) == TEKKEN else slug
+        name = HOSTED.get((group, slug), (slug,))[0]
         sources.append((group, HUB, slug, name, "Hosted here", ".vpk" if group == "ports" else PACKAGES, items))
 
     for group, repo, key, name, desc, suffix, items in sources:
@@ -136,8 +148,9 @@ def render(projects, fetch=releases):
             preview = item["prerelease"]
             if preview not in channels or item["published_at"] > channels[preview][0]["published_at"]:
                 channels[preview] = item, packages, assets
-        if not channels and (group, key) == TEKKEN:
-            rows[group].append(f"| {name} | Closed | {status} | Awaiting first release | [Guide](docs/{GUIDES[key]}) | — | — |")
+        if not channels and repo == HUB and (group, key) in HOSTED:
+            guide = f"[Guide](docs/{GUIDES[key]})" if key in GUIDES else "—"
+            rows[group].append(f"| {name} | Closed | {status} | {HOSTED[group, key][1]} | {guide} | — | — |")
         for preview, (item, packages, assets) in sorted(channels.items()):
             if preview and False in channels and item["published_at"] <= channels[False][0]["published_at"]:
                 continue

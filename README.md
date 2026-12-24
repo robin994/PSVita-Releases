@@ -29,7 +29,9 @@ Read the installation guide before downloading. Port tools require the matching 
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.4](https://github.com/robin994/battleship-vita/releases/tag/1.4) Stable | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.4/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.4/battleship.vpk) |
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
 | <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
+| <img src="icons/no-one-lives-forever.png" width="28" height="28" alt=""> The Operative: No One Lives Forever | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1) Pre-release | [Guide](docs/no-one-lives-forever.md) | [no-one-lives-forever-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1-relink.zip) | [no-one-lives-forever-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1.vpk) |
 | <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2) Stable | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v1.0.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-psarc-tool-v1.0.2.zip) · [tekken-tag-native-v1.0.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2-relink.zip) | [tekken-tag-native-v1.0.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2.vpk) |
+| No One Lives Forever 2: A Spy in H.A.R.M.'s Way | Closed | 🟡 Ongoing | Coming soon | — | — | — |
 
 ## NeoVitaDB catalogs
 
@@ -1179,6 +1181,58 @@ The tester `strikers.ini` now enables this performance profile (the 1.3 profile 
 The game ISO, PSARC, and copyrighted game assets are not included.
 
 **VPK SHA-256:** `dd103b6b75e239266ca092a620baf50056e3cd29750c26e1e0914503ecd5ac3b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>The Operative: No One Lives Forever</strong> (1)</summary>
+
+<details>
+<summary>The Operative: No One Lives Forever for PS Vita v0.1.0-beta.1 · 2026-12-24 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1)
+
+**First public beta of The Operative: No One Lives Forever for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no game data: you need your own **No One Lives Forever: Game of the Year Edition** for PC, English, updated to 1.004.
+
+This is a public test. An earlier test build loaded every level on a real Vita in an automatic run without crashing. This exact package was tested in an emulator only, and nobody has finished the campaign by playing yet. Please report anything that blocks your progress.
+
+This add-on is not made by or supported by Monolith Productions, or any of its affiliates and subsidiaries.
+
+## What works
+
+- The single player campaign, with saves, cutscenes, voices and interactive music.
+- Full screen at the native resolution, with the original menus scaled for the Vita screen and a see-through HUD. Size and opacity are adjustable.
+- Optional 2× or 4× antialiasing and a 60 FPS limiter in Options > Display.
+- Game text in other languages, from the `CRes.dll` of a localized edition you own.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`.
+2. Install `no-one-lives-forever-v0.1.0-beta.1.vpk` with VitaShell.
+3. Copy your game files to `ux0:data/nolf/`. The guide lists them.
+
+The title ID is `NOLF10002`.
+
+## Known issues
+
+- Expect frame rate drops right after loading and in busy fights.
+- The intro videos do not play. Multiplayer and PlayStation TV are untested.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1), mpg123 (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the licence texts and says where each source is. You do not need it to play.
+
+## Credits and checksums
+
+The game is by Monolith Productions and belongs to its owners. The port builds on Monolith's No One Lives Forever source release and on the community reconstruction of the engine by [nolffan](https://github.com/nolffan). Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+b97686d5766361b29fce878709de6519142d1005411bbaf693a661a808177c26  no-one-lives-forever-v0.1.0-beta.1.vpk
+e8ba0bfdd9bc3d1434703a6793d1a155a0729f61a9803e3922b82d059c0e70a9  no-one-lives-forever-v0.1.0-beta.1-relink.zip
+0a49ac484f32c0f66b4dcfa95ba3bc34206f259ef9d0f603ba62d49ec4d64308  SETUP.md
+```
 
 </details>
 

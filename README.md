@@ -31,6 +31,7 @@ Read the installation guide before downloading. Port tools require the matching 
 | <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
 | <img src="icons/no-one-lives-forever-2.png" width="28" height="28" alt=""> No One Lives Forever 2: A Spy in H.A.R.M.'s Way | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.1) Pre-release | [Guide](docs/no-one-lives-forever-2.md) | [no-one-lives-forever-2-movie-tool-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-movie-tool-v0.1.0-beta.1.zip) · [no-one-lives-forever-2-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1-relink.zip) | [no-one-lives-forever-2-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk) |
 | <img src="icons/i-ninja.png" width="28" height="28" alt=""> I-Ninja | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/i-ninja/v0.1.0-beta.1) Pre-release | [Guide](docs/i-ninja.md) | [i-ninja-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-setup-tools-v0.1.0-beta.1.zip) · [i-ninja-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1-relink.zip) | [i-ninja-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1.vpk) |
+| <img src="icons/crash-nitro-kart.png" width="28" height="28" alt=""> Crash Nitro Kart | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/crash-nitro-kart/v0.1.0-beta.1) Pre-release | [Guide](docs/crash-nitro-kart.md) | [crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip) · [crash-nitro-kart-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1-relink.zip) | [crash-nitro-kart-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1.vpk) |
 | <img src="icons/no-one-lives-forever.png" width="28" height="28" alt=""> The Operative: No One Lives Forever | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1) Pre-release | [Guide](docs/no-one-lives-forever.md) | [no-one-lives-forever-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1-relink.zip) | [no-one-lives-forever-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1.vpk) |
 | <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2) Stable | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v1.0.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-psarc-tool-v1.0.2.zip) · [tekken-tag-native-v1.0.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2-relink.zip) | [tekken-tag-native-v1.0.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2.vpk) |
 
@@ -1291,6 +1292,62 @@ I-Ninja was developed by Argonaut Games and belongs to its owners. The port is a
 e99b53337e1f60c82d150e5e2d8ff392b9a73442d7e7b86c501daa2ffe2187a0  i-ninja-setup-tools-v0.1.0-beta.1.zip
 689dc1d7b8e4056751a2ae6340348d9918a318fa46fd24d7c819887846a4dbff  i-ninja-v0.1.0-beta.1-relink.zip
 6f14c2362fe04288481ce9516eb16327efd8cadb8b922ec027033078e00bbd08  SETUP.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Crash Nitro Kart</strong> (1)</summary>
+
+<details>
+<summary>Crash Nitro Kart for PS Vita v0.1.0-beta.1 · 2026-12-26 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/crash-nitro-kart/v0.1.0-beta.1)
+
+**First open beta of Crash Nitro Kart for PS Vita.** It runs natively at 960 × 544 in widescreen and shows about 60 images per second. The VPK contains no files from the game disc: you need your own PlayStation 2 disc of **Crash Nitro Kart, European version (SLES-51511)**.
+
+This is a public test. Every one of the 13 tracks was measured on a real Vita in a race with eight karts. The adventure was only tried up to its first race, so please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What works
+
+- Single races with eight karts on all 13 tracks, with music, voices and sound effects.
+- Full screen at the native resolution, in real widescreen: you see more of the track on both sides.
+- A frame rate limiter in Options: 30, 50, 60 or no limit. The game speed stays the same.
+- Saves, and the original movies once converted with the setup tools.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/crash-nitro-kart.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well: speed was only measured with it.
+2. Install `crash-nitro-kart-v0.1.0-beta.1.vpk` with VitaShell.
+3. Copy your `.iso` to `ux0:data/cnk/`. For the movies, use `crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip` with Python 3 and FFmpeg.
+
+The title ID is `CNKV00001`.
+
+## Known issues
+
+- The screen shows about 60 images per second, but the game itself computes between 28 and 48 per second depending on the track. The images in between are generated by the port. The heaviest track is Clockwork Wumpa.
+- The loading picture is stretched.
+- Split screen, cups and the adventure after its first race are untested.
+- Small stutters can happen the first time an effect appears.
+- PlayStation TV is untested. The setup tools were tested on macOS only.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0) and SceShaccCgExt (LGPL-2.1). `crash-nitro-kart-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+Crash Nitro Kart was developed by Vicarious Visions and belongs to its owners. The port is a static recompilation made for this project. Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+c41ce1d64301545c4e438c85bf39c036a16328cbc298d2bf7003aad217cece4a  crash-nitro-kart-v0.1.0-beta.1.vpk
+0300148ac3a5c93938ebe0c4672cbd2e5ff10b1b1036d3249f7c1730d681994f  crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip
+642ad6ee2eff9c10f51b3bc0c42857fd3dceb6a5226b8d1b09ea9d4f04312963  crash-nitro-kart-v0.1.0-beta.1-relink.zip
+5371b443102cd67f2c98493a589c7e9bb8fca6f5548bf59d206c353ab23ed130  SETUP.md
 ```
 
 </details>

@@ -54,11 +54,16 @@ class IndexTests(unittest.TestCase):
     def test_nolf_entries(self):
         page = render([], lambda repo: [])
         self.assertIn("No One Lives Forever | Closed | 🟡 Ongoing | Awaiting first release", page)
-        self.assertIn("H.A.R.M.'s Way | Closed | 🟡 Ongoing | Coming soon | — | — | — |", page)
+        self.assertIn("H.A.R.M.'s Way | Closed | 🟡 Ongoing | Coming soon | [Guide](docs/no-one-lives-forever-2.md) | — | — |", page)
         page = render([], lambda repo: [release("ports/no-one-lives-forever/v0.1.0-beta.1", "1", True)])
         self.assertIn("[v0.1.0-beta.1](notes) Pre-release | [Guide](docs/no-one-lives-forever.md)", page)
         self.assertEqual(page.count("The Operative: No One Lives Forever | Closed"), 1)
         self.assertIn("| Coming soon |", page)
+
+    def test_nolf2_entry(self):
+        page = render([], lambda repo: [release("ports/no-one-lives-forever-2/v0.1.0-beta.1", "1", True)])
+        self.assertIn("H.A.R.M.'s Way | Closed | 🟡 Ongoing | [v0.1.0-beta.1](notes) Pre-release | [Guide](docs/no-one-lives-forever-2.md)", page)
+        self.assertEqual(page.count("H.A.R.M.'s Way | Closed"), 1)
 
     def test_i_ninja_entry(self):
         page = render([], lambda repo: [release("ports/i-ninja/v0.1.0-beta.1", "1", True)])

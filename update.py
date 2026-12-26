@@ -65,6 +65,7 @@ GUIDES = {
     "strikersVita": "strikers.md",
     TEKKEN[1]: "tekken-tag-native.md",
     NOLF[1]: "no-one-lives-forever.md",
+    NOLF2[1]: "no-one-lives-forever-2.md",
     ININJA[1]: "i-ninja.md",
 }
 

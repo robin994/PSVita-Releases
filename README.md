@@ -29,6 +29,7 @@ Read the installation guide before downloading. Port tools require the matching 
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.4](https://github.com/robin994/battleship-vita/releases/tag/1.4) Stable | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.4/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.4/battleship.vpk) |
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
 | <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
+| <img src="icons/i-ninja.png" width="28" height="28" alt=""> I-Ninja | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/i-ninja/v0.1.0-beta.1) Pre-release | [Guide](docs/i-ninja.md) | [i-ninja-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-setup-tools-v0.1.0-beta.1.zip) · [i-ninja-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1-relink.zip) | [i-ninja-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1.vpk) |
 | <img src="icons/no-one-lives-forever.png" width="28" height="28" alt=""> The Operative: No One Lives Forever | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1) Pre-release | [Guide](docs/no-one-lives-forever.md) | [no-one-lives-forever-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1-relink.zip) | [no-one-lives-forever-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1.vpk) |
 | <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2) Stable | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v1.0.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-psarc-tool-v1.0.2.zip) · [tekken-tag-native-v1.0.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2-relink.zip) | [tekken-tag-native-v1.0.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2.vpk) |
 | No One Lives Forever 2: A Spy in H.A.R.M.'s Way | Closed | 🟡 Ongoing | Coming soon | — | — | — |
@@ -1181,6 +1182,61 @@ The tester `strikers.ini` now enables this performance profile (the 1.3 profile 
 The game ISO, PSARC, and copyrighted game assets are not included.
 
 **VPK SHA-256:** `dd103b6b75e239266ca092a620baf50056e3cd29750c26e1e0914503ecd5ac3b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>I-Ninja</strong> (1)</summary>
+
+<details>
+<summary>I-Ninja for PS Vita v0.1.0-beta.1 · 2026-12-26 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/i-ninja/v0.1.0-beta.1)
+
+**First open beta of I-Ninja for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no files from the game disc: you need your own PlayStation 2 disc of **I-Ninja, European version (SCES-52099)**.
+
+This is a public test. It ran for 31 minutes in a row on a real Vita without errors, and we measured levels from every world there. Nobody has finished the game yet, so please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What works
+
+- The game with music, sound effects and saves.
+- Full screen at the native resolution, in widescreen.
+- A frame rate limiter in Options: 30, 50, 60 or no limit. The game speed stays the same.
+- The original movies, once converted with the setup tools.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/i-ninja.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well to reach 60 FPS.
+2. Install `i-ninja-v0.1.0-beta.1.vpk` with VitaShell.
+3. Copy your `.iso` to `ux0:data/ininja/`. For the movies, use `i-ninja-setup-tools-v0.1.0-beta.1.zip` with Python 3 and FFmpeg.
+
+The title ID is `ININJA001`.
+
+## Known issues
+
+- With CapUnlocker, the levels we measured on a real Vita averaged 57 to 60 FPS. Some drop to 40-45 for a few seconds. Without CapUnlocker, busy scenes drop to about 40.
+- Small stutters can happen the first time an effect appears.
+- One object without its texture in a level of the first world.
+- PlayStation TV is untested. The setup tools were tested on macOS only.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0) and SceShaccCgExt (LGPL-2.1). `i-ninja-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+I-Ninja was developed by Argonaut Games and belongs to its owners. The port is a static recompilation made for this project. Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+9dd4b2db199d0075eb0b0eb94b13f4f907938e3ff9a2b604c6703e0bebc45a2b  i-ninja-v0.1.0-beta.1.vpk
+e99b53337e1f60c82d150e5e2d8ff392b9a73442d7e7b86c501daa2ffe2187a0  i-ninja-setup-tools-v0.1.0-beta.1.zip
+689dc1d7b8e4056751a2ae6340348d9918a318fa46fd24d7c819887846a4dbff  i-ninja-v0.1.0-beta.1-relink.zip
+6f14c2362fe04288481ce9516eb16327efd8cadb8b922ec027033078e00bbd08  SETUP.md
+```
 
 </details>
 

@@ -29,6 +29,7 @@ Read the installation guide before downloading. Port tools require the matching 
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.4](https://github.com/robin994/battleship-vita/releases/tag/1.4) Stable | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.4/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.4/battleship.vpk) |
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
 | <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
+| <img src="icons/zatch-bell-mamodo-fury.png" width="28" height="28" alt=""> Zatch Bell! Mamodo Fury | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1) Pre-release | [Guide](docs/zatch-bell-mamodo-fury.md) | [zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip) · [zatch-bell-mamodo-fury-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-v0.1.0-beta.1-relink.zip) | [zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk) |
 | <img src="icons/no-one-lives-forever-2.png" width="28" height="28" alt=""> No One Lives Forever 2: A Spy in H.A.R.M.'s Way | Closed | 🟡 Ongoing | [v0.1.0-beta.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.2) Pre-release | [Guide](docs/no-one-lives-forever-2.md) | [no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip) · [no-one-lives-forever-2-v0.1.0-beta.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-v0.1.0-beta.2-relink.zip) | [no-one-lives-forever-2-v0.1.0-beta.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-v0.1.0-beta.2.vpk) |
 | <img src="icons/i-ninja.png" width="28" height="28" alt=""> I-Ninja | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/i-ninja/v0.1.0-beta.1) Pre-release | [Guide](docs/i-ninja.md) | [i-ninja-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-setup-tools-v0.1.0-beta.1.zip) · [i-ninja-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1-relink.zip) | [i-ninja-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1.vpk) |
 | <img src="icons/crash-nitro-kart.png" width="28" height="28" alt=""> Crash Nitro Kart | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/crash-nitro-kart/v0.1.0-beta.1) Pre-release | [Guide](docs/crash-nitro-kart.md) | [crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip) · [crash-nitro-kart-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1-relink.zip) | [crash-nitro-kart-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1.vpk) |
@@ -1183,6 +1184,63 @@ The tester `strikers.ini` now enables this performance profile (the 1.3 profile 
 The game ISO, PSARC, and copyrighted game assets are not included.
 
 **VPK SHA-256:** `dd103b6b75e239266ca092a620baf50056e3cd29750c26e1e0914503ecd5ac3b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Zatch Bell! Mamodo Fury</strong> (1)</summary>
+
+<details>
+<summary>Zatch Bell! Mamodo Fury for PS Vita v0.1.0-beta.1 · 2026-12-30 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1)
+
+**First open beta of Zatch Bell! Mamodo Fury for PS Vita.** It runs natively at 960 × 544 in widescreen. The VPK contains no files from the game discs: you need your own PlayStation 2 disc of **Konjiki no Gashbell!! Gekitou! Saikyou no Mamono-tachi, Japan (SLPS-25440)**. For English text and voices, also **Zatch Bell! Mamodo Fury, USA (SLUS-21363)**.
+
+This is a public test. The story was checked level by level with automated play, not in one full playthrough, so please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What works
+
+- Story mode on Easy, Normal and Hard up to the ending, and saves.
+- English or Japanese text and voices, chosen separately in the EXTRA panel (SELECT + START).
+- Real widescreen fights at the native resolution, with the gauges at the edges of the screen.
+- Versus for two players in split screen on PlayStation TV (new, see below).
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/zatch-bell-mamodo-fury.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well: speed was only measured with it.
+2. Install `zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk` with VitaShell.
+3. Copy your Japanese `.iso` to `ux0:data/zatch/`. For English, make `zatch-english.dat` from both discs with `zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip` and Python 3, and copy it to the same folder.
+
+The title ID is `GASHV0001`.
+
+## Known issues
+
+- The widescreen gauges, the full-screen speed lines and two-player support are new in this build. They were checked on a computer, **not yet on a real Vita or PlayStation TV**.
+- About 56 images per second on average in fights, less with two cut-in pictures together and in big explosions. The game speed stays correct. Split screen was never measured.
+- Levels 15 and 26 were never won in normal play.
+- Arcade, minigames and gallery are untested.
+- Menus and story scenes stay in 4:3.
+- The setup tool was tested on macOS only.
+
+## Licences and relink kit
+
+The port is released under LGPL-3.0. Its repository will open with the stable version. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0) and SceShaccCgExt (LGPL-2.1). `zatch-bell-mamodo-fury-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+The game belongs to its owners. The port is a static recompilation made for this project. Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+a6ffde46dd59c5a414d8ae7679fca492be1144884bd3b66a2fbffd599e1f7797  SETUP.md
+2ba9d399bb724adb376a43357f20dcc7fc9f6c8f14e71c591808dcded78abe46  zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip
+0de2aa1540ac05defe603c7d33cf6aec53e25356dcb963107b14a08418df3aea  zatch-bell-mamodo-fury-v0.1.0-beta.1-relink.zip
+bd81fd48a14e0f16f930740ef58ba1a1c2a6b3df4155790eb9b39e4be087b23b  zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk
+```
 
 </details>
 

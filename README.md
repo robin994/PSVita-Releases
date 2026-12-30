@@ -29,10 +29,10 @@ Read the installation guide before downloading. Port tools require the matching 
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.4](https://github.com/robin994/battleship-vita/releases/tag/1.4) Stable | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.4/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.4/battleship.vpk) |
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
 | <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
-| <img src="icons/zatch-bell-mamodo-fury.png" width="28" height="28" alt=""> Zatch Bell! Mamodo Fury | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1) Pre-release | [Guide](docs/zatch-bell-mamodo-fury.md) | [zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip) · [zatch-bell-mamodo-fury-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-v0.1.0-beta.1-relink.zip) | [zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk) |
+| <img src="icons/zatch-bell-mamodo-fury.png" width="28" height="28" alt=""> Zatch Bell! Mamodo Fury | [Open](https://github.com/robin994/zatchbell-vita-recomp) | 🟡 Ongoing | [v1.0.0](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v1.0.0) Stable | [Guide](docs/zatch-bell-mamodo-fury.md) | [zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v1.0.0/zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip) · [zatch-bell-mamodo-fury-v1.0.0-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v1.0.0/zatch-bell-mamodo-fury-v1.0.0-relink.zip) | [zatch-bell-mamodo-fury-v1.0.0.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v1.0.0/zatch-bell-mamodo-fury-v1.0.0.vpk) |
 | <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2) Stable | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v1.0.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-psarc-tool-v1.0.2.zip) · [tekken-tag-native-v1.0.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2-relink.zip) | [tekken-tag-native-v1.0.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2.vpk) |
 | <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.3-rc.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.3-rc.1) Pre-release | [Guide](docs/tekken-tag-native.md) | [tekken-tag-native-v1.0.3-rc.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.3-rc.1/tekken-tag-native-v1.0.3-rc.1-relink.zip) | [tekken-tag-native-v1.0.3-rc.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.3-rc.1/tekken-tag-native-v1.0.3-rc.1.vpk) |
-| <img src="icons/no-one-lives-forever-2.png" width="28" height="28" alt=""> No One Lives Forever 2: A Spy in H.A.R.M.'s Way | Closed | 🟡 Ongoing | [v0.1.0-beta.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.2) Pre-release | [Guide](docs/no-one-lives-forever-2.md) | [no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip) · [no-one-lives-forever-2-v0.1.0-beta.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-v0.1.0-beta.2-relink.zip) | [no-one-lives-forever-2-v0.1.0-beta.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-v0.1.0-beta.2.vpk) |
+| <img src="icons/no-one-lives-forever-2.png" width="28" height="28" alt=""> No One Lives Forever 2: A Spy in H.A.R.M.'s Way | Closed | 🟡 Ongoing | [v0.1.0-beta.3](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.3) Pre-release | [Guide](docs/no-one-lives-forever-2.md) | [no-one-lives-forever-2-movie-tool-v0.1.0-beta.3.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.3/no-one-lives-forever-2-movie-tool-v0.1.0-beta.3.zip) · [no-one-lives-forever-2-v0.1.0-beta.3-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.3/no-one-lives-forever-2-v0.1.0-beta.3-relink.zip) | [no-one-lives-forever-2-v0.1.0-beta.3.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.3/no-one-lives-forever-2-v0.1.0-beta.3.vpk) |
 | <img src="icons/i-ninja.png" width="28" height="28" alt=""> I-Ninja | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/i-ninja/v0.1.0-beta.1) Pre-release | [Guide](docs/i-ninja.md) | [i-ninja-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-setup-tools-v0.1.0-beta.1.zip) · [i-ninja-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1-relink.zip) | [i-ninja-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1.vpk) |
 | <img src="icons/crash-nitro-kart.png" width="28" height="28" alt=""> Crash Nitro Kart | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/crash-nitro-kart/v0.1.0-beta.1) Pre-release | [Guide](docs/crash-nitro-kart.md) | [crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip) · [crash-nitro-kart-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1-relink.zip) | [crash-nitro-kart-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1.vpk) |
 | <img src="icons/no-one-lives-forever.png" width="28" height="28" alt=""> The Operative: No One Lives Forever | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1) Pre-release | [Guide](docs/no-one-lives-forever.md) | [no-one-lives-forever-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1-relink.zip) | [no-one-lives-forever-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1.vpk) |
@@ -1191,7 +1191,59 @@ The game ISO, PSARC, and copyrighted game assets are not included.
 </details>
 
 <details>
-<summary><strong>Zatch Bell! Mamodo Fury</strong> (1)</summary>
+<summary><strong>Zatch Bell! Mamodo Fury</strong> (2)</summary>
+
+<details>
+<summary>Zatch Bell! Mamodo Fury for PS Vita v1.0.0 · 2026-12-30 · Stable</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v1.0.0)
+
+**First stable release of Zatch Bell! Mamodo Fury for PS Vita, and the source code is now public.** It runs natively at 960 × 544 in widescreen. The VPK contains no files from the game discs: you need your own PlayStation 2 disc of **Konjiki no Gashbell!! Gekitou! Saikyou no Mamono-tachi, Japan (SLPS-25440)**. For English text and voices, also **Zatch Bell! Mamodo Fury, USA (SLUS-21363)**.
+
+The game is the same as in v0.1.0-beta.1, which received no reports. The story was checked level by level with automated play, not in one full playthrough, so please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What works
+
+- Story mode on Easy, Normal and Hard up to the ending, and saves.
+- English or Japanese text and voices, chosen separately in the EXTRA panel (SELECT + START).
+- Real widescreen fights at the native resolution, with the gauges at the edges of the screen.
+- Versus for two players in split screen on PlayStation TV (see below).
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/zatch-bell-mamodo-fury.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well: speed was only measured with it.
+2. Install `zatch-bell-mamodo-fury-v1.0.0.vpk` with VitaShell.
+3. Copy your Japanese `.iso` to `ux0:data/zatch/`. For English, make `zatch-english.dat` from both discs with `zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip` and Python 3, and copy it to the same folder.
+
+The title ID is `GASHV0001`.
+
+## Known issues
+
+- The widescreen gauges, the full-screen speed lines and two-player support were checked on a computer, **not yet on a real Vita or PlayStation TV**.
+- About 56 images per second on average in fights, less with two cut-in pictures together and in big explosions. The game speed stays correct. Split screen was never measured.
+- Levels 15 and 26 were never won in normal play.
+- Arcade, minigames and gallery are untested.
+- Menus and story scenes stay in 4:3.
+- The setup tool was tested on macOS only.
+
+## Licences and relink kit
+
+The source code is at [robin994/zatchbell-vita-recomp](https://github.com/robin994/zatchbell-vita-recomp), under LGPL-3.0. It contains no game files. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0) and SceShaccCgExt (LGPL-2.1). `zatch-bell-mamodo-fury-v1.0.0-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+The game belongs to its owners. The port is a static recompilation made for this project. Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+69470f8709c0aa3dd2fe7e3f172943bf4e37dbd5fe350edf89611dceb9d85ea9  SETUP.md
+18d6d9c29111c3ad7bb9a9ac9fef1af0ffd54e85709f13124c78a5c4acf6cad1  zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip
+0a96792eb0bc03a31afa38eb8f14619a481fd937210d928474895977348e9c35  zatch-bell-mamodo-fury-v1.0.0-relink.zip
+432d98621f107d8809e239e8fa3538a801d234635109091655157b2b151e7647  zatch-bell-mamodo-fury-v1.0.0.vpk
+```
+
+</details>
 
 <details>
 <summary>Zatch Bell! Mamodo Fury for PS Vita v0.1.0-beta.1 · 2026-12-30 · Pre-release</summary>
@@ -1614,7 +1666,66 @@ ddb684e273afa3f5842b2fdf594ab19f02f24faf58200f59b099c39f49d99289  SETUP.md
 </details>
 
 <details>
-<summary><strong>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way</strong> (2)</summary>
+<summary><strong>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way</strong> (3)</summary>
+
+<details>
+<summary>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way for PS Vita v0.1.0-beta.3 · 2026-12-30 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.3)
+
+**Third open beta of No One Lives Forever 2: A Spy in H.A.R.M.'s Way for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no game data: you need your own copy of **No One Lives Forever 2** for PC, English, updated to **1.3**.
+
+This is a public test. An automatic run with test aids played the whole story to the credits in an emulator; on a real Vita the same kind of run went from the first level to chapter 13, over several sessions. This exact package was tested in an emulator only, and nobody has finished the campaign by playing yet. Please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What's new since beta 2
+
+- The Controller entry in Options > Controls was there, but its line was blank. It now has its name, and so do all the options inside: look speed, invert look, the two dead zones and restore defaults.
+- Options > Display had blank lines too: field of view, frame rate limit and 4:3 cinematics now have their names. Two lines that only make sense on a PC are gone.
+
+Beta 2 made the settings of the Controller screen save as soon as you leave it. Before, they were lost unless you left the game with Exit.
+
+To update, install the new VPK over the old one with VitaShell. The game files, saves and settings in `ux0:data/nolf2/` stay as they are.
+
+## What works
+
+- The single player campaign, with saves, story scenes, voices and music.
+- Full screen at the native resolution, with all the graphics effects on by default.
+- Controls made for the Vita: hold L to aim, R fires, the D-pad changes weapon. The rear touchpad is not used.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever-2.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well for the best speed.
+2. Install `no-one-lives-forever-2-v0.1.0-beta.3.vpk` with VitaShell.
+3. Copy your game files to `ux0:data/nolf2/`. The guide lists them.
+
+The title ID is `NOLF20000`.
+
+## Known issues
+
+- Of the ten levels measured on a real Vita with CapUnlocker, six averaged 58 to 60 FPS and four 53 to 57, with drops to about 42-45 for a couple of seconds.
+- The new controls have not been confirmed on a real Vita yet. Please tell us if a button or stick does not respond.
+- The death screen asks for F9: any button works. On the load screen, press Down and then Cross.
+- Sound plays on a real Vita, but nobody has checked its quality by ear there yet.
+- Sleep and resume, antialiasing and PlayStation TV are untested. Multiplayer is not included.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-2-v0.1.0-beta.3-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+The game is by Monolith Productions and belongs to its owners. The port builds on Monolith's No One Lives Forever 2 source release and on the community reconstruction of the engine by [nolffan](https://github.com/nolffan). Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+ba2d5f8023c9e13b8a3db1dec9bf32b6e3fc662f00f1d1190747347295216051  no-one-lives-forever-2-v0.1.0-beta.3.vpk
+e99c9df701823d4dd60408b8179fa1a0090e90826e15564fdb0ccf173b56818d  no-one-lives-forever-2-movie-tool-v0.1.0-beta.3.zip
+e827b20a555bb31b2b1bcde0031a2f960b572b208f50cf916bf05840595a0227  no-one-lives-forever-2-v0.1.0-beta.3-relink.zip
+b9d6123f9a2085891c25aa6424a87de69daa5e9a0117a1eeb32adda989870d08  SETUP.md
+```
+
+</details>
 
 <details>
 <summary>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way for PS Vita v0.1.0-beta.2 · 2026-12-30 · Pre-release</summary>

@@ -1,6 +1,6 @@
 # No One Lives Forever 2: A Spy in H.A.R.M.'s Way for PS Vita
 
-[Open beta v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.1) · [All ports](../README.md#game-ports)
+[Open beta v0.1.0-beta.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.2) · [All ports](../README.md#game-ports)
 
 This is a public test, single player only. The VPK contains no game data: you need your own copy of **No One Lives Forever 2** for PC, English, updated to **1.3** (the folder contains `Update_v1x3.rez`). Other languages are untested.
 
@@ -15,7 +15,7 @@ This port is not made by or supported by the developers or publishers of the gam
 
 ## Install
 
-1. Install [no-one-lives-forever-2-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk) with VitaShell. The title ID is `NOLF20000`.
+1. Install [no-one-lives-forever-2-v0.1.0-beta.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-v0.1.0-beta.2.vpk) with VitaShell. The title ID is `NOLF20000`.
 2. Create `ux0:data/nolf2/` and copy these files there from your PC installation:
 
    | File | Size |
@@ -36,7 +36,7 @@ If a copy was interrupted, compare the file sizes: an incomplete archive makes t
 
 The four opening logos must be converted on a computer with Python 3 and [FFmpeg](https://ffmpeg.org) with libx264. Without them the game skips the logos. The story scenes are not movies and always play.
 
-Extract [no-one-lives-forever-2-movie-tool-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-movie-tool-v0.1.0-beta.1.zip), open a terminal in its folder and run:
+Extract [no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip), open a terminal in its folder and run:
 
 ```sh
 python3 movies.py "path/to/No One Lives Forever 2/Movies" for-vita
@@ -60,7 +60,7 @@ On Windows use `py` in place of `python3`. The script was tested on macOS only. 
 | L3 / R3 (PlayStation TV) | Run / centre the view |
 | Select / Start | Mission / pause menu, with save and load |
 
-You can change the buttons in the game's options. The rear touchpad is not used.
+You can change the buttons in the game's options. Options > Controls > Controller has the look speed, invert look (up and down) and the dead zones. The rear touchpad is not used.
 
 ## Known limits
 

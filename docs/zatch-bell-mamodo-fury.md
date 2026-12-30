@@ -1,8 +1,8 @@
 # Zatch Bell! Mamodo Fury for PS Vita
 
-[Open beta v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1) · [All ports](../README.md#game-ports)
+[Version v1.0.0](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v1.0.0) · [Source code](https://github.com/robin994/zatchbell-vita-recomp) · [All ports](../README.md#game-ports)
 
-This is a public test. The VPK contains no files from the game discs: you need your own PlayStation 2 discs as `.iso` files.
+The VPK contains no files from the game discs: you need your own PlayStation 2 discs as `.iso` files.
 
 This port is not made by or supported by the developers or publishers of the game.
 
@@ -25,7 +25,7 @@ The USA disc alone does not work.
 
 ## Install
 
-1. For English, extract [zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip), open a terminal in its folder and run (on Windows use `py` in place of `python3`):
+1. For English, extract [zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v1.0.0/zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip), open a terminal in its folder and run (on Windows use `py` in place of `python3`):
 
    ```sh
    python3 english.py "path/to/JAPAN.iso" "path/to/USA.iso"
@@ -33,7 +33,7 @@ The USA disc alone does not work.
 
    It creates `zatch-english.dat` (about 280 MB). The script was tested on macOS only.
 2. On the Vita create `ux0:data/zatch/` and copy the **Japanese** `.iso` there, with any name, plus `zatch-english.dat`.
-3. Install [zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk) with VitaShell. The title ID is `GASHV0001`.
+3. Install [zatch-bell-mamodo-fury-v1.0.0.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v1.0.0/zatch-bell-mamodo-fury-v1.0.0.vpk) with VitaShell. The title ID is `GASHV0001`.
 4. Launch the game. If something is missing, a message on the screen says what.
 
 ## Controls
@@ -54,7 +54,7 @@ This was tested on a computer with two simulated controllers, **not yet on a rea
 
 - Fights show about 56 images per second on average. It drops when two cut-in pictures are on screen together and in big explosions. The game speed does not change. Split screen was never measured.
 - The story was checked level by level with automated play, not in one full playthrough. **Levels 15 and 26 were never won in normal play.** Keep more than one save.
-- The widescreen fight gauges and two-player support are new in this build and were checked on a computer, not on a console.
+- The widescreen fight gauges and two-player support were checked on a computer, not on a console.
 - Arcade, minigames and gallery are untested.
 - Menus and story scenes stay in 4:3.
 - In the memory card question the highlight on "Yes" is a bit short.

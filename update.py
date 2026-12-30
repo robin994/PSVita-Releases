@@ -78,12 +78,21 @@ GUIDES = {
 }
 
 
+# Hosted here, with public source code in its own repository.
+SOURCES = {ZATCH[1]: "zatchbell-vita-recomp"}
+
+
 DOTS = {"Ongoing": "🟡", "Completed": "🟢", "Discontinued": "🔴"}
 
 
 def status_label(key):
     status = STATUS.get(key)
     return f"{DOTS[status]} {status}" if status else "—"
+
+
+def source_label(key, repo):
+    public = SOURCES.get(key) if repo == HUB else repo
+    return f"[Open](https://github.com/{OWNER}/{public})" if public else "Closed"
 
 
 def icon(key):
@@ -163,11 +172,11 @@ def render(projects, fetch=releases):
                 channels[preview] = item, packages, assets
         if not channels and repo == HUB and (group, key) in HOSTED:
             guide = f"[Guide](docs/{GUIDES[key]})" if key in GUIDES else "—"
-            rows[group].append(f"| {name} | Closed | {status} | {HOSTED[group, key][1]} | {guide} | — | — |")
+            rows[group].append(f"| {name} | {source_label(key, repo)} | {status} | {HOSTED[group, key][1]} | {guide} | — | — |")
         for preview, (item, packages, assets) in sorted(channels.items()):
             if preview and False in channels and item["published_at"] <= channels[False][0]["published_at"]:
                 continue
-            source = "Closed" if repo == HUB else f"[Open](https://github.com/{OWNER}/{repo})"
+            source = source_label(key, repo)
             install, tools = installation(key, repo, item, assets) if group == "ports" else (f"[Notes]({item['html_url']})", "—")
             channel = "Pre-release" if preview else "Stable"
             version = item.get("version", item["tag_name"])

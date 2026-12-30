@@ -30,11 +30,12 @@ Read the installation guide before downloading. Port tools require the matching 
 | <img src="icons/battleship-vita.png" width="28" height="28" alt=""> BattleShip Vita | [Open](https://github.com/robin994/battleship-vita) | 🟢 Completed | [1.5.2](https://github.com/robin994/battleship-vita/releases/tag/1.5.2) Pre-release | [Guide](docs/battleship.md) | [Extractor](https://raw.githubusercontent.com/robin994/battleship-vita/1.5.2/scripts/extract-vita-data.sh) | [battleship.vpk](https://github.com/robin994/battleship-vita/releases/download/1.5.2/battleship.vpk) |
 | <img src="icons/strikersVita.png" width="28" height="28" alt=""> Strikers Vita | [Open](https://github.com/robin994/strikersVita) | 🟢 Completed | [v1.5.0](https://github.com/robin994/strikersVita/releases/tag/v1.5.0) Stable | [Guide](docs/strikers.md) | [PSARC](https://raw.githubusercontent.com/robin994/strikersVita/v1.5.0/smstrikers-port/tools/prepare_strikers_vita.py) · [strikers.ini](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers.ini) | [strikers_vita.vpk](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) |
 | <img src="icons/zatch-bell-mamodo-fury.png" width="28" height="28" alt=""> Zatch Bell! Mamodo Fury | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1) Pre-release | [Guide](docs/zatch-bell-mamodo-fury.md) | [zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-setup-tools-v0.1.0-beta.1.zip) · [zatch-bell-mamodo-fury-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-v0.1.0-beta.1-relink.zip) | [zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v0.1.0-beta.1/zatch-bell-mamodo-fury-v0.1.0-beta.1.vpk) |
+| <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2) Stable | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v1.0.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-psarc-tool-v1.0.2.zip) · [tekken-tag-native-v1.0.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2-relink.zip) | [tekken-tag-native-v1.0.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2.vpk) |
+| <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.3-rc.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.3-rc.1) Pre-release | [Guide](docs/tekken-tag-native.md) | [tekken-tag-native-v1.0.3-rc.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.3-rc.1/tekken-tag-native-v1.0.3-rc.1-relink.zip) | [tekken-tag-native-v1.0.3-rc.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.3-rc.1/tekken-tag-native-v1.0.3-rc.1.vpk) |
 | <img src="icons/no-one-lives-forever-2.png" width="28" height="28" alt=""> No One Lives Forever 2: A Spy in H.A.R.M.'s Way | Closed | 🟡 Ongoing | [v0.1.0-beta.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.2) Pre-release | [Guide](docs/no-one-lives-forever-2.md) | [no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip) · [no-one-lives-forever-2-v0.1.0-beta.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-v0.1.0-beta.2-relink.zip) | [no-one-lives-forever-2-v0.1.0-beta.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.2/no-one-lives-forever-2-v0.1.0-beta.2.vpk) |
 | <img src="icons/i-ninja.png" width="28" height="28" alt=""> I-Ninja | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/i-ninja/v0.1.0-beta.1) Pre-release | [Guide](docs/i-ninja.md) | [i-ninja-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-setup-tools-v0.1.0-beta.1.zip) · [i-ninja-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1-relink.zip) | [i-ninja-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1.vpk) |
 | <img src="icons/crash-nitro-kart.png" width="28" height="28" alt=""> Crash Nitro Kart | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/crash-nitro-kart/v0.1.0-beta.1) Pre-release | [Guide](docs/crash-nitro-kart.md) | [crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip) · [crash-nitro-kart-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1-relink.zip) | [crash-nitro-kart-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1.vpk) |
 | <img src="icons/no-one-lives-forever.png" width="28" height="28" alt=""> The Operative: No One Lives Forever | Closed | 🟡 Ongoing | [v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1) Pre-release | [Guide](docs/no-one-lives-forever.md) | [no-one-lives-forever-v0.1.0-beta.1-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1-relink.zip) | [no-one-lives-forever-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1.vpk) |
-| <img src="icons/tekken-tag-native.png" width="28" height="28" alt=""> Tekken Tag Native | Closed | 🟡 Ongoing | [v1.0.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2) Stable | [Guide](docs/tekken-tag-native.md) | [tekken-psarc-tool-v1.0.2.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-psarc-tool-v1.0.2.zip) · [tekken-tag-native-v1.0.2-relink.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2-relink.zip) | [tekken-tag-native-v1.0.2.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.2/tekken-tag-native-v1.0.2.vpk) |
 
 ## NeoVitaDB catalogs
 
@@ -1247,281 +1248,48 @@ bd81fd48a14e0f16f930740ef58ba1a1c2a6b3df4155790eb9b39e4be087b23b  zatch-bell-mam
 </details>
 
 <details>
-<summary><strong>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way</strong> (2)</summary>
+<summary><strong>Tekken Tag Native</strong> (8)</summary>
 
 <details>
-<summary>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way for PS Vita v0.1.0-beta.2 · 2026-12-30 · Pre-release</summary>
+<summary>Tekken Tag Native for PS Vita v1.0.3-rc.1 · 2026-12-30 · Pre-release</summary>
 
-[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.2)
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.3-rc.1)
 
-**Second open beta of No One Lives Forever 2: A Spy in H.A.R.M.'s Way for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no game data: you need your own copy of **No One Lives Forever 2** for PC, English, updated to **1.3**.
+**Test build for PS Vita.** It fixes a memory leak in the graphics library and adds memory figures to the log. We are looking for the cause of the crashes after long play reported in [issue 7](https://github.com/robin994/PSVita-Releases/issues/7), and do not know yet whether this leak is it. For normal play, keep using [1.0.2](https://github.com/robin994/PSVita-Releases/releases/tag/ports/tekken-tag-native/v1.0.2). You still need your own PlayStation 2 disc of **Tekken Tag Tournament, USA v2.00 (SLUS-20001)**.
 
-This is a public test. An automatic run with test aids played the whole story to the credits in an emulator; on a real Vita the same kind of run went from the first level to chapter 13, over several sessions. This exact package was tested in an emulator only, and nobody has finished the campaign by playing yet. Please report anything that blocks your progress.
+## Changes since 1.0.2
 
-This port is not made by or supported by the developers or publishers of the game.
-
-## What's new since beta 1
-
-- The settings in Options > Controls > Controller (look speed, invert look and dead zones) are saved as soon as you leave that screen. Before, they were lost unless you left the game with Exit.
-
-To update, install the new VPK over the old one with VitaShell. The game files, saves and settings in `ux0:data/nolf2/` stay as they are.
-
-## What works
-
-- The single player campaign, with saves, story scenes, voices and music.
-- Full screen at the native resolution, with all the graphics effects on by default.
-- Controls made for the Vita: hold L to aim, R fires, the D-pad changes weapon. The rear touchpad is not used.
+- Graphics memory freed by a frame could be lost when two threads changed the same list at the same moment. It could also happen while the game was paused. Only one thread changes the list now.
+- `gpu.log` gives the free memory about every 30 seconds, and `runtime.log` names the build.
+- The PS2 boot animation is not included in this build.
 
 ## Getting started
 
-1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever-2.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well for the best speed.
-2. Install `no-one-lives-forever-2-v0.1.0-beta.2.vpk` with VitaShell.
-3. Copy your game files to `ux0:data/nolf2/`. The guide lists them.
+1. Set up 1.0.2 first if you have not yet: [read the setup tutorial](https://github.com/robin994/PSVita-Releases/blob/main/docs/tekken-tag-native.md).
+2. Back up your saves, then [install the VPK](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.3-rc.1/tekken-tag-native-v1.0.3-rc.1.vpk) with VitaShell over 1.0.2. Keep your existing disc image or PSARC.
+3. Follow [TESTING.md](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.3-rc.1/TESTING.md) and add your logs to issue 7.
 
-The title ID is `NOLF20000`.
-
-## Known issues
-
-- Of the ten levels measured on a real Vita with CapUnlocker, six averaged 58 to 60 FPS and four 53 to 57, with drops to about 42-45 for a couple of seconds.
-- The new controls have not been confirmed on a real Vita yet. Please tell us if a button or stick does not respond.
-- The death screen asks for F9: any button works. On the load screen, press Down and then Cross.
-- Sound plays on a real Vita, but nobody has checked its quality by ear there yet.
-- Sleep and resume, antialiasing and PlayStation TV are untested. Multiplayer is not included.
-
-## LGPL libraries and relink kit
-
-The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-2-v0.1.0-beta.2-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
-
-## Credits and checksums
-
-The game is by Monolith Productions and belongs to its owners. The port builds on Monolith's No One Lives Forever 2 source release and on the community reconstruction of the engine by [nolffan](https://github.com/nolffan). Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
-
-```text
-15636ad0a8ae45731da2c55b9e4ff76bd693e33db56e1bb012f807721fd07b42  no-one-lives-forever-2-v0.1.0-beta.2.vpk
-b3d09fb1c03c15d48f37e228b06dc990abc25d1434b9b44e2191e1be3e8c8f45  no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip
-cd26eb56c76a899cfd169315b1cf5460a9419d1bce4a6cc136d5af65e40e3cb3  no-one-lives-forever-2-v0.1.0-beta.2-relink.zip
-ae230ec31f7f75726bc5221960d26813cabb36c664e93cb63528b45dc8b85c43  SETUP.md
-```
-
-</details>
-
-<details>
-<summary>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way for PS Vita v0.1.0-beta.1 · 2026-12-26 · Pre-release</summary>
-
-[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.1)
-
-**First open beta of No One Lives Forever 2: A Spy in H.A.R.M.'s Way for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no game data: you need your own copy of **No One Lives Forever 2** for PC, English, updated to **1.3**.
-
-This is a public test. An automatic run with test aids played the whole story to the credits in an emulator; on a real Vita the same kind of run went from the first level to chapter 13, over several sessions. This exact package was tested in an emulator only, and nobody has finished the campaign by playing yet. Please report anything that blocks your progress.
-
-This port is not made by or supported by the developers or publishers of the game.
-
-## What works
-
-- The single player campaign, with saves, story scenes, voices and music.
-- Full screen at the native resolution, with all the graphics effects on by default.
-- Controls made for the Vita: hold L to aim, R fires, the D-pad changes weapon. The rear touchpad is not used.
-
-## Getting started
-
-1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever-2.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well for the best speed.
-2. Install `no-one-lives-forever-2-v0.1.0-beta.1.vpk` with VitaShell.
-3. Copy your game files to `ux0:data/nolf2/`. The guide lists them.
-
-The title ID is `NOLF20000`.
+The title ID is `TTTNATV01`. The system package version is still `01.02`.
 
 ## Known issues
 
-- Of the ten levels measured on a real Vita with CapUnlocker, six averaged 58 to 60 FPS and four 53 to 57, with drops to about 42-45 for a couple of seconds.
-- The new controls have not been confirmed on a real Vita yet. Please tell us if a button or stick does not respond.
-- The death screen asks for F9: any button works. On the load screen, press Down and then Cross.
-- Sound plays on a real Vita, but nobody has checked its quality by ear there yet.
-- Sleep and resume, antialiasing and PlayStation TV are untested. Multiplayer is not included.
+This build passed our tests on a computer. It has not been tested on a console yet. Please report any drop below 60 FPS that 1.0.2 did not have.
 
 ## LGPL libraries and relink kit
 
-The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-2-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+This release statically links vitaGL (modified, LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1) and pthread-embedded (LGPL-2.1). [Download the relink kit](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v1.0.3-rc.1/tekken-tag-native-v1.0.3-rc.1-relink.zip) to relink the program with your own versions. It includes the modified vitaGL sources and the licence texts. Its README gives the source of the other libraries. You do not need it to play.
 
 ## Credits and checksums
 
-The game is by Monolith Productions and belongs to its owners. The port builds on Monolith's No One Lives Forever 2 source release and on the community reconstruction of the engine by [nolffan](https://github.com/nolffan). Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+Based on [TekkenTagDecomp by adanft](https://github.com/adanft/TekkenTagDecomp). GitHub's automatic source archives contain the download catalog. The boot renderer is adapted from [ReCVX Vita](https://github.com/Rinnegatamante/recvx_vita) and credits [aap/osdbits](https://github.com/aap/osdbits). The HD artwork comes from the PS3 remaster.
 
 ```text
-5ca0daaaabd7daf4c65164c369a7a2a298dd69e55cd60194cf709f59cffaee7b  no-one-lives-forever-2-v0.1.0-beta.1.vpk
-b62799e2de642beb9f3eceabd6324039e4b9e869388c47a2eede43853a1b6c61  no-one-lives-forever-2-movie-tool-v0.1.0-beta.1.zip
-d3a2043af7287b7377c5460fab70d04c2c91d2b199ca0b6fc3dda3a3629a9773  no-one-lives-forever-2-v0.1.0-beta.1-relink.zip
-1f0fda7c8003ced3d8039f745c3e1d976fa4fb84348790e90e2876002ca8898c  SETUP.md
+0991c2b07b61aa330a0c8f14838c3679a606048f09c01a7c3cc4fc34175dd020  tekken-tag-native-v1.0.3-rc.1-relink.zip
+bece5b5432e10684f881fab41c7d07f0b7f2ce384d5ccd4cbafbdb5adca66a11  tekken-tag-native-v1.0.3-rc.1.vpk
+1dd7188d24dd5dba5e49ba8f06e5c6521a9d424f5e7eee66a3461d47499bb139  TESTING.md
 ```
 
 </details>
-
-</details>
-
-<details>
-<summary><strong>I-Ninja</strong> (1)</summary>
-
-<details>
-<summary>I-Ninja for PS Vita v0.1.0-beta.1 · 2026-12-26 · Pre-release</summary>
-
-[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/i-ninja/v0.1.0-beta.1)
-
-**First open beta of I-Ninja for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no files from the game disc: you need your own PlayStation 2 disc of **I-Ninja, European version (SCES-52099)**.
-
-This is a public test. It ran for 31 minutes in a row on a real Vita without errors, and we measured levels from every world there. Nobody has finished the game yet, so please report anything that blocks your progress.
-
-This port is not made by or supported by the developers or publishers of the game.
-
-## What works
-
-- The game with music, sound effects and saves.
-- Full screen at the native resolution, in widescreen.
-- A frame rate limiter in Options: 30, 50, 60 or no limit. The game speed stays the same.
-- The original movies, once converted with the setup tools.
-
-## Getting started
-
-1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/i-ninja.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well to reach 60 FPS.
-2. Install `i-ninja-v0.1.0-beta.1.vpk` with VitaShell.
-3. Copy your `.iso` to `ux0:data/ininja/`. For the movies, use `i-ninja-setup-tools-v0.1.0-beta.1.zip` with Python 3 and FFmpeg.
-
-The title ID is `ININJA001`.
-
-## Known issues
-
-- With CapUnlocker, the levels we measured on a real Vita averaged 57 to 60 FPS. Some drop to 40-45 for a few seconds. Without CapUnlocker, busy scenes drop to about 40.
-- Small stutters can happen the first time an effect appears.
-- One object without its texture in a level of the first world.
-- PlayStation TV is untested. The setup tools were tested on macOS only.
-
-## LGPL libraries and relink kit
-
-The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0) and SceShaccCgExt (LGPL-2.1). `i-ninja-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
-
-## Credits and checksums
-
-I-Ninja was developed by Argonaut Games and belongs to its owners. The port is a static recompilation made for this project. Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
-
-```text
-9dd4b2db199d0075eb0b0eb94b13f4f907938e3ff9a2b604c6703e0bebc45a2b  i-ninja-v0.1.0-beta.1.vpk
-e99b53337e1f60c82d150e5e2d8ff392b9a73442d7e7b86c501daa2ffe2187a0  i-ninja-setup-tools-v0.1.0-beta.1.zip
-689dc1d7b8e4056751a2ae6340348d9918a318fa46fd24d7c819887846a4dbff  i-ninja-v0.1.0-beta.1-relink.zip
-6f14c2362fe04288481ce9516eb16327efd8cadb8b922ec027033078e00bbd08  SETUP.md
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Crash Nitro Kart</strong> (1)</summary>
-
-<details>
-<summary>Crash Nitro Kart for PS Vita v0.1.0-beta.1 · 2026-12-26 · Pre-release</summary>
-
-[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/crash-nitro-kart/v0.1.0-beta.1)
-
-**First open beta of Crash Nitro Kart for PS Vita.** It runs natively at 960 × 544 in widescreen and shows about 60 images per second. The VPK contains no files from the game disc: you need your own PlayStation 2 disc of **Crash Nitro Kart, European version (SLES-51511)**.
-
-This is a public test. Every one of the 13 tracks was measured on a real Vita in a race with eight karts. The adventure was only tried up to its first race, so please report anything that blocks your progress.
-
-This port is not made by or supported by the developers or publishers of the game.
-
-## What works
-
-- Single races with eight karts on all 13 tracks, with music, voices and sound effects.
-- Full screen at the native resolution, in real widescreen: you see more of the track on both sides.
-- A frame rate limiter in Options: 30, 50, 60 or no limit. The game speed stays the same.
-- Saves, and the original movies once converted with the setup tools.
-
-## Getting started
-
-1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/crash-nitro-kart.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well: speed was only measured with it.
-2. Install `crash-nitro-kart-v0.1.0-beta.1.vpk` with VitaShell.
-3. Copy your `.iso` to `ux0:data/cnk/`. For the movies, use `crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip` with Python 3 and FFmpeg.
-
-The title ID is `CNKV00001`.
-
-## Known issues
-
-- The screen shows about 60 images per second, but the game itself computes between 28 and 48 per second depending on the track. The images in between are generated by the port. The heaviest track is Clockwork Wumpa.
-- The loading picture is stretched.
-- Split screen, cups and the adventure after its first race are untested.
-- Small stutters can happen the first time an effect appears.
-- PlayStation TV is untested. The setup tools were tested on macOS only.
-
-## LGPL libraries and relink kit
-
-The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0) and SceShaccCgExt (LGPL-2.1). `crash-nitro-kart-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
-
-## Credits and checksums
-
-Crash Nitro Kart was developed by Vicarious Visions and belongs to its owners. The port is a static recompilation made for this project. Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
-
-```text
-c41ce1d64301545c4e438c85bf39c036a16328cbc298d2bf7003aad217cece4a  crash-nitro-kart-v0.1.0-beta.1.vpk
-0300148ac3a5c93938ebe0c4672cbd2e5ff10b1b1036d3249f7c1730d681994f  crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip
-642ad6ee2eff9c10f51b3bc0c42857fd3dceb6a5226b8d1b09ea9d4f04312963  crash-nitro-kart-v0.1.0-beta.1-relink.zip
-5371b443102cd67f2c98493a589c7e9bb8fca6f5548bf59d206c353ab23ed130  SETUP.md
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>The Operative: No One Lives Forever</strong> (1)</summary>
-
-<details>
-<summary>The Operative: No One Lives Forever for PS Vita v0.1.0-beta.1 · 2026-12-24 · Pre-release</summary>
-
-[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1)
-
-**First public beta of The Operative: No One Lives Forever for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no game data: you need your own **No One Lives Forever: Game of the Year Edition** for PC, English, updated to 1.004.
-
-This is a public test. An earlier test build loaded every level on a real Vita in an automatic run without crashing. This exact package was tested in an emulator only, and nobody has finished the campaign by playing yet. Please report anything that blocks your progress.
-
-This add-on is not made by or supported by Monolith Productions, or any of its affiliates and subsidiaries.
-
-## What works
-
-- The single player campaign, with saves, cutscenes, voices and interactive music.
-- Full screen at the native resolution, with the original menus scaled for the Vita screen and a see-through HUD. Size and opacity are adjustable.
-- Optional 2× or 4× antialiasing and a 60 FPS limiter in Options > Display.
-- Game text in other languages, from the `CRes.dll` of a localized edition you own.
-
-## Getting started
-
-1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`.
-2. Install `no-one-lives-forever-v0.1.0-beta.1.vpk` with VitaShell.
-3. Copy your game files to `ux0:data/nolf/`. The guide lists them.
-
-The title ID is `NOLF10002`.
-
-## Known issues
-
-- Expect frame rate drops right after loading and in busy fights.
-- The intro videos do not play. Multiplayer and PlayStation TV are untested.
-
-## LGPL libraries and relink kit
-
-The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1), mpg123 (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the licence texts and says where each source is. You do not need it to play.
-
-## Credits and checksums
-
-The game is by Monolith Productions and belongs to its owners. The port builds on Monolith's No One Lives Forever source release and on the community reconstruction of the engine by [nolffan](https://github.com/nolffan). Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
-
-```text
-b97686d5766361b29fce878709de6519142d1005411bbaf693a661a808177c26  no-one-lives-forever-v0.1.0-beta.1.vpk
-e8ba0bfdd9bc3d1434703a6793d1a155a0729f61a9803e3922b82d059c0e70a9  no-one-lives-forever-v0.1.0-beta.1-relink.zip
-0a49ac484f32c0f66b4dcfa95ba3bc34206f259ef9d0f603ba62d49ec4d64308  SETUP.md
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Tekken Tag Native</strong> (7)</summary>
 
 <details>
 <summary>Tekken Tag Native for PS Vita v1.0.2 · 2026-12-22 · Stable</summary>
@@ -1839,6 +1607,280 @@ Based on [TekkenTagDecomp by adanft](https://github.com/adanft/TekkenTagDecomp).
 3a9c54090f5bde5ad1f3867239d53613de42a5d72545b02abbb9017947642af1  tekken-psarc-tool-v0.1.0-rc.1.zip
 ddb684e273afa3f5842b2fdf594ab19f02f24faf58200f59b099c39f49d99289  SETUP.md
 180eb699bafb4518127642db28d4cde6ee4cc81d6707bdd4c9d80f69af0f6b8f  tekken-tag-native-v0.1.0-rc.1-relink.zip
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way</strong> (2)</summary>
+
+<details>
+<summary>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way for PS Vita v0.1.0-beta.2 · 2026-12-30 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.2)
+
+**Second open beta of No One Lives Forever 2: A Spy in H.A.R.M.'s Way for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no game data: you need your own copy of **No One Lives Forever 2** for PC, English, updated to **1.3**.
+
+This is a public test. An automatic run with test aids played the whole story to the credits in an emulator; on a real Vita the same kind of run went from the first level to chapter 13, over several sessions. This exact package was tested in an emulator only, and nobody has finished the campaign by playing yet. Please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What's new since beta 1
+
+- The settings in Options > Controls > Controller (look speed, invert look and dead zones) are saved as soon as you leave that screen. Before, they were lost unless you left the game with Exit.
+
+To update, install the new VPK over the old one with VitaShell. The game files, saves and settings in `ux0:data/nolf2/` stay as they are.
+
+## What works
+
+- The single player campaign, with saves, story scenes, voices and music.
+- Full screen at the native resolution, with all the graphics effects on by default.
+- Controls made for the Vita: hold L to aim, R fires, the D-pad changes weapon. The rear touchpad is not used.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever-2.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well for the best speed.
+2. Install `no-one-lives-forever-2-v0.1.0-beta.2.vpk` with VitaShell.
+3. Copy your game files to `ux0:data/nolf2/`. The guide lists them.
+
+The title ID is `NOLF20000`.
+
+## Known issues
+
+- Of the ten levels measured on a real Vita with CapUnlocker, six averaged 58 to 60 FPS and four 53 to 57, with drops to about 42-45 for a couple of seconds.
+- The new controls have not been confirmed on a real Vita yet. Please tell us if a button or stick does not respond.
+- The death screen asks for F9: any button works. On the load screen, press Down and then Cross.
+- Sound plays on a real Vita, but nobody has checked its quality by ear there yet.
+- Sleep and resume, antialiasing and PlayStation TV are untested. Multiplayer is not included.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-2-v0.1.0-beta.2-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+The game is by Monolith Productions and belongs to its owners. The port builds on Monolith's No One Lives Forever 2 source release and on the community reconstruction of the engine by [nolffan](https://github.com/nolffan). Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+15636ad0a8ae45731da2c55b9e4ff76bd693e33db56e1bb012f807721fd07b42  no-one-lives-forever-2-v0.1.0-beta.2.vpk
+b3d09fb1c03c15d48f37e228b06dc990abc25d1434b9b44e2191e1be3e8c8f45  no-one-lives-forever-2-movie-tool-v0.1.0-beta.2.zip
+cd26eb56c76a899cfd169315b1cf5460a9419d1bce4a6cc136d5af65e40e3cb3  no-one-lives-forever-2-v0.1.0-beta.2-relink.zip
+ae230ec31f7f75726bc5221960d26813cabb36c664e93cb63528b45dc8b85c43  SETUP.md
+```
+
+</details>
+
+<details>
+<summary>No One Lives Forever 2: A Spy in H.A.R.M.&#x27;s Way for PS Vita v0.1.0-beta.1 · 2026-12-26 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever-2/v0.1.0-beta.1)
+
+**First open beta of No One Lives Forever 2: A Spy in H.A.R.M.'s Way for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no game data: you need your own copy of **No One Lives Forever 2** for PC, English, updated to **1.3**.
+
+This is a public test. An automatic run with test aids played the whole story to the credits in an emulator; on a real Vita the same kind of run went from the first level to chapter 13, over several sessions. This exact package was tested in an emulator only, and nobody has finished the campaign by playing yet. Please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What works
+
+- The single player campaign, with saves, story scenes, voices and music.
+- Full screen at the native resolution, with all the graphics effects on by default.
+- Controls made for the Vita: hold L to aim, R fires, the D-pad changes weapon. The rear touchpad is not used.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever-2.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well for the best speed.
+2. Install `no-one-lives-forever-2-v0.1.0-beta.1.vpk` with VitaShell.
+3. Copy your game files to `ux0:data/nolf2/`. The guide lists them.
+
+The title ID is `NOLF20000`.
+
+## Known issues
+
+- Of the ten levels measured on a real Vita with CapUnlocker, six averaged 58 to 60 FPS and four 53 to 57, with drops to about 42-45 for a couple of seconds.
+- The new controls have not been confirmed on a real Vita yet. Please tell us if a button or stick does not respond.
+- The death screen asks for F9: any button works. On the load screen, press Down and then Cross.
+- Sound plays on a real Vita, but nobody has checked its quality by ear there yet.
+- Sleep and resume, antialiasing and PlayStation TV are untested. Multiplayer is not included.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-2-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+The game is by Monolith Productions and belongs to its owners. The port builds on Monolith's No One Lives Forever 2 source release and on the community reconstruction of the engine by [nolffan](https://github.com/nolffan). Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+5ca0daaaabd7daf4c65164c369a7a2a298dd69e55cd60194cf709f59cffaee7b  no-one-lives-forever-2-v0.1.0-beta.1.vpk
+b62799e2de642beb9f3eceabd6324039e4b9e869388c47a2eede43853a1b6c61  no-one-lives-forever-2-movie-tool-v0.1.0-beta.1.zip
+d3a2043af7287b7377c5460fab70d04c2c91d2b199ca0b6fc3dda3a3629a9773  no-one-lives-forever-2-v0.1.0-beta.1-relink.zip
+1f0fda7c8003ced3d8039f745c3e1d976fa4fb84348790e90e2876002ca8898c  SETUP.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>I-Ninja</strong> (1)</summary>
+
+<details>
+<summary>I-Ninja for PS Vita v0.1.0-beta.1 · 2026-12-26 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/i-ninja/v0.1.0-beta.1)
+
+**First open beta of I-Ninja for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no files from the game disc: you need your own PlayStation 2 disc of **I-Ninja, European version (SCES-52099)**.
+
+This is a public test. It ran for 31 minutes in a row on a real Vita without errors, and we measured levels from every world there. Nobody has finished the game yet, so please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What works
+
+- The game with music, sound effects and saves.
+- Full screen at the native resolution, in widescreen.
+- A frame rate limiter in Options: 30, 50, 60 or no limit. The game speed stays the same.
+- The original movies, once converted with the setup tools.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/i-ninja.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well to reach 60 FPS.
+2. Install `i-ninja-v0.1.0-beta.1.vpk` with VitaShell.
+3. Copy your `.iso` to `ux0:data/ininja/`. For the movies, use `i-ninja-setup-tools-v0.1.0-beta.1.zip` with Python 3 and FFmpeg.
+
+The title ID is `ININJA001`.
+
+## Known issues
+
+- With CapUnlocker, the levels we measured on a real Vita averaged 57 to 60 FPS. Some drop to 40-45 for a few seconds. Without CapUnlocker, busy scenes drop to about 40.
+- Small stutters can happen the first time an effect appears.
+- One object without its texture in a level of the first world.
+- PlayStation TV is untested. The setup tools were tested on macOS only.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0) and SceShaccCgExt (LGPL-2.1). `i-ninja-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+I-Ninja was developed by Argonaut Games and belongs to its owners. The port is a static recompilation made for this project. Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+9dd4b2db199d0075eb0b0eb94b13f4f907938e3ff9a2b604c6703e0bebc45a2b  i-ninja-v0.1.0-beta.1.vpk
+e99b53337e1f60c82d150e5e2d8ff392b9a73442d7e7b86c501daa2ffe2187a0  i-ninja-setup-tools-v0.1.0-beta.1.zip
+689dc1d7b8e4056751a2ae6340348d9918a318fa46fd24d7c819887846a4dbff  i-ninja-v0.1.0-beta.1-relink.zip
+6f14c2362fe04288481ce9516eb16327efd8cadb8b922ec027033078e00bbd08  SETUP.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Crash Nitro Kart</strong> (1)</summary>
+
+<details>
+<summary>Crash Nitro Kart for PS Vita v0.1.0-beta.1 · 2026-12-26 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/crash-nitro-kart/v0.1.0-beta.1)
+
+**First open beta of Crash Nitro Kart for PS Vita.** It runs natively at 960 × 544 in widescreen and shows about 60 images per second. The VPK contains no files from the game disc: you need your own PlayStation 2 disc of **Crash Nitro Kart, European version (SLES-51511)**.
+
+This is a public test. Every one of the 13 tracks was measured on a real Vita in a race with eight karts. The adventure was only tried up to its first race, so please report anything that blocks your progress.
+
+This port is not made by or supported by the developers or publishers of the game.
+
+## What works
+
+- Single races with eight karts on all 13 tracks, with music, voices and sound effects.
+- Full screen at the native resolution, in real widescreen: you see more of the track on both sides.
+- A frame rate limiter in Options: 30, 50, 60 or no limit. The game speed stays the same.
+- Saves, and the original movies once converted with the setup tools.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/crash-nitro-kart.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`. Install CapUnlocker as well: speed was only measured with it.
+2. Install `crash-nitro-kart-v0.1.0-beta.1.vpk` with VitaShell.
+3. Copy your `.iso` to `ux0:data/cnk/`. For the movies, use `crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip` with Python 3 and FFmpeg.
+
+The title ID is `CNKV00001`.
+
+## Known issues
+
+- The screen shows about 60 images per second, but the game itself computes between 28 and 48 per second depending on the track. The images in between are generated by the port. The heaviest track is Clockwork Wumpa.
+- The loading picture is stretched.
+- Split screen, cups and the adventure after its first race are untested.
+- Small stutters can happen the first time an effect appears.
+- PlayStation TV is untested. The setup tools were tested on macOS only.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0) and SceShaccCgExt (LGPL-2.1). `crash-nitro-kart-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the vitaGL sources and the licence texts, and says where the other sources are. You do not need it to play.
+
+## Credits and checksums
+
+Crash Nitro Kart was developed by Vicarious Visions and belongs to its owners. The port is a static recompilation made for this project. Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+c41ce1d64301545c4e438c85bf39c036a16328cbc298d2bf7003aad217cece4a  crash-nitro-kart-v0.1.0-beta.1.vpk
+0300148ac3a5c93938ebe0c4672cbd2e5ff10b1b1036d3249f7c1730d681994f  crash-nitro-kart-setup-tools-v0.1.0-beta.1.zip
+642ad6ee2eff9c10f51b3bc0c42857fd3dceb6a5226b8d1b09ea9d4f04312963  crash-nitro-kart-v0.1.0-beta.1-relink.zip
+5371b443102cd67f2c98493a589c7e9bb8fca6f5548bf59d206c353ab23ed130  SETUP.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>The Operative: No One Lives Forever</strong> (1)</summary>
+
+<details>
+<summary>The Operative: No One Lives Forever for PS Vita v0.1.0-beta.1 · 2026-12-24 · Pre-release</summary>
+
+[Original release](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1)
+
+**First public beta of The Operative: No One Lives Forever for PS Vita.** It runs natively at 960 × 544 and targets 60 FPS. The VPK contains no game data: you need your own **No One Lives Forever: Game of the Year Edition** for PC, English, updated to 1.004.
+
+This is a public test. An earlier test build loaded every level on a real Vita in an automatic run without crashing. This exact package was tested in an emulator only, and nobody has finished the campaign by playing yet. Please report anything that blocks your progress.
+
+This add-on is not made by or supported by Monolith Productions, or any of its affiliates and subsidiaries.
+
+## What works
+
+- The single player campaign, with saves, cutscenes, voices and interactive music.
+- Full screen at the native resolution, with the original menus scaled for the Vita screen and a see-through HUD. Size and opacity are adjustable.
+- Optional 2× or 4× antialiasing and a 60 FPS limiter in Options > Display.
+- Game text in other languages, from the `CRes.dll` of a localized edition you own.
+
+## Getting started
+
+1. Read the [setup guide](https://github.com/robin994/PSVita-Releases/blob/main/docs/no-one-lives-forever.md) or `SETUP.md` below. The port uses VitaShell, unsafe homebrew and `libshacccg.suprx`.
+2. Install `no-one-lives-forever-v0.1.0-beta.1.vpk` with VitaShell.
+3. Copy your game files to `ux0:data/nolf/`. The guide lists them.
+
+The title ID is `NOLF10002`.
+
+## Known issues
+
+- Expect frame rate drops right after loading and in busy fights.
+- The intro videos do not play. Multiplayer and PlayStation TV are untested.
+
+## LGPL libraries and relink kit
+
+The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1), mpg123 (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the licence texts and says where each source is. You do not need it to play.
+
+## Credits and checksums
+
+The game is by Monolith Productions and belongs to its owners. The port builds on Monolith's No One Lives Forever source release and on the community reconstruction of the engine by [nolffan](https://github.com/nolffan). Rendering uses [vitaGL](https://github.com/Rinnegatamante/vitaGL) by Rinnegatamante.
+
+```text
+b97686d5766361b29fce878709de6519142d1005411bbaf693a661a808177c26  no-one-lives-forever-v0.1.0-beta.1.vpk
+e8ba0bfdd9bc3d1434703a6793d1a155a0729f61a9803e3922b82d059c0e70a9  no-one-lives-forever-v0.1.0-beta.1-relink.zip
+0a49ac484f32c0f66b4dcfa95ba3bc34206f259ef9d0f603ba62d49ec4d64308  SETUP.md
 ```
 
 </details>

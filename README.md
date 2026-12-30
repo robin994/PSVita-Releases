@@ -1982,7 +1982,7 @@ The title ID is `NOLF10002`.
 
 ## LGPL libraries and relink kit
 
-The source code of the port is closed. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1), mpg123 (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the licence texts and says where each source is. You do not need it to play.
+The source code of the port is at [robin994/nolf-vita](https://github.com/robin994/nolf-vita). The code written for the port is under GPL-3.0; third-party material keeps its own terms, listed in [NOTICE.md](https://github.com/robin994/nolf-vita/blob/main/NOTICE.md). It contains no game data. This release statically links vitaGL (LGPL-3.0), vitaShaRK (LGPL-3.0), SceShaccCgExt (LGPL-2.1), mpg123 (LGPL-2.1) and pthread-embedded (LGPL-2.1). `no-one-lives-forever-v0.1.0-beta.1-relink.zip` lets you relink the program with your own versions; it includes the licence texts and says where each source is. You do not need it to play.
 
 ## Credits and checksums
 

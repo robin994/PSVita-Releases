@@ -75,6 +75,11 @@ class IndexTests(unittest.TestCase):
         self.assertIn("Crash Nitro Kart | Closed | 🟡 Ongoing | [v0.1.0-beta.1](notes) Pre-release | [Guide](docs/crash-nitro-kart.md)", page)
         self.assertEqual(page.count("Crash Nitro Kart | Closed"), 1)
 
+    def test_zatch_bell_entry(self):
+        page = render([], lambda repo: [release("ports/zatch-bell-mamodo-fury/v0.1.0-beta.1", "1", True)])
+        self.assertIn("Zatch Bell! Mamodo Fury | Closed | 🟡 Ongoing | [v0.1.0-beta.1](notes) Pre-release | [Guide](docs/zatch-bell-mamodo-fury.md)", page)
+        self.assertEqual(page.count("Zatch Bell! Mamodo Fury | Closed"), 1)
+
     def test_public_tools(self):
         item, assets = release("v1.5.0", "1")
         assets.append(dict(name="strikers.ini", browser_download_url="config"))

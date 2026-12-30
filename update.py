@@ -39,6 +39,7 @@ NOLF = ("ports", "no-one-lives-forever")
 NOLF2 = ("ports", "no-one-lives-forever-2")
 ININJA = ("ports", "i-ninja")
 CNK = ("ports", "crash-nitro-kart")
+ZATCH = ("ports", "zatch-bell-mamodo-fury")
 # Binary-only projects: display name, and the text shown until the first package.
 HOSTED = {
     TEKKEN: ("Tekken Tag Native", "Awaiting first release"),
@@ -46,6 +47,7 @@ HOSTED = {
     NOLF2: ("No One Lives Forever 2: A Spy in H.A.R.M.'s Way", "Coming soon"),
     ININJA: ("I-Ninja", "Awaiting first release"),
     CNK: ("Crash Nitro Kart", "Awaiting first release"),
+    ZATCH: ("Zatch Bell! Mamodo Fury", "Awaiting first release"),
 }
 STATUS = {
     "VitaDisplayCalibration": "Ongoing",
@@ -61,6 +63,7 @@ STATUS = {
     NOLF2[1]: "Ongoing",
     ININJA[1]: "Ongoing",
     CNK[1]: "Ongoing",
+    ZATCH[1]: "Ongoing",
 }
 CATALOGS = {"NeoVitaDB-Catalog": "Production", "NeoVitaDB-Catalog-Test": "Test"}
 GUIDES = {
@@ -71,6 +74,7 @@ GUIDES = {
     NOLF2[1]: "no-one-lives-forever-2.md",
     ININJA[1]: "i-ninja.md",
     CNK[1]: "crash-nitro-kart.md",
+    ZATCH[1]: "zatch-bell-mamodo-fury.md",
 }
 
 

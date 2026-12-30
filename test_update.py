@@ -53,11 +53,14 @@ class IndexTests(unittest.TestCase):
 
     def test_nolf_entries(self):
         page = render([], lambda repo: [])
-        self.assertIn("No One Lives Forever | Closed | 🟡 Ongoing | Awaiting first release", page)
         self.assertIn("H.A.R.M.'s Way | Closed | 🟡 Ongoing | Coming soon | [Guide](docs/no-one-lives-forever-2.md) | — | — |", page)
-        page = render([], lambda repo: [release("ports/no-one-lives-forever/v0.1.0-beta.1", "1", True)])
-        self.assertIn("[v0.1.0-beta.1](notes) Pre-release | [Guide](docs/no-one-lives-forever.md)", page)
-        self.assertEqual(page.count("The Operative: No One Lives Forever | Closed"), 1)
+        page = render([("ports", "nolf-vita", "The Operative: No One Lives Forever", "", ".vpk")],
+                      lambda repo: [release("ports/no-one-lives-forever/v0.1.0-beta.1", "1", True)] if repo == HUB
+                      else [release("v0.1.0-beta.1", "2", True)])
+        self.assertIn("The Operative: No One Lives Forever | [Open](https://github.com/robin994/nolf-vita) | 🟡 Ongoing "
+                      "| [v0.1.0-beta.1](notes) Pre-release | [Guide](docs/no-one-lives-forever.md)", page)
+        self.assertEqual(page.count("The Operative: No One Lives Forever | "), 1)
+        self.assertIn("<strong>The Operative: No One Lives Forever</strong> (1)", page)
         self.assertIn("| Coming soon |", page)
 
     def test_nolf2_entry(self):

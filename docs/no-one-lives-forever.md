@@ -1,6 +1,6 @@
 # The Operative: No One Lives Forever for PS Vita
 
-[Public beta v0.1.0-beta.1](https://github.com/robin994/PSVita-Releases/releases/tag/ports/no-one-lives-forever/v0.1.0-beta.1) · [All ports](../README.md#game-ports)
+[Public beta v0.1.0-beta.1](https://github.com/robin994/nolf-vita/releases/tag/v0.1.0-beta.1) · [Source code](https://github.com/robin994/nolf-vita) · [All ports](../README.md#game-ports)
 
 This is a public test. The VPK contains no game data: you need your own **No One Lives Forever: Game of the Year Edition** for PC, English, updated to 1.004.
 
@@ -15,7 +15,7 @@ This add-on is not made by or supported by Monolith Productions, or any of its a
 
 ## Install
 
-1. Install [no-one-lives-forever-v0.1.0-beta.1.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1.vpk) with VitaShell. The title ID is `NOLF10002`.
+1. Install [no-one-lives-forever-v0.1.0-beta.1.vpk](https://github.com/robin994/nolf-vita/releases/download/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1.vpk) with VitaShell. The title ID is `NOLF10002`.
 2. Copy these files from your PC installation to `ux0:data/nolf/`:
    `NOLF.REZ`, `NOLF2.REZ`, `NOLFGOTY.REZ`, `NOLFCRES003.REZ`, `nolfu003.rez`, `ltmsg.dll`, `defaults.cfg`, `defctrls.cfg`
 3. Do not copy the `autoexec.cfg` from your PC: the game installs its own Vita settings at the first start. Leave out mods and widescreen patches.

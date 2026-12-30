@@ -76,11 +76,14 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(page.count("Crash Nitro Kart | Closed"), 1)
 
     def test_zatch_bell_entry(self):
-        page = render([], lambda repo: [release("ports/zatch-bell-mamodo-fury/v0.1.0-beta.1", "1", True),
-                                        release("ports/zatch-bell-mamodo-fury/v1.0.0", "2")])
+        old = [release("ports/zatch-bell-mamodo-fury/v0.1.0-beta.1", "1", True),
+               release("ports/zatch-bell-mamodo-fury/v1.0.0", "2")]
+        page = render([("ports", "zatchbell-vita-recomp", "Zatch Bell! Mamodo Fury", "", ".vpk")],
+                      lambda repo: old if repo == HUB else [release("v1.0.0", "3")])
         self.assertIn("Zatch Bell! Mamodo Fury | [Open](https://github.com/robin994/zatchbell-vita-recomp) | 🟡 Ongoing "
                       "| [v1.0.0](notes) Stable | [Guide](docs/zatch-bell-mamodo-fury.md)", page)
         self.assertEqual(page.count("Zatch Bell! Mamodo Fury | "), 1)
+        self.assertIn("<strong>Zatch Bell! Mamodo Fury</strong> (2)", page)
 
     def test_public_tools(self):
         item, assets = release("v1.5.0", "1")

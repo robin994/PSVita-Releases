@@ -4,5 +4,6 @@
   ["tools", "LiveAreaDesigner", "LiveArea Designer", "Edit LiveArea cards and buttons on Vita", ".vpk"],
   ["tools", "NeoVitaDB-Downloader", "NeoVitaDB Downloader", "Browse and install homebrew on Vita and PSTV", ".vpk"],
   ["ports", "battleship-vita", "BattleShip Vita", "Super Smash Bros. 64 port", ".vpk"],
-  ["ports", "strikersVita", "Strikers Vita", "Super Mario Strikers port", ".vpk"]
+  ["ports", "strikersVita", "Strikers Vita", "Super Mario Strikers port", ".vpk"],
+  ["ports", "zatchbell-vita-recomp", "Zatch Bell! Mamodo Fury", "Zatch Bell! Mamodo Fury port", ".vpk"]
 ]

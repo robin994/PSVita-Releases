@@ -1,6 +1,6 @@
 # Zatch Bell! Mamodo Fury for PS Vita
 
-[Version v1.0.0](https://github.com/robin994/PSVita-Releases/releases/tag/ports/zatch-bell-mamodo-fury/v1.0.0) · [Source code](https://github.com/robin994/zatchbell-vita-recomp) · [All ports](../README.md#game-ports)
+[Version v1.0.0](https://github.com/robin994/zatchbell-vita-recomp/releases/tag/v1.0.0) · [Source code](https://github.com/robin994/zatchbell-vita-recomp) · [All ports](../README.md#game-ports)
 
 The VPK contains no files from the game discs: you need your own PlayStation 2 discs as `.iso` files.
 
@@ -25,7 +25,7 @@ The USA disc alone does not work.
 
 ## Install
 
-1. For English, extract [zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v1.0.0/zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip), open a terminal in its folder and run (on Windows use `py` in place of `python3`):
+1. For English, extract [zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip](https://github.com/robin994/zatchbell-vita-recomp/releases/download/v1.0.0/zatch-bell-mamodo-fury-setup-tools-v1.0.0.zip), open a terminal in its folder and run (on Windows use `py` in place of `python3`):
 
    ```sh
    python3 english.py "path/to/JAPAN.iso" "path/to/USA.iso"
@@ -33,7 +33,7 @@ The USA disc alone does not work.
 
    It creates `zatch-english.dat` (about 280 MB). The script was tested on macOS only.
 2. On the Vita create `ux0:data/zatch/` and copy the **Japanese** `.iso` there, with any name, plus `zatch-english.dat`.
-3. Install [zatch-bell-mamodo-fury-v1.0.0.vpk](https://github.com/robin994/PSVita-Releases/releases/download/ports/zatch-bell-mamodo-fury/v1.0.0/zatch-bell-mamodo-fury-v1.0.0.vpk) with VitaShell. The title ID is `GASHV0001`.
+3. Install [zatch-bell-mamodo-fury-v1.0.0.vpk](https://github.com/robin994/zatchbell-vita-recomp/releases/download/v1.0.0/zatch-bell-mamodo-fury-v1.0.0.vpk) with VitaShell. The title ID is `GASHV0001`.
 4. Launch the game. If something is missing, a message on the screen says what.
 
 ## Controls

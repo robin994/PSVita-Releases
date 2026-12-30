@@ -39,7 +39,6 @@ NOLF = ("ports", "no-one-lives-forever")
 NOLF2 = ("ports", "no-one-lives-forever-2")
 ININJA = ("ports", "i-ninja")
 CNK = ("ports", "crash-nitro-kart")
-ZATCH = ("ports", "zatch-bell-mamodo-fury")
 # Binary-only projects: display name, and the text shown until the first package.
 HOSTED = {
     TEKKEN: ("Tekken Tag Native", "Awaiting first release"),
@@ -47,7 +46,6 @@ HOSTED = {
     NOLF2: ("No One Lives Forever 2: A Spy in H.A.R.M.'s Way", "Coming soon"),
     ININJA: ("I-Ninja", "Awaiting first release"),
     CNK: ("Crash Nitro Kart", "Awaiting first release"),
-    ZATCH: ("Zatch Bell! Mamodo Fury", "Awaiting first release"),
 }
 STATUS = {
     "VitaDisplayCalibration": "Ongoing",
@@ -63,7 +61,7 @@ STATUS = {
     NOLF2[1]: "Ongoing",
     ININJA[1]: "Ongoing",
     CNK[1]: "Ongoing",
-    ZATCH[1]: "Ongoing",
+    "zatchbell-vita-recomp": "Ongoing",
 }
 CATALOGS = {"NeoVitaDB-Catalog": "Production", "NeoVitaDB-Catalog-Test": "Test"}
 GUIDES = {
@@ -74,12 +72,13 @@ GUIDES = {
     NOLF2[1]: "no-one-lives-forever-2.md",
     ININJA[1]: "i-ninja.md",
     CNK[1]: "crash-nitro-kart.md",
-    ZATCH[1]: "zatch-bell-mamodo-fury.md",
+    "zatchbell-vita-recomp": "zatch-bell-mamodo-fury.md",
 }
 
 
-# Hosted here, with public source code in its own repository.
-SOURCES = {ZATCH[1]: "zatchbell-vita-recomp"}
+# Projects that started here and now publish from their own public repository: old slug.
+# Releases found only here stay in the changelog.
+MOVED = {"zatchbell-vita-recomp": ("ports", "zatch-bell-mamodo-fury")}
 
 
 DOTS = {"Ongoing": "🟡", "Completed": "🟢", "Discontinued": "🔴"}
@@ -88,11 +87,6 @@ DOTS = {"Ongoing": "🟡", "Completed": "🟢", "Discontinued": "🔴"}
 def status_label(key):
     status = STATUS.get(key)
     return f"{DOTS[status]} {status}" if status else "—"
-
-
-def source_label(key, repo):
-    public = SOURCES.get(key) if repo == HUB else repo
-    return f"[Open](https://github.com/{OWNER}/{public})" if public else "Closed"
 
 
 def icon(key):
@@ -131,7 +125,7 @@ def installation(key, repo, item, assets):
         tools.append(f"[PSARC]({raw}/smstrikers-port/tools/prepare_strikers_vita.py)")
     for asset in assets:
         name = asset["name"]
-        if name == "strikers.ini" or (repo == HUB and name.lower().endswith(PACKAGES)
+        if name == "strikers.ini" or ((repo == HUB or key in MOVED) and name.lower().endswith(PACKAGES)
                                       and not name.lower().endswith(".vpk")):
             tools.append(f"[{quote(name)}]({asset['browser_download_url']})")
     return install, " · ".join(tools) or "—"
@@ -140,7 +134,7 @@ def installation(key, repo, item, assets):
 def render(projects, fetch=releases):
     history = []
     rows = {group: [] for group in GROUPS}
-    sources = [(group, repo, repo, name, desc, suffix, fetch(repo))
+    sources = [(group, repo, repo, name, desc, suffix, list(fetch(repo)))
                for group, repo, name, desc, suffix in projects]
     hosted = {}
     for item, assets in fetch(HUB):
@@ -148,6 +142,10 @@ def render(projects, fetch=releases):
         if match:
             group, slug, version = match.groups()
             hosted.setdefault((group, slug), []).append((dict(item, version=version), assets))
+    for source in sources:
+        published = {item["tag_name"] for item, _ in source[-1]}
+        old = hosted.pop(MOVED.get(source[1]), [])
+        source[-1].extend(x for x in old if x[0]["version"] not in published)
     for project in HOSTED:
         hosted.setdefault(project, [])
     for (group, slug), items in hosted.items():
@@ -172,11 +170,11 @@ def render(projects, fetch=releases):
                 channels[preview] = item, packages, assets
         if not channels and repo == HUB and (group, key) in HOSTED:
             guide = f"[Guide](docs/{GUIDES[key]})" if key in GUIDES else "—"
-            rows[group].append(f"| {name} | {source_label(key, repo)} | {status} | {HOSTED[group, key][1]} | {guide} | — | — |")
+            rows[group].append(f"| {name} | Closed | {status} | {HOSTED[group, key][1]} | {guide} | — | — |")
         for preview, (item, packages, assets) in sorted(channels.items()):
             if preview and False in channels and item["published_at"] <= channels[False][0]["published_at"]:
                 continue
-            source = source_label(key, repo)
+            source = "Closed" if repo == HUB else f"[Open](https://github.com/{OWNER}/{repo})"
             install, tools = installation(key, repo, item, assets) if group == "ports" else (f"[Notes]({item['html_url']})", "—")
             channel = "Pre-release" if preview else "Stable"
             version = item.get("version", item["tag_name"])

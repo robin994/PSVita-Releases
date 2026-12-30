@@ -6,5 +6,6 @@
   ["ports", "battleship-vita", "BattleShip Vita", "Super Smash Bros. 64 port", ".vpk"],
   ["ports", "strikersVita", "Strikers Vita", "Super Mario Strikers port", ".vpk"],
   ["ports", "zatchbell-vita-recomp", "Zatch Bell! Mamodo Fury", "Zatch Bell! Mamodo Fury port", ".vpk"],
-  ["ports", "nolf-vita", "The Operative: No One Lives Forever", "The Operative: No One Lives Forever port", ".vpk"]
+  ["ports", "nolf-vita", "The Operative: No One Lives Forever", "The Operative: No One Lives Forever port", ".vpk"],
+  ["ports", "nolf2-vita", "No One Lives Forever 2: A Spy in H.A.R.M.'s Way", "No One Lives Forever 2 port", ".vpk"]
 ]

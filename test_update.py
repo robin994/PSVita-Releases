@@ -52,8 +52,6 @@ class IndexTests(unittest.TestCase):
         self.assertIn("[Guide](docs/tekken-tag-native.md)", page)
 
     def test_nolf_entries(self):
-        page = render([], lambda repo: [])
-        self.assertIn("H.A.R.M.'s Way | Closed | 🟡 Ongoing | Coming soon | [Guide](docs/no-one-lives-forever-2.md) | — | — |", page)
         page = render([("ports", "nolf-vita", "The Operative: No One Lives Forever", "", ".vpk")],
                       lambda repo: [release("ports/no-one-lives-forever/v0.1.0-beta.1", "1", True)] if repo == HUB
                       else [release("v0.1.0-beta.1", "2", True)])
@@ -61,12 +59,15 @@ class IndexTests(unittest.TestCase):
                       "| [v0.1.0-beta.1](notes) Pre-release | [Guide](docs/no-one-lives-forever.md)", page)
         self.assertEqual(page.count("The Operative: No One Lives Forever | "), 1)
         self.assertIn("<strong>The Operative: No One Lives Forever</strong> (1)", page)
-        self.assertIn("| Coming soon |", page)
 
     def test_nolf2_entry(self):
-        page = render([], lambda repo: [release("ports/no-one-lives-forever-2/v0.1.0-beta.1", "1", True)])
-        self.assertIn("H.A.R.M.'s Way | Closed | 🟡 Ongoing | [v0.1.0-beta.1](notes) Pre-release | [Guide](docs/no-one-lives-forever-2.md)", page)
-        self.assertEqual(page.count("H.A.R.M.'s Way | Closed"), 1)
+        old = [release(f"ports/no-one-lives-forever-2/v0.1.0-beta.{n}", str(n), True) for n in (1, 2, 3)]
+        page = render([("ports", "nolf2-vita", "No One Lives Forever 2: A Spy in H.A.R.M.'s Way", "", ".vpk")],
+                      lambda repo: old if repo == HUB else [release("v0.1.0-beta.3", "4", True)])
+        self.assertIn("H.A.R.M.'s Way | [Open](https://github.com/robin994/nolf2-vita) | 🟡 Ongoing "
+                      "| [v0.1.0-beta.3](notes) Pre-release | [Guide](docs/no-one-lives-forever-2.md)", page)
+        self.assertEqual(page.count("H.A.R.M.'s Way | "), 1)
+        self.assertIn("H.A.R.M.&#x27;s Way</strong> (3)", page)
 
     def test_i_ninja_entry(self):
         page = render([], lambda repo: [release("ports/i-ninja/v0.1.0-beta.1", "1", True)])

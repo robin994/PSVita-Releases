@@ -35,13 +35,11 @@ def releases(repo):
 
 
 TEKKEN = ("ports", "tekken-tag-native")
-NOLF2 = ("ports", "no-one-lives-forever-2")
 ININJA = ("ports", "i-ninja")
 CNK = ("ports", "crash-nitro-kart")
 # Binary-only projects: display name, and the text shown until the first package.
 HOSTED = {
     TEKKEN: ("Tekken Tag Native", "Awaiting first release"),
-    NOLF2: ("No One Lives Forever 2: A Spy in H.A.R.M.'s Way", "Coming soon"),
     ININJA: ("I-Ninja", "Awaiting first release"),
     CNK: ("Crash Nitro Kart", "Awaiting first release"),
 }
@@ -56,7 +54,7 @@ STATUS = {
     "strikersVita": "Completed",
     TEKKEN[1]: "Ongoing",
     "nolf-vita": "Ongoing",
-    NOLF2[1]: "Ongoing",
+    "nolf2-vita": "Ongoing",
     ININJA[1]: "Ongoing",
     CNK[1]: "Ongoing",
     "zatchbell-vita-recomp": "Ongoing",
@@ -67,7 +65,7 @@ GUIDES = {
     "strikersVita": "strikers.md",
     TEKKEN[1]: "tekken-tag-native.md",
     "nolf-vita": "no-one-lives-forever.md",
-    NOLF2[1]: "no-one-lives-forever-2.md",
+    "nolf2-vita": "no-one-lives-forever-2.md",
     ININJA[1]: "i-ninja.md",
     CNK[1]: "crash-nitro-kart.md",
     "zatchbell-vita-recomp": "zatch-bell-mamodo-fury.md",
@@ -79,6 +77,7 @@ GUIDES = {
 MOVED = {
     "zatchbell-vita-recomp": ("ports", "zatch-bell-mamodo-fury"),
     "nolf-vita": ("ports", "no-one-lives-forever"),
+    "nolf2-vita": ("ports", "no-one-lives-forever-2"),
 }
 
 
